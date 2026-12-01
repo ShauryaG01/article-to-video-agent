@@ -125,7 +125,8 @@ def build(sample_dir, adir, out_dir, audio=True):
         else:
             render_still(sh, sh["scene_rec"]["n"], f"{out_dir}/assets/{sh['shot']}.png")
             body = f'<img class="still" id="{cid}_i" src="assets/{sh["shot"]}.png">{label}'
-            js.append(f'tl.fromTo("#{cid}_i",{{scale:1.0,opacity:0}},{{scale:1.04,opacity:1,duration:{d:.2f},ease:"none"}},{t0:.3f});')
+            js.append(f'tl.fromTo("#{cid}_i",{{opacity:0}},{{opacity:1,duration:.35,ease:"power2.out"}},{t0:.3f});'
+                      f'tl.fromTo("#{cid}_i",{{scale:1.0}},{{scale:1.04,duration:{d:.2f},ease:"none"}},{t0:.3f});')
             prov.append({"shot": sh["shot"], "kind": "code_drawn", "file": f"{sh['shot']}.png", "source": "sherpa2video art (this repo)", "licence": "own work, no external assets", "why": "default; no asset fit the shot"})
         capdivs, capjs = caption_js(sh, i)
         js.append(capjs)

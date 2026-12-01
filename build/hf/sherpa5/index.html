@@ -17,6 +17,7 @@ body{background:#0e1630;font-family:"Helvetica Neue",Arial,sans-serif}
 .browser .bar{height:38px;background:#222a47;display:flex;align-items:center;gap:8px;padding-left:16px}
 .browser .bar i{width:12px;height:12px;border-radius:50%;background:#6b7499;display:block}
 .browser img{border-radius:0;height:calc(100% - 38px)}
+.photo{padding:0;border-radius:26px;border:none;overflow:hidden}
 .cred{position:absolute;left:60px;bottom:150px;color:#aab3d6;font-size:20px;opacity:.75}
 .cap{position:absolute;left:0;right:0;bottom:62px;text-align:center;font-size:42px;color:#a9a5c6;padding:0 150px;line-height:1.3;opacity:0}
 .cap span{display:inline-block;margin:0 .14em}
@@ -88,7 +89,7 @@ body{background:#0e1630;font-family:"Helvetica Neue",Arial,sans-serif}
 
 </div><script>
 const tl=gsap.timeline({paused:true});
-tl.fromTo("#s0_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:11.78,ease:"none"},0.000);
+tl.fromTo("#s0_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},0.000);tl.fromTo("#s0_i",{scale:1.0},{scale:1.04,duration:11.78,ease:"none"},0.000);
 tl.set("#c0_0",{opacity:1},0.500);tl.set("#c0_0",{opacity:0},3.576);
 tl.set("#c0_0_0",{color:"#f5b942"},0.500);tl.set("#c0_0_0",{color:"#e6e2f5"},0.842);
 tl.set("#c0_0_1",{color:"#f5b942"},0.842);tl.set("#c0_0_1",{color:"#e6e2f5"},1.184);
@@ -126,7 +127,7 @@ tl.set("#c0_3_2",{color:"#f5b942"},10.413);tl.set("#c0_3_2",{color:"#e6e2f5"},10
 tl.set("#c0_3_3",{color:"#f5b942"},10.755);tl.set("#c0_3_3",{color:"#e6e2f5"},11.096);
 tl.set("#c0_3_4",{color:"#f5b942"},11.096);tl.set("#c0_3_4",{color:"#e6e2f5"},11.438);
 tl.set("#c0_3_5",{color:"#f5b942"},11.438);tl.set("#c0_3_5",{color:"#e6e2f5"},11.780);
-tl.fromTo("#s1_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:4.66,ease:"none"},11.780);
+tl.fromTo("#s1_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},11.780);tl.fromTo("#s1_i",{scale:1.0},{scale:1.04,duration:4.66,ease:"none"},11.780);
 tl.set("#c1_0",{opacity:1},11.780);tl.set("#c1_0",{opacity:0},14.856);
 tl.set("#c1_0_0",{color:"#f5b942"},11.780);tl.set("#c1_0_0",{color:"#e6e2f5"},12.122);
 tl.set("#c1_0_1",{color:"#f5b942"},12.122);tl.set("#c1_0_1",{color:"#e6e2f5"},12.464);
@@ -140,7 +141,7 @@ tl.set("#c1_0_8",{color:"#f5b942"},14.515);tl.set("#c1_0_8",{color:"#e6e2f5"},14
 tl.set("#c1_1",{opacity:1},14.856);tl.set("#c1_1",{opacity:0},15.540);
 tl.set("#c1_1_0",{color:"#f5b942"},14.856);tl.set("#c1_1_0",{color:"#e6e2f5"},15.198);
 tl.set("#c1_1_1",{color:"#f5b942"},15.198);tl.set("#c1_1_1",{color:"#e6e2f5"},15.540);
-tl.fromTo("#s2_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:13.82,ease:"none"},16.440);
+tl.fromTo("#s2_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},16.440);tl.fromTo("#s2_i",{scale:1.0},{scale:1.04,duration:13.82,ease:"none"},16.440);
 tl.set("#c2_0",{opacity:1},16.940);tl.set("#c2_0",{opacity:0},20.095);
 tl.set("#c2_0_0",{color:"#f5b942"},16.940);tl.set("#c2_0_0",{color:"#e6e2f5"},17.291);
 tl.set("#c2_0_1",{color:"#f5b942"},17.291);tl.set("#c2_0_1",{color:"#e6e2f5"},17.641);
@@ -184,7 +185,7 @@ tl.set("#c2_3_8",{color:"#f5b942"},29.211);tl.set("#c2_3_8",{color:"#e6e2f5"},29
 tl.set("#c2_4",{opacity:1},29.561);tl.set("#c2_4",{opacity:0},30.262);
 tl.set("#c2_4_0",{color:"#f5b942"},29.561);tl.set("#c2_4_0",{color:"#e6e2f5"},29.912);
 tl.set("#c2_4_1",{color:"#f5b942"},29.912);tl.set("#c2_4_1",{color:"#e6e2f5"},30.262);
-tl.fromTo("#s3_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:5.46,ease:"none"},30.262);
+tl.fromTo("#s3_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},30.262);tl.fromTo("#s3_i",{scale:1.0},{scale:1.04,duration:5.46,ease:"none"},30.262);
 tl.set("#c3_0",{opacity:1},30.262);tl.set("#c3_0",{opacity:0},33.418);
 tl.set("#c3_0_0",{color:"#f5b942"},30.262);tl.set("#c3_0_0",{color:"#e6e2f5"},30.613);
 tl.set("#c3_0_1",{color:"#f5b942"},30.613);tl.set("#c3_0_1",{color:"#e6e2f5"},30.964);
@@ -200,7 +201,7 @@ tl.set("#c3_1_0",{color:"#f5b942"},33.418);tl.set("#c3_1_0",{color:"#e6e2f5"},33
 tl.set("#c3_1_1",{color:"#f5b942"},33.768);tl.set("#c3_1_1",{color:"#e6e2f5"},34.119);
 tl.set("#c3_1_2",{color:"#f5b942"},34.119);tl.set("#c3_1_2",{color:"#e6e2f5"},34.469);
 tl.set("#c3_1_3",{color:"#f5b942"},34.469);tl.set("#c3_1_3",{color:"#e6e2f5"},34.820);
-tl.fromTo("#s4_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:10.03,ease:"none"},35.720);
+tl.fromTo("#s4_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},35.720);tl.fromTo("#s4_i",{scale:1.0},{scale:1.04,duration:10.03,ease:"none"},35.720);
 tl.set("#c4_0",{opacity:1},36.220);tl.set("#c4_0",{opacity:0},39.395);
 tl.set("#c4_0_0",{color:"#f5b942"},36.220);tl.set("#c4_0_0",{color:"#e6e2f5"},36.573);
 tl.set("#c4_0_1",{color:"#f5b942"},36.573);tl.set("#c4_0_1",{color:"#e6e2f5"},36.926);
@@ -231,7 +232,7 @@ tl.set("#c4_2_5",{color:"#f5b942"},44.334);tl.set("#c4_2_5",{color:"#e6e2f5"},44
 tl.set("#c4_2_6",{color:"#f5b942"},44.687);tl.set("#c4_2_6",{color:"#e6e2f5"},45.040);
 tl.set("#c4_2_7",{color:"#f5b942"},45.040);tl.set("#c4_2_7",{color:"#e6e2f5"},45.392);
 tl.set("#c4_2_8",{color:"#f5b942"},45.392);tl.set("#c4_2_8",{color:"#e6e2f5"},45.745);
-tl.fromTo("#s5_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:12.89,ease:"none"},45.745);
+tl.fromTo("#s5_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},45.745);tl.fromTo("#s5_i",{scale:1.0},{scale:1.04,duration:12.89,ease:"none"},45.745);
 tl.set("#c5_0",{opacity:1},45.745);tl.set("#c5_0",{opacity:0},48.920);
 tl.set("#c5_0_0",{color:"#f5b942"},45.745);tl.set("#c5_0_0",{color:"#e6e2f5"},46.098);
 tl.set("#c5_0_1",{color:"#f5b942"},46.098);tl.set("#c5_0_1",{color:"#e6e2f5"},46.451);
@@ -270,7 +271,7 @@ tl.set("#c5_3_3",{color:"#f5b942"},56.329);tl.set("#c5_3_3",{color:"#e6e2f5"},56
 tl.set("#c5_3_4",{color:"#f5b942"},56.682);tl.set("#c5_3_4",{color:"#e6e2f5"},57.034);
 tl.set("#c5_3_5",{color:"#f5b942"},57.034);tl.set("#c5_3_5",{color:"#e6e2f5"},57.387);
 tl.set("#c5_3_6",{color:"#f5b942"},57.387);tl.set("#c5_3_6",{color:"#e6e2f5"},57.740);
-tl.fromTo("#s6_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:8.22,ease:"none"},58.640);
+tl.fromTo("#s6_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},58.640);tl.fromTo("#s6_i",{scale:1.0},{scale:1.04,duration:8.22,ease:"none"},58.640);
 tl.set("#c6_0",{opacity:1},59.140);tl.set("#c6_0",{opacity:0},62.614);
 tl.set("#c6_0_0",{color:"#f5b942"},59.140);tl.set("#c6_0_0",{color:"#e6e2f5"},59.526);
 tl.set("#c6_0_1",{color:"#f5b942"},59.526);tl.set("#c6_0_1",{color:"#e6e2f5"},59.912);
@@ -294,7 +295,7 @@ tl.set("#c6_1_8",{color:"#f5b942"},65.702);tl.set("#c6_1_8",{color:"#e6e2f5"},66
 tl.set("#c6_2",{opacity:1},66.088);tl.set("#c6_2",{opacity:0},66.860);
 tl.set("#c6_2_0",{color:"#f5b942"},66.088);tl.set("#c6_2_0",{color:"#e6e2f5"},66.474);
 tl.set("#c6_2_1",{color:"#f5b942"},66.474);tl.set("#c6_2_1",{color:"#e6e2f5"},66.860);
-tl.fromTo("#s7_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:16.34,ease:"none"},66.860);
+tl.fromTo("#s7_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},66.860);tl.fromTo("#s7_i",{scale:1.0},{scale:1.04,duration:16.34,ease:"none"},66.860);
 tl.set("#c7_0",{opacity:1},66.860);tl.set("#c7_0",{opacity:0},70.334);
 tl.set("#c7_0_0",{color:"#f5b942"},66.860);tl.set("#c7_0_0",{color:"#e6e2f5"},67.246);
 tl.set("#c7_0_1",{color:"#f5b942"},67.246);tl.set("#c7_0_1",{color:"#e6e2f5"},67.632);
@@ -340,7 +341,7 @@ tl.set("#c7_4_0",{color:"#f5b942"},80.756);tl.set("#c7_4_0",{color:"#e6e2f5"},81
 tl.set("#c7_4_1",{color:"#f5b942"},81.142);tl.set("#c7_4_1",{color:"#e6e2f5"},81.528);
 tl.set("#c7_4_2",{color:"#f5b942"},81.528);tl.set("#c7_4_2",{color:"#e6e2f5"},81.914);
 tl.set("#c7_4_3",{color:"#f5b942"},81.914);tl.set("#c7_4_3",{color:"#e6e2f5"},82.300);
-tl.fromTo("#s8_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:18.00,ease:"none"},83.200);
+tl.fromTo("#s8_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},83.200);tl.fromTo("#s8_i",{scale:1.0},{scale:1.04,duration:18.00,ease:"none"},83.200);
 tl.set("#c8_0",{opacity:1},83.700);tl.set("#c8_0",{opacity:0},87.542);
 tl.set("#c8_0_0",{color:"#f5b942"},83.700);tl.set("#c8_0_0",{color:"#e6e2f5"},84.127);
 tl.set("#c8_0_1",{color:"#f5b942"},84.127);tl.set("#c8_0_1",{color:"#e6e2f5"},84.554);
@@ -387,7 +388,7 @@ tl.set("#c8_4_1",{color:"#f5b942"},99.495);tl.set("#c8_4_1",{color:"#e6e2f5"},99
 tl.set("#c8_4_2",{color:"#f5b942"},99.922);tl.set("#c8_4_2",{color:"#e6e2f5"},100.349);
 tl.set("#c8_4_3",{color:"#f5b942"},100.349);tl.set("#c8_4_3",{color:"#e6e2f5"},100.775);
 tl.set("#c8_4_4",{color:"#f5b942"},100.775);tl.set("#c8_4_4",{color:"#e6e2f5"},101.202);
-tl.fromTo("#s9_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:9.44,ease:"none"},101.202);
+tl.fromTo("#s9_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},101.202);tl.fromTo("#s9_i",{scale:1.0},{scale:1.04,duration:9.44,ease:"none"},101.202);
 tl.set("#c9_0",{opacity:1},101.202);tl.set("#c9_0",{opacity:0},105.044);
 tl.set("#c9_0_0",{color:"#f5b942"},101.202);tl.set("#c9_0_0",{color:"#e6e2f5"},101.629);
 tl.set("#c9_0_1",{color:"#f5b942"},101.629);tl.set("#c9_0_1",{color:"#e6e2f5"},102.056);
@@ -411,7 +412,7 @@ tl.set("#c9_1_8",{color:"#f5b942"},108.459);tl.set("#c9_1_8",{color:"#e6e2f5"},1
 tl.set("#c9_2",{opacity:1},108.886);tl.set("#c9_2",{opacity:0},109.740);
 tl.set("#c9_2_0",{color:"#f5b942"},108.886);tl.set("#c9_2_0",{color:"#e6e2f5"},109.313);
 tl.set("#c9_2_1",{color:"#f5b942"},109.313);tl.set("#c9_2_1",{color:"#e6e2f5"},109.740);
-tl.fromTo("#s10_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:10.88,ease:"none"},110.640);
+tl.fromTo("#s10_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},110.640);tl.fromTo("#s10_i",{scale:1.0},{scale:1.04,duration:10.88,ease:"none"},110.640);
 tl.set("#c10_0",{opacity:1},111.140);tl.set("#c10_0",{opacity:0},114.360);
 tl.set("#c10_0_0",{color:"#f5b942"},111.140);tl.set("#c10_0_0",{color:"#e6e2f5"},111.498);
 tl.set("#c10_0_1",{color:"#f5b942"},111.498);tl.set("#c10_0_1",{color:"#e6e2f5"},111.856);
@@ -445,7 +446,7 @@ tl.set("#c10_2_8",{color:"#f5b942"},120.442);tl.set("#c10_2_8",{color:"#e6e2f5"}
 tl.set("#c10_3",{opacity:1},120.800);tl.set("#c10_3",{opacity:0},121.516);
 tl.set("#c10_3_0",{color:"#f5b942"},120.800);tl.set("#c10_3_0",{color:"#e6e2f5"},121.158);
 tl.set("#c10_3_1",{color:"#f5b942"},121.158);tl.set("#c10_3_1",{color:"#e6e2f5"},121.516);
-tl.fromTo("#s11_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:9.84,ease:"none"},121.516);
+tl.fromTo("#s11_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},121.516);tl.fromTo("#s11_i",{scale:1.0},{scale:1.04,duration:9.84,ease:"none"},121.516);
 tl.set("#c11_0",{opacity:1},121.516);tl.set("#c11_0",{opacity:0},124.736);
 tl.set("#c11_0_0",{color:"#f5b942"},121.516);tl.set("#c11_0_0",{color:"#e6e2f5"},121.873);
 tl.set("#c11_0_1",{color:"#f5b942"},121.873);tl.set("#c11_0_1",{color:"#e6e2f5"},122.231);
@@ -474,7 +475,7 @@ tl.set("#c11_2_3",{color:"#f5b942"},129.029);tl.set("#c11_2_3",{color:"#e6e2f5"}
 tl.set("#c11_2_4",{color:"#f5b942"},129.387);tl.set("#c11_2_4",{color:"#e6e2f5"},129.744);
 tl.set("#c11_2_5",{color:"#f5b942"},129.744);tl.set("#c11_2_5",{color:"#e6e2f5"},130.102);
 tl.set("#c11_2_6",{color:"#f5b942"},130.102);tl.set("#c11_2_6",{color:"#e6e2f5"},130.460);
-tl.fromTo("#s12_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:3.17,ease:"none"},131.360);
+tl.fromTo("#s12_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},131.360);tl.fromTo("#s12_i",{scale:1.0},{scale:1.04,duration:3.17,ease:"none"},131.360);
 tl.set("#c12_0",{opacity:1},131.860);tl.set("#c12_0",{opacity:0},134.533);
 tl.set("#c12_0_0",{color:"#f5b942"},131.860);tl.set("#c12_0_0",{color:"#e6e2f5"},132.242);
 tl.set("#c12_0_1",{color:"#f5b942"},132.242);tl.set("#c12_0_1",{color:"#e6e2f5"},132.624);
@@ -483,7 +484,7 @@ tl.set("#c12_0_3",{color:"#f5b942"},133.005);tl.set("#c12_0_3",{color:"#e6e2f5"}
 tl.set("#c12_0_4",{color:"#f5b942"},133.387);tl.set("#c12_0_4",{color:"#e6e2f5"},133.769);
 tl.set("#c12_0_5",{color:"#f5b942"},133.769);tl.set("#c12_0_5",{color:"#e6e2f5"},134.151);
 tl.set("#c12_0_6",{color:"#f5b942"},134.151);tl.set("#c12_0_6",{color:"#e6e2f5"},134.533);
-tl.fromTo("#s13_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:19.23,ease:"none"},134.533);
+tl.fromTo("#s13_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},134.533);tl.fromTo("#s13_i",{scale:1.0},{scale:1.04,duration:19.23,ease:"none"},134.533);
 tl.set("#c13_0",{opacity:1},134.533);tl.set("#c13_0",{opacity:0},137.969);
 tl.set("#c13_0_0",{color:"#f5b942"},134.533);tl.set("#c13_0_0",{color:"#e6e2f5"},134.915);
 tl.set("#c13_0_1",{color:"#f5b942"},134.915);tl.set("#c13_0_1",{color:"#e6e2f5"},135.296);
@@ -538,7 +539,7 @@ tl.set("#c13_5",{opacity:1},151.715);tl.set("#c13_5",{opacity:0},152.860);
 tl.set("#c13_5_0",{color:"#f5b942"},151.715);tl.set("#c13_5_0",{color:"#e6e2f5"},152.096);
 tl.set("#c13_5_1",{color:"#f5b942"},152.096);tl.set("#c13_5_1",{color:"#e6e2f5"},152.478);
 tl.set("#c13_5_2",{color:"#f5b942"},152.478);tl.set("#c13_5_2",{color:"#e6e2f5"},152.860);
-tl.fromTo("#s14_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:9.30,ease:"none"},153.760);
+tl.fromTo("#s14_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},153.760);tl.fromTo("#s14_i",{scale:1.0},{scale:1.04,duration:9.30,ease:"none"},153.760);
 tl.set("#c14_0",{opacity:1},154.260);tl.set("#c14_0",{opacity:0},158.220);
 tl.set("#c14_0_0",{color:"#f5b942"},154.260);tl.set("#c14_0_0",{color:"#e6e2f5"},154.700);
 tl.set("#c14_0_1",{color:"#f5b942"},154.700);tl.set("#c14_0_1",{color:"#e6e2f5"},155.140);
@@ -562,7 +563,7 @@ tl.set("#c14_1_8",{color:"#f5b942"},161.740);tl.set("#c14_1_8",{color:"#e6e2f5"}
 tl.set("#c14_2",{opacity:1},162.180);tl.set("#c14_2",{opacity:0},163.060);
 tl.set("#c14_2_0",{color:"#f5b942"},162.180);tl.set("#c14_2_0",{color:"#e6e2f5"},162.620);
 tl.set("#c14_2_1",{color:"#f5b942"},162.620);tl.set("#c14_2_1",{color:"#e6e2f5"},163.060);
-tl.fromTo("#s15_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:8.82,ease:"none"},163.060);
+tl.fromTo("#s15_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},163.060);tl.fromTo("#s15_i",{scale:1.0},{scale:1.04,duration:8.82,ease:"none"},163.060);
 tl.set("#c15_0",{opacity:1},163.060);tl.set("#c15_0",{opacity:0},167.020);
 tl.set("#c15_0_0",{color:"#f5b942"},163.060);tl.set("#c15_0_0",{color:"#e6e2f5"},163.500);
 tl.set("#c15_0_1",{color:"#f5b942"},163.500);tl.set("#c15_0_1",{color:"#e6e2f5"},163.940);
@@ -583,7 +584,7 @@ tl.set("#c15_1_5",{color:"#f5b942"},169.220);tl.set("#c15_1_5",{color:"#e6e2f5"}
 tl.set("#c15_1_6",{color:"#f5b942"},169.660);tl.set("#c15_1_6",{color:"#e6e2f5"},170.100);
 tl.set("#c15_1_7",{color:"#f5b942"},170.100);tl.set("#c15_1_7",{color:"#e6e2f5"},170.540);
 tl.set("#c15_1_8",{color:"#f5b942"},170.540);tl.set("#c15_1_8",{color:"#e6e2f5"},170.980);
-tl.fromTo("#s16_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:3.60,ease:"none"},171.880);
+tl.fromTo("#s16_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},171.880);tl.fromTo("#s16_i",{scale:1.0},{scale:1.04,duration:3.60,ease:"none"},171.880);
 tl.set("#c16_0",{opacity:1},172.380);tl.set("#c16_0",{opacity:0},175.484);
 tl.set("#c16_0_0",{color:"#f5b942"},172.380);tl.set("#c16_0_0",{color:"#e6e2f5"},172.725);
 tl.set("#c16_0_1",{color:"#f5b942"},172.725);tl.set("#c16_0_1",{color:"#e6e2f5"},173.070);
@@ -594,7 +595,7 @@ tl.set("#c16_0_5",{color:"#f5b942"},174.104);tl.set("#c16_0_5",{color:"#e6e2f5"}
 tl.set("#c16_0_6",{color:"#f5b942"},174.449);tl.set("#c16_0_6",{color:"#e6e2f5"},174.794);
 tl.set("#c16_0_7",{color:"#f5b942"},174.794);tl.set("#c16_0_7",{color:"#e6e2f5"},175.139);
 tl.set("#c16_0_8",{color:"#f5b942"},175.139);tl.set("#c16_0_8",{color:"#e6e2f5"},175.484);
-tl.fromTo("#s17_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:4.48,ease:"none"},175.484);
+tl.fromTo("#s17_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},175.484);tl.fromTo("#s17_i",{scale:1.0},{scale:1.04,duration:4.48,ease:"none"},175.484);
 tl.set("#c17_0",{opacity:1},175.484);tl.set("#c17_0",{opacity:0},178.588);
 tl.set("#c17_0_0",{color:"#f5b942"},175.484);tl.set("#c17_0_0",{color:"#e6e2f5"},175.829);
 tl.set("#c17_0_1",{color:"#f5b942"},175.829);tl.set("#c17_0_1",{color:"#e6e2f5"},176.174);
@@ -610,7 +611,7 @@ tl.set("#c17_1_0",{color:"#f5b942"},178.588);tl.set("#c17_1_0",{color:"#e6e2f5"}
 tl.set("#c17_1_1",{color:"#f5b942"},178.933);tl.set("#c17_1_1",{color:"#e6e2f5"},179.278);
 tl.set("#c17_1_2",{color:"#f5b942"},179.278);tl.set("#c17_1_2",{color:"#e6e2f5"},179.623);
 tl.set("#c17_1_3",{color:"#f5b942"},179.623);tl.set("#c17_1_3",{color:"#e6e2f5"},179.968);
-tl.fromTo("#s18_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:8.83,ease:"none"},179.968);
+tl.fromTo("#s18_i",{opacity:0},{opacity:1,duration:.35,ease:"power2.out"},179.968);tl.fromTo("#s18_i",{scale:1.0},{scale:1.04,duration:8.83,ease:"none"},179.968);
 tl.set("#c18_0",{opacity:1},179.968);tl.set("#c18_0",{opacity:0},183.072);
 tl.set("#c18_0_0",{color:"#f5b942"},179.968);tl.set("#c18_0_0",{color:"#e6e2f5"},180.312);
 tl.set("#c18_0_1",{color:"#f5b942"},180.312);tl.set("#c18_0_1",{color:"#e6e2f5"},180.657);
