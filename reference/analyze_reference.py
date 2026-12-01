@@ -55,7 +55,20 @@ def analyze(vid):
     return _measure({"id": vid, "title": meta[0], "channel": meta[1], "duration_sec": dur}, mp4, vtt, dur)
 
 
+
+def whisper_vtt(mp4, d):
+    """Transcribe mp4 to a .vtt in d with the whisper CLI when no caption track exists. Returns the vtt path or None."""
+    import shutil
+    if not mp4 or not shutil.which("whisper"):
+        return None
+    run(["whisper", mp4, "--model", "tiny", "--output_format", "vtt", "--output_dir", d])
+    return next(iter(glob.glob(f"{d}/*.vtt")), None)
+
 def _measure(out, mp4, vtt, dur):
+    if mp4 and not vtt:
+        vtt = whisper_vtt(mp4, os.path.dirname(os.path.abspath(mp4)))
+        if vtt:
+            out["transcript"] = "whisper-tiny (no caption track)"
     if mp4:
         r = run(["ffmpeg", "-i", mp4, "-vf", "select='gt(scene,0.30)',showinfo", "-an", "-f", "null", "-"])
         cuts = [float(x) for x in re.findall(r"pts_time:([\d.]+)", r.stderr)]
