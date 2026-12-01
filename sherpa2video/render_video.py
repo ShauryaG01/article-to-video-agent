@@ -161,7 +161,8 @@ def main(sp_path, sb_path, adir, out):
     from . import sound
     sound.mix(f"{tmp}/narr.wav", [x["t0"] for x in shots[1:]], [sc["start"] for sc in scenes[1:]], f"{tmp}/mix.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/f%05d.jpg", "-i", f"{tmp}/mix.wav",
-                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "24", "-c:a", "aac", "-b:a", "96k", "-shortest", out], check=True)
+                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "24", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
+                    "-c:a", "aac", "-b:a", "96k", "-shortest", out], check=True)
     json.dump({"total_sec": round(total, 1), "scenes": [{k: round(v, 2) if isinstance(v, float) else v for k, v in s.items()} for s in scenes]},
               open(os.path.splitext(out)[0] + "_timing.json", "w"), indent=1)
     print(out, round(total, 1))

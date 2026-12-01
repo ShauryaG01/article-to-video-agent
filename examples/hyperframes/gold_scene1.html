@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; }
+      body { background: linear-gradient(180deg, #0e1630 0%, #1c2850 100%); font-family: "Helvetica Neue", Arial, sans-serif; }
+      #root { position: relative; width: 1920px; height: 1080px; }
+      .clip { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+      .amber { color: #f5b942; }
+      .soft { color: #e6e2f5; }
+      .scene-label { position: absolute; top: 40px; left: 60px; color: #f5b942; font-size: 28px; opacity: .9; }
+      .quote-mark { font-size: 260px; color: #f5b942; line-height: 1; position: absolute; top: 120px; left: 220px; }
+      .quote { max-width: 1150px; font-size: 64px; font-weight: 700; color: #fff; text-align: left; line-height: 1.25; }
+      .attrib { margin-top: 40px; font-size: 30px; color: #b9b3d6; }
+      .counter { font-size: 200px; font-weight: 800; color: #f5b942; }
+      .counter-sub { font-size: 56px; color: #e6e2f5; margin-top: 10px; }
+      .trophy { font-size: 150px; margin-right: 80px; }
+      .badge-ring { width: 380px; height: 380px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ffd97a, #d9962b); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 90px rgba(245,185,66,.35); }
+      .badge-ring span { font-size: 74px; font-weight: 800; color: #5c3d0a; letter-spacing: .04em; }
+      .ready { font-size: 52px; color: #fff; margin-top: 60px; font-weight: 600; }
+      .caption-in { text-align: center; font-size: 40px; color: #e6e2f5; max-width: 1600px; }
+      .caption-in b { color: #f5b942; font-weight: 700; }
+      .progress { position: absolute; left: 0; bottom: 0; height: 10px; background: #f5b942; width: 0%; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="23" data-width="1920" data-height="1080">
+
+      <div class="clip" data-start="0" data-duration="10.4" data-track-index="0" id="shot1">
+        <div class="scene-label">01 &nbsp;The test</div>
+        <div class="quote-mark">&ldquo;</div>
+        <div style="margin-left:120px">
+          <div class="quote" id="quoteText">If we have to read your whole show to understand your application, <span class="amber">the application isn't doing its job.</span></div>
+          <div class="attrib">Sherpa editor, on Gold applications</div>
+        </div>
+      </div>
+
+      <div class="clip" data-start="10.4" data-duration="6.9" data-track-index="0" id="shot2">
+        <div class="scene-label">01 &nbsp;The test</div>
+        <div style="display:flex;align-items:center">
+          <div class="trophy">&#127942;</div>
+          <div>
+            <div class="counter" id="counter">0</div>
+            <div class="counter-sub">words</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="clip" data-start="17.3" data-duration="5.7" data-track-index="0" id="shot3">
+        <div class="scene-label">01 &nbsp;The test</div>
+        <div style="display:flex;flex-direction:column;align-items:center">
+          <div class="badge-ring" id="badge"><span>GOLD</span></div>
+          <div class="ready">Once your story reaches that milestone, <span class="amber">you're ready to apply.</span></div>
+        </div>
+      </div>
+
+      <div class="clip" data-start="0" data-duration="23" data-track-index="1" style="align-items:flex-end;justify-content:center;padding-bottom:70px"><div class="caption-in" id="caption"></div></div>
+      <div class="progress" data-start="0" data-duration="23" data-track-index="2" id="progress"></div>
+      <audio src="assets/narration.wav" data-start="0.4"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      // shot 1: quote builds in
+      tl.fromTo("#quoteText", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 0.4);
+      tl.fromTo(".attrib", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 1.1);
+
+      // shot 2: counter 0 -> 50,000
+      const c = { v: 0 };
+      tl.to(c, { v: 50000, duration: 2.2, ease: "power2.out",
+        onUpdate: () => { document.getElementById("counter").textContent = Math.round(c.v).toLocaleString("en-US"); } }, 10.6);
+      tl.fromTo("#shot2 .trophy", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.6, ease: "back.out(1.6)" }, 10.5);
+
+      // shot 3: badge pop
+      tl.fromTo("#badge", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.8, ease: "back.out(1.4)" }, 17.5);
+      tl.fromTo("#shot3 .ready", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6 }, 18.2);
+
+      // captions (phrase-level)
+      const caps = [
+        [0.4, "Here is a line worth keeping in mind before you apply."],
+        [3.6, '"If we have to read your whole show to understand your application, <b>the application isn\'t doing its job.</b>"'],
+        [10.6, "Fifty thousand words. That's a lot of late nights, a lot of <b>cliffhangers</b>,"],
+        [14.4, "and probably a lot of <b>coffee</b>."],
+        [17.5, "Once your story has reached that milestone, you're <b>ready to apply for a Gold contract</b>."],
+      ];
+      const capEl = document.getElementById("caption");
+      caps.forEach(([t, html], i) => {
+        tl.call(() => { capEl.innerHTML = html; }, null, t);
+        tl.fromTo(capEl, { opacity: 0 }, { opacity: 1, duration: 0.25 }, t);
+      });
+
+      // progress bar
+      tl.to("#progress", { width: "100%", duration: 23, ease: "none" }, 0);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
