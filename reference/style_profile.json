@@ -1,0 +1,14 @@
+{
+  "status": "design defaults, NOT measured from reference videos yet",
+  "why": "YouTube blocked yt-dlp from the build environment (bot check), so reference analysis could not run there. Run reference/analyze_reference.py (with S2V_COOKIES) to write style_profile.measured.json, which the pipeline prefers when present.",
+  "suggested_references": [
+    {"id": "HHuTrcXNxOk", "title": "Which is stronger: Glue or tape? (TED-Ed)", "duration_sec": 291},
+    {"id": "qD0_yWgifDM", "title": "The science of spiciness (TED-Ed)", "duration_sec": 235},
+    {"id": "l_NYrWqUR40", "title": "3 tips to boost your confidence (TED-Ed)", "duration_sec": 257}
+  ],
+  "targets": {
+    "wpm": 150,
+    "median_shot_sec": 6,
+    "hook": "first spoken line lands inside 5 seconds; open on a concrete situation or the article's own example, not a title card"
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "url": "https://sherpa.pocketfm.com/academy/getting-started/sherpa-in-five-minutes",
+  "title": "How to use Sherpa in 5 minutes",
+  "subtitle": "How to find your way around Sherpa, from your first idea to your first draft",
+  "module": "Getting started",
+  "read_time": "4 min read",
+  "level": "Beginner",
+  "in_short": [
+    "Sherpa opens on a conversation. Type or say a story idea, and it helps you shape it into a series.",
+    "Your work lives in three places: Home, your series page, and the editor.",
+    "The editor has three parts: Sherpa chat on the left, your episode in the middle, and your Storyboard, Notes, and Feedback on the right.",
+    "Your series page tracks your progress toward a contract, with free coins along the way.",
+    "Help is in the editor's menu: a guided tour, a how-to, and a form to reach Writer Support."
+  ],
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "(intro)",
+      "level": 2,
+      "blocks": [
+        {
+          "id": "S1.P1",
+          "kind": "paragraph",
+          "text": "The first time you sign in to Sherpa, you won't see a form. You'll see a box that says \"Explore a story idea with Sherpa\", with sample ideas typing themselves out above it. One of them reads: \"Or the weakest student unlocking limitless powers.\"",
+          "source": ""
+        },
+        {
+          "id": "S1.P2",
+          "kind": "paragraph",
+          "text": "That's a hint about how Sherpa wants you to start. Sherpa starts from an idea, so you don't need a finished plan before you begin. You can type an idea, say it with voice chat, or drop in files you've already written, and build the series from there. Here's where everything lives once you do.",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Home",
+      "level": 2,
+      "blocks": [
+        {
+          "id": "S2.P1",
+          "kind": "paragraph",
+          "text": "Home is your starting point. From top to bottom:",
+          "source": ""
+        },
+        {
+          "id": "S2.L2",
+          "kind": "list_item",
+          "text": "The idea box. Type a story idea and press Let's start, or use voice chat. Recent chats brings back earlier conversations.",
+          "source": ""
+        },
+        {
+          "id": "S2.L3",
+          "kind": "list_item",
+          "text": "\"Drop your files to build your story world.\" Upload notes or chapters you've already written",
+          "source": ""
+        },
+        {
+          "id": "S2.L4",
+          "kind": "list_item",
+          "text": "Contests. Live writing contests, with prize money and a genre filter.",
+          "source": ""
+        },
+        {
+          "id": "S2.L5",
+          "kind": "list_item",
+          "text": "Your series. Every series you've started, with a shortcut to each one.",
+          "source": ""
+        },
+        {
+          "id": "S2.P6",
+          "kind": "paragraph",
+          "text": "The language selector sits at the top right. Choose the language you want to write in before you start a series.",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Your series page",
+      "level": 2,
+      "blocks": [
+        {
+          "id": "S3.P1",
+          "kind": "paragraph",
+          "text": "Open a series from Home, or from the Series tab. This page is your series at a glance.",
+          "source": ""
+        },
+        {
+          "id": "S3.L2",
+          "kind": "list_item",
+          "text": "The numbers. Total words, total listeners, and earnings.",
+          "source": ""
+        },
+        {
+          "id": "S3.L3",
+          "kind": "list_item",
+          "text": "Share audio trailer and Post an update. Updates appear on your series page for fans to see.",
+          "source": ""
+        },
+        {
+          "id": "S3.L4",
+          "kind": "list_item",
+          "text": "The trophy icon. Your contest, if the series is in one.",
+          "source": ""
+        },
+        {
+          "id": "S3.L5",
+          "kind": "list_item",
+          "text": "More options. Edit series (title, description, tags, genre, and status), Delete, and Help.",
+          "source": ""
+        },
+        {
+          "id": "S3.L6",
+          "kind": "list_item",
+          "text": "Episodes. Three tabs: Published, Drafts, and Notes. New episode starts a fresh draft.",
+          "source": ""
+        },
+        {
+          "id": "S3.P7",
+          "kind": "paragraph",
+          "text": "The Drafts tab shows three rules. You can keep up to three draft episodes at a time. You publish them in order. And Sherpa asks for at least 1,000 words per draft to give you better suggestions.",
+          "source": ""
+        },
+        {
+          "id": "S3.P8",
+          "kind": "paragraph",
+          "text": "Tap Track progress to see your \"Journey to top writer\". It's a ladder of milestones: publish your first episode, then 10,000 words to unlock more covers, 30,000 words for 150 free coins, and 300 coins at every 20,000 words after 50,000. At 100,000 words, you’ll get a reminder about applying for a Gold contract. You can already apply from 50,000 words ( When can I apply? ), and 100,000 is a reminder, not another review threshold. See also Do I need to wait for 100,000 or 150,000 words? . The ladder is a good way to see your series the way we do: as a long story, measured in published words.",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "The editor",
+      "level": 2,
+      "blocks": [
+        {
+          "id": "S4.P1",
+          "kind": "paragraph",
+          "text": "Open a draft, and you're in the editor. It has three parts.",
+          "source": ""
+        },
+        {
+          "id": "S4.T2",
+          "kind": "table_row",
+          "text": "Where: Left: Sherpa chat; What it does: Brainstorm ideas, settle your outline, or ask Sherpa to draft an episode. \"Sherpa chat uses AI and can make mistakes.\"",
+          "source": ""
+        },
+        {
+          "id": "S4.T3",
+          "kind": "table_row",
+          "text": "Where: Middle: your episode; What it does: Write and edit. Above the text: undo, redo, zoom, the word count, spelling marks, and Version history",
+          "source": ""
+        },
+        {
+          "id": "S4.T4",
+          "kind": "table_row",
+          "text": "Where: Right: Storyboard, Notes, Feedback; What it does: Storyboard holds your core idea, characters, world, and story direction. Notes keeps anything you want close while writing. Feedback reviews your episode's structure, pacing, prose, and spelling",
+          "source": ""
+        },
+        {
+          "id": "S4.P5",
+          "kind": "paragraph",
+          "text": "Two buttons sit at the top. Publish sends the episode live. It stays grey until the episode has a title. The menu beside it holds Help & Support, How to use Sherpa, and Show tutorial.",
+          "source": ""
+        },
+        {
+          "id": "S4.P6",
+          "kind": "paragraph",
+          "text": "Start with the Storyboard, because it's what the rest of Sherpa works from. Sherpa calls it \"your story's foundation\". It shows your central conflict, your current arc, and your episodes grouped into sequences. A clear storyboard makes every chat and every feedback pass more useful.",
+          "source": ""
+        },
+        {
+          "id": "S4.P7",
+          "kind": "paragraph",
+          "text": "Version history keeps earlier versions of the episode, each with its time and word count. If a revision goes wrong, you can look back.",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Your first ten minutes, in five steps",
+      "level": 2,
+      "blocks": [
+        {
+          "id": "S5.L1",
+          "kind": "list_item",
+          "text": "Pick your language at the top right of Home",
+          "source": ""
+        },
+        {
+          "id": "S5.L2",
+          "kind": "list_item",
+          "text": "Start from an idea. Type it in the idea box, or open New series under the Series tab.",
+          "source": ""
+        },
+        {
+          "id": "S5.L3",
+          "kind": "list_item",
+          "text": "Fill in your series details. A title of up to 25 characters, a description, a genre and subgenre, and two confirmations: the work is your own, and it has no sexual content unsuitable for readers under 18.",
+          "source": ""
+        },
+        {
+          "id": "S5.L4",
+          "kind": "list_item",
+          "text": "Open the Storyboard and check that Sherpa has your lead, your conflict, and your setting right. Fix anything it got wrong.",
+          "source": ""
+        },
+        {
+          "id": "S5.L5",
+          "kind": "list_item",
+          "text": "Open your first draft and write, or ask Sherpa in chat to help you plan the opening scene",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "When you're stuck",
+      "level": 2,
+      "blocks": [
+        {
+          "id": "S6.L1",
+          "kind": "list_item",
+          "text": "Take the tour. In the editor's menu, Show tutorial walks you through the Storyboard, Notes, Feedback, chat, and editor in five short steps.",
+          "source": ""
+        },
+        {
+          "id": "S6.L2",
+          "kind": "list_item",
+          "text": "Check the FAQ. It covers publishing, voices, covers, contests, contracts, and payments",
+          "source": ""
+        },
+        {
+          "id": "S6.L3",
+          "kind": "list_item",
+          "text": "Contact Writer Support. Help & Support in the editor's menu opens a form. Pick an issue category, name the series, and describe the problem.",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Mistakes to avoid",
+      "level": 2,
+      "blocks": [
+        {
+          "id": "S7.L1",
+          "kind": "list_item",
+          "text": "Waiting for a perfect plan. Sherpa is built to help you shape a rough idea. Start with one line.",
+          "source": ""
+        },
+        {
+          "id": "S7.L2",
+          "kind": "list_item",
+          "text": "Skipping the Storyboard. Chat and feedback lean on it. If it's wrong, the suggestions will be too.",
+          "source": ""
+        },
+        {
+          "id": "S7.L3",
+          "kind": "list_item",
+          "text": "Losing track of drafts. You can hold three at a time, and they publish in order. Keep them in sequence.",
+          "source": ""
+        },
+        {
+          "id": "S7.L4",
+          "kind": "list_item",
+          "text": "Trusting every suggestion. Sherpa can make mistakes. Read what it writes the way you'd read a co-writer's draft.",
+          "source": ""
+        },
+        {
+          "id": "S7.P5",
+          "kind": "paragraph",
+          "text": "Try it now: type your story idea into the box on Home in one sentence, and see what Sherpa asks you next.",
+          "source": ""
+        }
+      ]
+    }
+  ]
+}

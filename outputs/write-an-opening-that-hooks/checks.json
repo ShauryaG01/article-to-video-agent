@@ -1,0 +1,13 @@
+{
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "runtime_sec": 231,
+    "scenes": 11,
+    "vo_words": 469,
+    "vo_wpm": 122,
+    "flags": 4,
+    "in_short_covered": "5/5"
+  },
+  "repair_rounds": 0
+}

@@ -1,0 +1,518 @@
+{
+  "title": "How does Pocket FM decide who hears my story?",
+  "central_idea": "Pocket FM shows a new series to a small group first and widens the circle only if those listeners keep going, so genre, title, cover, description and the first episodes decide how far a series travels.",
+  "audience": "Writers on Sherpa publishing or planning their first series",
+  "key_points": [
+    {
+      "text": "A small first group decides whether more people hear the series",
+      "refs": [
+        "IS1",
+        "IS2"
+      ]
+    },
+    {
+      "text": "Genre, title, cover and description choose the first group",
+      "refs": [
+        "IS3",
+        "S3.L2"
+      ]
+    },
+    {
+      "text": "Episode 1 to Episode 2 is the biggest drop",
+      "refs": [
+        "S4.P1",
+        "S4.P2"
+      ]
+    },
+    {
+      "text": "Publish regularly",
+      "refs": [
+        "IS4",
+        "S5.L3"
+      ]
+    },
+    {
+      "text": "50,000 words is when the system has enough to find your audience",
+      "refs": [
+        "IS5",
+        "S6.L3"
+      ]
+    }
+  ],
+  "examples_used": [
+    {
+      "text": "A fantasy fan and a contract-marriage romance",
+      "refs": [
+        "S3.P6"
+      ]
+    }
+  ],
+  "target_runtime_sec": 236,
+  "scenes": [
+    {
+      "n": 1,
+      "title": "Episode 1 goes live",
+      "start_sec": 0,
+      "duration_sec": 22,
+      "voiceover": "Say you publish Episode 1 tonight. By tomorrow, a few dozen people have pressed play on it. You'll never meet them, but between them they're about to make the most important decision your series will face this month: whether anyone else gets to hear it.",
+      "bgm": "Curious, minimal synth pulse",
+      "sfx": [
+        "Phone chime",
+        "Soft pops as dots appear"
+      ],
+      "visual": {
+        "description": "Deep teal background, white type, orange accent, concentric-circle motif. A phone with a glowing 'Episode 1' card. Small dots (listeners) float in from the edges and a play triangle pulses on each. A question text fades in over them.",
+        "on_screen_text": "Will anyone else get to hear it?",
+        "layout": "Phone center, dots orbiting"
+      },
+      "transition_out": "Dots collapse into a circle",
+      "source_refs": [
+        "S1.P1"
+      ],
+      "claims": [
+        {
+          "text": "Say you publish Episode 1 tonight.",
+          "refs": [
+            "S1.P1"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "By tomorrow, a few dozen people have pressed play on it.",
+          "refs": [
+            "S1.P1"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "whether anyone else gets to hear it",
+          "refs": [
+            "S1.P1"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Discovery in circles",
+      "start_sec": 22,
+      "duration_sec": 22,
+      "voiceover": "Your series doesn't go out to everyone at once. It goes to a small group, and that group's listening decides who hears it next. Our system works out what your series is, picks the listeners most likely to enjoy it, and shows it to a small group first.",
+      "bgm": "Pulse gains a soft beat",
+      "sfx": [
+        "Whoosh for each arrow"
+      ],
+      "visual": {
+        "description": "Deep teal background, white type, orange accent, concentric-circle motif. A single small circle labelled 'first group' glows. Arrows come from three labelled inputs: WHAT IT IS, WHO WOULD ENJOY IT, SHOW A SMALL GROUP.",
+        "on_screen_text": "A small group first",
+        "layout": "Diagram, left to right"
+      },
+      "transition_out": "Zoom out to reveal more circles",
+      "source_refs": [
+        "S1.P2",
+        "IS1"
+      ],
+      "claims": [
+        {
+          "text": "Your series doesn't go out to everyone at once.",
+          "refs": [
+            "S1.P2"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "It goes to a small group, and that group's listening decides who hears it next.",
+          "refs": [
+            "S1.P2"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "our system works out what your series is, picks the listeners most likely to enjoy it, and shows it to a small group first",
+          "refs": [
+            "IS1"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "The widening circle",
+      "start_sec": 44,
+      "duration_sec": 26,
+      "voiceover": "The system waits for at least 30 to 40 people to start listening. Then it watches what they do. If they keep going, it shows your series to more people like them. 30 to 40 becomes 100, then 300, then 1,000, and so on. Each circle of listeners earns you the next one.",
+      "bgm": "Beat builds as the rings expand",
+      "sfx": [
+        "Rising whoosh per ring",
+        "Ping at each label"
+      ],
+      "visual": {
+        "description": "Deep teal background, white type, orange accent, concentric-circle motif. Concentric rings expand outward in steps with the labels 30-40, 100, 300, 1,000 appearing on each ring, a small 'keep going?' check at each step.",
+        "on_screen_text": "30 to 40  >  100  >  300  >  1,000",
+        "layout": "Radial diagram"
+      },
+      "transition_out": "Rings fade to a single dot",
+      "source_refs": [
+        "S2.L5",
+        "S2.L6",
+        "S2.L7",
+        "S2.P8",
+        "IS2"
+      ],
+      "claims": [
+        {
+          "text": "It waits for at least 30 to 40 people to start listening.",
+          "refs": [
+            "S2.L5"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "30 to 40 becomes 100, then 300, then 1,000, and so on.",
+          "refs": [
+            "S2.L7"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Each circle of listeners earns you the next one.",
+          "refs": [
+            "S2.P8"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Who your first group is",
+      "start_sec": 70,
+      "duration_sec": 24,
+      "voiceover": "Who is in that first group? Four things you write before anyone listens decide it. Your genre. Your title. Your description. Your cover. Choose the genre your first episodes deliver. Picking a bigger genre to reach more people does reach more people, but they're the wrong people.",
+      "bgm": "Beat steady",
+      "sfx": [
+        "Card flip click"
+      ],
+      "visual": {
+        "description": "Deep teal background, white type, orange accent, concentric-circle motif. Four cards flip over in a row: GENRE (a shelf icon), TITLE (a title with the word 'System'), DESCRIPTION (three lines of text), COVER (a small square). The 'bigger genre' line is shown as a crowd of icons with a red outline.",
+        "on_screen_text": "Genre | Title | Description | Cover",
+        "layout": "Four-card row"
+      },
+      "transition_out": "Cards slide off to the right",
+      "source_refs": [
+        "S3.P1",
+        "S3.L2",
+        "S3.L3",
+        "S3.L4",
+        "S3.L5",
+        "S3.P6",
+        "IS3"
+      ],
+      "claims": [
+        {
+          "text": "Choose the genre your first episodes deliver.",
+          "refs": [
+            "S3.L2"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Picking a bigger genre to reach more people does reach more people, but they're the wrong people.",
+          "refs": [
+            "S3.P6"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The wrong first group",
+      "start_sec": 94,
+      "duration_sec": 18,
+      "voiceover": "A fantasy fan who presses play on a contract-marriage romance stops after one episode. To the system, that looks like your story didn't hold listeners, when really it reached people who were never going to like it.",
+      "bgm": "Beat drops to bass only",
+      "sfx": [
+        "Door-close thud"
+      ],
+      "visual": {
+        "description": "Deep teal background, white type, orange accent, concentric-circle motif. A fantasy fan icon taps play on a romance cover, then walks out of frame after a single episode counter 'Ep 1'. A downward line chart appears beside it.",
+        "on_screen_text": "Reached the wrong people",
+        "layout": "Left: icon and cover. Right: falling chart"
+      },
+      "transition_out": "Cut",
+      "source_refs": [
+        "S3.P6"
+      ],
+      "claims": [
+        {
+          "text": "A fantasy fan who presses play on a contract-marriage romance stops after one episode.",
+          "refs": [
+            "S3.P6"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Episode 1 to Episode 2",
+      "start_sec": 112,
+      "duration_sec": 30,
+      "voiceover": "The first place listeners can stop is between Episode 1 and Episode 2, and in every one of our biggest shows, that's where the biggest drop is. Even among shows that have earned more than a million dollars, somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2. Past Episode 10, most episodes keep at least 97 of every 100 listeners.",
+      "bgm": "Beat returns, tension",
+      "sfx": [
+        "Bar-grow ticks"
+      ],
+      "visual": {
+        "description": "Deep teal background, white type, orange accent, concentric-circle motif. A bar chart drawn from the article's numbers only: Episode 1 bar at 100, a shaded band from 45 to 80 on the Episode 2 bar, then flat bars at 97 and above after Episode 10. Labels use the article's words 'about 45 to 80 of every 100'.",
+        "on_screen_text": "About 45 to 80 of every 100 press play on Episode 2",
+        "layout": "Chart center, one callout"
+      },
+      "transition_out": "Wipe left",
+      "source_refs": [
+        "S4.P1",
+        "S4.P2"
+      ],
+      "claims": [
+        {
+          "text": "somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2",
+          "refs": [
+            "S4.P2"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "past Episode 10, most episodes keep at least 97 of every 100 listeners",
+          "refs": [
+            "S4.P2"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "What to do about it",
+      "start_sec": 142,
+      "duration_sec": 22,
+      "voiceover": "End Episode 1 on something a listener has to resolve. A question, a threat, a choice, a reveal. Get to your story's promise fast. If your series is about revenge, the betrayal belongs in the opening episodes, not Episode 15. Keep the first ten episodes tight.",
+      "bgm": "Beat at full energy",
+      "sfx": [
+        "Card whoosh"
+      ],
+      "visual": {
+        "description": "Deep teal background, white type, orange accent, concentric-circle motif. Three action cards slide in: END EPISODE 1 ON SOMETHING TO RESOLVE, REACH THE PROMISE FAST, KEEP THE FIRST TEN EPISODES TIGHT. The word 'betrayal' slides from 'Episode 15' to 'Episode 1'.",
+        "on_screen_text": "Resolve | Promise fast | Ten tight episodes",
+        "layout": "Three action cards"
+      },
+      "transition_out": "Cards stack and fly out",
+      "source_refs": [
+        "S4.P3",
+        "S4.L4",
+        "S4.L5",
+        "S4.L6"
+      ],
+      "claims": [
+        {
+          "text": "End Episode 1 on something a listener has to resolve.",
+          "refs": [
+            "S4.L4"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "A question, a threat, a choice, a reveal.",
+          "refs": [
+            "S4.L4"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "If your series is about revenge, the betrayal belongs in the opening episodes, not Episode 15.",
+          "refs": [
+            "S4.L5"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Keep the first ten episodes tight.",
+          "refs": [
+            "S4.L6"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Keep publishing",
+      "start_sec": 164,
+      "duration_sec": 22,
+      "voiceover": "Publishing regularly keeps the system interested. Visibility depends on you continuing to publish. A series that stops updating gives the system, and its listeners, nothing new to come back for. Nothing guarantees that a series is featured, and a feature isn't something you can request.",
+      "bgm": "Beat steady",
+      "sfx": [
+        "Tile drop thuds",
+        "Power-down tone when tiles stop"
+      ],
+      "visual": {
+        "description": "Deep teal background, white type, orange accent, concentric-circle motif. A calendar with new-episode tiles dropping in every few days, then the tiles stop and the series card dims. A small note: 'No guarantees, no feature requests.'",
+        "on_screen_text": "New episodes keep it visible",
+        "layout": "Calendar grid"
+      },
+      "transition_out": "Fade",
+      "source_refs": [
+        "S5.P1",
+        "S5.L3",
+        "S5.P4",
+        "IS4"
+      ],
+      "claims": [
+        {
+          "text": "Visibility depends on you continuing to publish.",
+          "refs": [
+            "S5.L3"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Nothing guarantees that a series is featured, and a feature isn't something you can request.",
+          "refs": [
+            "S5.P4"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Milestones",
+      "start_sec": 186,
+      "duration_sec": 24,
+      "voiceover": "Three milestones. Your first chapter: your series goes live. At 25,000 words, we review the series against our content guidelines. At 50,000 words, the system has seen enough of your story, and enough early listeners, to start finding your audience properly. Don't judge your series by its numbers before this point.",
+      "bgm": "Beat builds toward the finish",
+      "sfx": [
+        "Footsteps",
+        "Signpost thunk"
+      ],
+      "visual": {
+        "description": "Deep teal background, white type, orange accent, concentric-circle motif. A road with three signposts: FIRST CHAPTER, 25,000 WORDS, 50,000 WORDS. A gold-contract icon sits on the last one. A small warning sign reads 'Don't judge the numbers before here.'",
+        "on_screen_text": "First chapter | 25,000 words | 50,000 words",
+        "layout": "Horizontal road"
+      },
+      "transition_out": "Pan to the 50,000 sign",
+      "source_refs": [
+        "S6.L1",
+        "S6.L2",
+        "S6.L3",
+        "IS5"
+      ],
+      "claims": [
+        {
+          "text": "25,000 words: we review the series against our content guidelines.",
+          "refs": [
+            "S6.L2"
+          ],
+          "support": "paraphrase"
+        },
+        {
+          "text": "Don't judge your series by its numbers before this point.",
+          "refs": [
+            "S6.L3"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "What works against you",
+      "start_sec": 210,
+      "duration_sec": 26,
+      "voiceover": "Things that work against you: changing your title again and again, picking the genre with the biggest audience instead of the right one, slow openings, and long gaps between episodes. Before you publish your next series, read your title, cover, and description as a stranger would, and ask whether they promise the same story your first episode delivers.",
+      "bgm": "Music resolves",
+      "sfx": [
+        "Swipe whoosh",
+        "Final chime"
+      ],
+      "visual": {
+        "description": "Deep teal background, white type, orange accent, concentric-circle motif. Four red-tag cards: TITLE CHANGES, WRONG GENRE, SLOW OPENINGS, LONG GAPS. They swipe away; a title, cover and description mock-up of a series appears with a question under it.",
+        "on_screen_text": "Do they promise the same story your first episode delivers?",
+        "layout": "Cards then a mock-up"
+      },
+      "transition_out": "Fade to black",
+      "source_refs": [
+        "S7.L1",
+        "S7.L2",
+        "S7.L3",
+        "S7.L4",
+        "S7.P6"
+      ],
+      "claims": [
+        {
+          "text": "Changing your title again and again.",
+          "refs": [
+            "S7.L1"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Long gaps between episodes.",
+          "refs": [
+            "S7.L4"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Before you publish your next series, read your title, cover, and description as a stranger would, and ask whether they promise the same story your first episode delivers.",
+          "refs": [
+            "S7.P6"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "type": "uncertain",
+      "note": "The article gives '30 to 40' as the point where the system starts judging ('at least'), and '100, then 300, then 1,000, and so on' as an illustration. The video repeats these as stated and does not claim exact thresholds.",
+      "refs": [
+        "S2.L5",
+        "S2.L7"
+      ]
+    },
+    {
+      "type": "uncertain",
+      "note": "The 45 to 80 figure is described as 'about' and only for shows that have earned more than a million dollars. The chart band is labelled the same way.",
+      "refs": [
+        "S4.P2"
+      ]
+    },
+    {
+      "type": "omitted",
+      "note": "The article also says the 'Can I share my story outside the app?' article is next up, and that Gold applications open at 50,000 words (IS5 mentions it). The video names the 50,000-word milestone only.",
+      "refs": [
+        "S6.L3",
+        "IS5"
+      ]
+    },
+    {
+      "type": "omitted",
+      "note": "The article's longer genre/title/description advice (for example the 'System', 'Alpha' and 'Billionaire' title cues, S3.L3) is reduced to one line per element.",
+      "refs": [
+        "S3.L3",
+        "S3.L4"
+      ]
+    },
+    {
+      "type": "visual_license",
+      "note": "The chart is drawn from the article's figures only. No Pocket FM app screenshots or real show covers are used.",
+      "refs": [
+        "S4.P2"
+      ]
+    }
+  ]
+}

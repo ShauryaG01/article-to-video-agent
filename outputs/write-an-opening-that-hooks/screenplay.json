@@ -1,0 +1,625 @@
+{
+  "title": "Hook a new listener in your first 130 words",
+  "central_idea": "A new listener decides whether to keep going in about the first 130 words, so open on a moment where something changes, with your lead in it, one promise that matches the title, and one question left open.",
+  "audience": "New writers on Pocket FM's Sherpa, watching on a phone",
+  "key_points": [
+    {
+      "text": "The first minute is about 130 words and decides whether a listener continues",
+      "refs": [
+        "IS1"
+      ]
+    },
+    {
+      "text": "Open where something changes with your lead in the first lines",
+      "refs": [
+        "IS2",
+        "S3.L1",
+        "S3.L2"
+      ]
+    },
+    {
+      "text": "One promise that matches the title, and one open question",
+      "refs": [
+        "IS3",
+        "S3.L3",
+        "S3.L4"
+      ]
+    },
+    {
+      "text": "There are many ways in",
+      "refs": [
+        "IS4"
+      ]
+    },
+    {
+      "text": "Read it aloud and time it",
+      "refs": [
+        "IS5",
+        "S3.L5"
+      ]
+    }
+  ],
+  "examples_used": [
+    {
+      "text": "Her Secret Twins opening",
+      "refs": [
+        "S1.E2"
+      ]
+    },
+    {
+      "text": "Weakest Beast Tamer opening",
+      "refs": [
+        "S5.E2"
+      ]
+    },
+    {
+      "text": "The Godfather's Son opening",
+      "refs": [
+        "S6.E2"
+      ]
+    },
+    {
+      "text": "Bride of a Dragon opening",
+      "refs": [
+        "S7.E2"
+      ]
+    },
+    {
+      "text": "My Super Opulent System opening",
+      "refs": [
+        "S9.E2"
+      ]
+    }
+  ],
+  "target_runtime_sec": 231,
+  "scenes": [
+    {
+      "n": 1,
+      "title": "Cold open: Sophia",
+      "start_sec": 0,
+      "duration_sec": 16,
+      "voiceover": "Sophia has been married to Victor for three years, and he has never touched her. Tomorrow she'll let him go back to the woman he really loves. Tonight, she asks for one thing.",
+      "bgm": "Low, tense piano pad, sparse, builds slowly",
+      "sfx": [
+        "Soft room-tone hiss",
+        "Single heartbeat thud on 'one thing'"
+      ],
+      "visual": {
+        "description": "Dark purple gradient background, white sans-serif type, amber accent. Black screen. The opening paragraph types on line by line like a script, a thin audio waveform pulses under it. Small credit bottom-left: the show name and episode.",
+        "on_screen_text": "Her Secret Twins, Episode 1, Romance",
+        "layout": "Centered kinetic text, lower-third source tag"
+      },
+      "transition_out": "Hard cut to black",
+      "source_refs": [
+        "S1.P1",
+        "S1.E2"
+      ],
+      "claims": [
+        {
+          "text": "Sophia has been married to Victor for three years, and he has never touched her.",
+          "refs": [
+            "S1.P1"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Tomorrow she'll let him go back to the woman he really loves.",
+          "refs": [
+            "S1.P1"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Tonight, she asks for one thing.",
+          "refs": [
+            "S1.P1"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "What you just learned",
+      "start_sec": 16,
+      "duration_sec": 24,
+      "voiceover": "That's the first 100 words of the show. In that time you learn who she is, what she wants, what's in the way, and that her marriage ends tomorrow. Your first minute is about 130 words of script. That's all a new listener hears before deciding whether to keep going.",
+      "bgm": "Piano continues, a light pulse enters",
+      "sfx": [
+        "Pen-click as each underline lands",
+        "Stopwatch tick for two seconds"
+      ],
+      "visual": {
+        "description": "Dark purple gradient background, white sans-serif type, amber accent. Four labels pop onto the paragraph in turn as underlines: WHO SHE IS, WHAT SHE WANTS, WHAT'S IN THE WAY, ENDS TOMORROW. Then the text collapses into a stopwatch ring that fills over one minute with '130 words' in the middle.",
+        "on_screen_text": "130 words = your first minute",
+        "layout": "Paragraph left, stopwatch right"
+      },
+      "transition_out": "Whip pan to a phone screen",
+      "source_refs": [
+        "S1.P3",
+        "IS1"
+      ],
+      "claims": [
+        {
+          "text": "That's the first 100 words of the show.",
+          "refs": [
+            "S1.P3"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Your first minute is about 130 words of script.",
+          "refs": [
+            "IS1"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Why the opening matters in audio",
+      "start_sec": 40,
+      "duration_sec": 22,
+      "voiceover": "A reader can flip ahead. A listener can't. In audio, your opening lines do the job a book's cover and blurb do in a bookstore. They tell the listener what kind of story this is and give them a reason to listen to the next line.",
+      "bgm": "Pulse sets into a light, steady groove",
+      "sfx": [
+        "Page flip on the book",
+        "Soft tap on the play button"
+      ],
+      "visual": {
+        "description": "Dark purple gradient background, white sans-serif type, amber accent. A paperback with cover and blurb on the left, a phone showing a play button on the right. The book cover slides away and is replaced by a waveform labelled 'your opening lines'.",
+        "on_screen_text": "Your opening lines = cover + blurb",
+        "layout": "Split screen, 50/50"
+      },
+      "transition_out": "Swipe left",
+      "source_refs": [
+        "S2.P2"
+      ],
+      "claims": [
+        {
+          "text": "A reader can flip ahead or glance at the length of a chapter. A listener can't.",
+          "refs": [
+            "S2.P2"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "In audio, your opening lines do the job a book's cover and blurb do in a bookstore.",
+          "refs": [
+            "S2.P2"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Five steps, part one",
+      "start_sec": 62,
+      "duration_sec": 24,
+      "voiceover": "Here is the recipe, in five steps. One: start where something changes. Two: put your lead in the first lines, and let us hear them speak or think. Three: make one promise that matches your title.",
+      "bgm": "Groove at full energy",
+      "sfx": [
+        "Card-slide whoosh for each step"
+      ],
+      "visual": {
+        "description": "Dark purple gradient background, white sans-serif type, amber accent. A vertical list builds on screen, one numbered card per step with a short label. Step 1 card shows Sophia's line 'Her marriage ends tomorrow. Her story starts tonight.' as the example tag.",
+        "on_screen_text": "1 Start where something changes | 2 Lead in the first lines | 3 One promise that matches your title",
+        "layout": "Numbered cards stack from top"
+      },
+      "transition_out": "Cards slide up and out",
+      "source_refs": [
+        "S3.L1",
+        "S3.L2",
+        "S3.L3",
+        "IS2",
+        "IS3"
+      ],
+      "claims": [
+        {
+          "text": "Start where something changes.",
+          "refs": [
+            "S3.L1"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Put your lead in the first lines.",
+          "refs": [
+            "S3.L2"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Make one promise that matches your title.",
+          "refs": [
+            "S3.L3"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Five steps, part two",
+      "start_sec": 86,
+      "duration_sec": 18,
+      "voiceover": "Four: leave one question open. By word 130, the listener should want to know something specific. Five: read it aloud and time it. Stop at one minute.",
+      "bgm": "Groove continues",
+      "sfx": [
+        "Question-mark ping",
+        "Timer beep"
+      ],
+      "visual": {
+        "description": "Dark purple gradient background, white sans-serif type, amber accent. Cards 4 and 5 drop in. Card 4 shows a question mark growing over a word counter reading 130. Card 5 shows a phone timer starting at zero.",
+        "on_screen_text": "4 Leave one question open | 5 Read it aloud and time it",
+        "layout": "Numbered cards continue"
+      },
+      "transition_out": "Match cut from timer to a doorway",
+      "source_refs": [
+        "S3.L4",
+        "S3.L5",
+        "IS5"
+      ],
+      "claims": [
+        {
+          "text": "Leave one question open.",
+          "refs": [
+            "S3.L4"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "By word 130, the listener should want to know something specific.",
+          "refs": [
+            "S3.L4"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Read it aloud and time it.",
+          "refs": [
+            "S3.L5"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Stop at one minute.",
+          "refs": [
+            "S3.L5"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Six ways in, and the day that decides everything",
+      "start_sec": 104,
+      "duration_sec": 30,
+      "voiceover": "There are many ways in: a goodbye, the day that decides everything, danger, a warning, a joke, or the lead's lowest moment. Take the day that decides everything. Today was their tenth birthday. Today, luck would decide their fate at this tender age. Count the todays. Three in the first four sentences, so you know this ceremony can't be undone.",
+      "bgm": "Groove thins to a ticking clock motif",
+      "sfx": [
+        "Door-opening creak",
+        "Clock tick on each 'Today'"
+      ],
+      "visual": {
+        "description": "Dark purple gradient background, white sans-serif type, amber accent. Six small door icons appear in a row, labelled with the six ways in. The second door opens full-screen and the example text types on with each 'Today' highlighted in amber and a counter ticking 1, 2, 3.",
+        "on_screen_text": "Today ... Today ... Today (x3)",
+        "layout": "Six icons row, then full-screen text"
+      },
+      "transition_out": "Zoom into the text",
+      "source_refs": [
+        "IS4",
+        "S5.P1",
+        "S5.E2",
+        "S5.P3"
+      ],
+      "claims": [
+        {
+          "text": "There are many ways in: a goodbye, the day that decides everything, danger, a warning, a joke, or the lead's lowest moment.",
+          "refs": [
+            "IS4"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Today was their tenth birthday.",
+          "refs": [
+            "S5.E2"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Today, luck would decide their fate at this tender age.",
+          "refs": [
+            "S5.E2"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Three of the first four sentences begin with Today",
+          "refs": [
+            "S5.P3"
+          ],
+          "support": "paraphrase"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Danger first, explained later",
+      "start_sec": 134,
+      "duration_sec": 26,
+      "voiceover": "Or open in the middle of a life-or-death moment, and explain who these people are afterwards. \"Run, Aiden! Hurry, son!\" Within the next minute, Samuel hands his son a gold ring with a green stone and walks out to die. Then Aiden wakes up in bed, a grown man, with the ring on his finger. He has had the same dream every night for eighteen years.",
+      "bgm": "Sudden drop from tension to a low drone",
+      "sfx": [
+        "Gunshot-style impact (no real gunfire sample)",
+        "Sharp inhale at the wake-up"
+      ],
+      "visual": {
+        "description": "Dark purple gradient background, white sans-serif type, amber accent. Red-tinted frame, the quoted line shouts in bold type with a camera shake. Then a hard flash to calm blue: a bed, a hand with a gold ring with a green stone. Caption: 'It was a dream.'",
+        "on_screen_text": "Run, Aiden! Hurry, son!",
+        "layout": "Full-bleed text, then bed + ring illustration"
+      },
+      "transition_out": "Cut on action",
+      "source_refs": [
+        "S6.P1",
+        "S6.E2",
+        "S6.P3"
+      ],
+      "claims": [
+        {
+          "text": "Open in the middle of a life-or-death moment, and explain who these people are afterwards.",
+          "refs": [
+            "S6.P1"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Run, Aiden! Hurry, son!",
+          "refs": [
+            "S6.E2"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "He has had the same dream every night for eighteen years.",
+          "refs": [
+            "S6.P3"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Tell them the worst",
+      "start_sec": 160,
+      "duration_sec": 18,
+      "voiceover": "Or tell the listener the worst. \"They said the Dragon King burned his brides alive. I never thought I'd become one of them.\" Two sentences, and you know the genre, the danger, and the man she has to marry.",
+      "bgm": "Dark low strings",
+      "sfx": [
+        "Low fire crackle under 'burned'"
+      ],
+      "visual": {
+        "description": "Dark purple gradient background, white sans-serif type, amber accent. Black frame, text appears one sentence at a time, the word 'brides' flickers like fire. Three tags slide in beneath: GENRE, DANGER, THE MAN SHE HAS TO MARRY.",
+        "on_screen_text": "Genre | Danger | The man she has to marry",
+        "layout": "Centered text, three tags below"
+      },
+      "transition_out": "Dissolve",
+      "source_refs": [
+        "S7.P1",
+        "S7.E2",
+        "S7.P3"
+      ],
+      "claims": [
+        {
+          "text": "They said the Dragon King burned his brides alive.",
+          "refs": [
+            "S7.E2"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "I never thought I'd become one of them.",
+          "refs": [
+            "S7.E2"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Two sentences, and you know the genre, the danger, and the man she has to marry.",
+          "refs": [
+            "S7.P3"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "The joke, and the lowest moment",
+      "start_sec": 178,
+      "duration_sec": 20,
+      "voiceover": "Some of the best openings are funny. The trick is that the joke has to carry the setup. Or open on the moment the lead is crushed, and make it the exact wound your story will heal. \"Ethan, we need to break up.\"",
+      "bgm": "Light comedic pizzicato, then a soft sad chord",
+      "sfx": [
+        "Rimshot-style tick (original, not sampled)",
+        "Glass crack"
+      ],
+      "visual": {
+        "description": "Dark purple gradient background, white sans-serif type, amber accent. Left half: a speech bubble with a laughing emoji-style icon turning into a puzzle piece (joke carries the setup). Right half: the break-up line on a cracked-glass card, a bandage graphic closing the crack.",
+        "on_screen_text": "The joke carries the setup | The exact wound your story will heal",
+        "layout": "Split screen"
+      },
+      "transition_out": "Wipe right",
+      "source_refs": [
+        "S8.P1",
+        "S9.P1",
+        "S9.E2"
+      ],
+      "claims": [
+        {
+          "text": "Some of the best openings are funny.",
+          "refs": [
+            "S8.P1"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "The trick is that the joke has to carry the setup.",
+          "refs": [
+            "S8.P1"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Open on the moment the lead is crushed, and make it the exact wound your story will heal.",
+          "refs": [
+            "S9.P1"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Ethan, we need to break up.",
+          "refs": [
+            "S9.E2"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Mistakes to avoid",
+      "start_sec": 198,
+      "duration_sec": 18,
+      "voiceover": "Five mistakes to avoid. Waking up. Backstory first. Weather and scenery. Too many names. And a first minute that has nothing to do with the title. Five characters in the first minute is four too many for the ear.",
+      "bgm": "Groove returns, brighter",
+      "sfx": [
+        "Stamp thud per card"
+      ],
+      "visual": {
+        "description": "Dark purple gradient background, white sans-serif type, amber accent. Five red strike-through cards fly in: WAKING UP, BACKSTORY FIRST, WEATHER AND SCENERY, TOO MANY NAMES, NOTHING TO DO WITH THE TITLE. The last beat shows five stick figures with four fading out.",
+        "on_screen_text": "Waking up | Backstory first | Weather and scenery | Too many names | Nothing to do with the title",
+        "layout": "Card stack with strike-throughs"
+      },
+      "transition_out": "Cards sweep off screen",
+      "source_refs": [
+        "S10.L1",
+        "S10.L2",
+        "S10.L3",
+        "S10.L4",
+        "S10.L5"
+      ],
+      "claims": [
+        {
+          "text": "Waking up.",
+          "refs": [
+            "S10.L1"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Backstory first.",
+          "refs": [
+            "S10.L2"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Weather and scenery.",
+          "refs": [
+            "S10.L3"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Too many names.",
+          "refs": [
+            "S10.L4"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Five characters introduced in the first minute is four too many for the ear.",
+          "refs": [
+            "S10.L4"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Try it",
+      "start_sec": 216,
+      "duration_sec": 15,
+      "voiceover": "Try it on your first episode. Read the first 130 words aloud with a timer running, and ask: by the time it stops, what does the listener want to know?",
+      "bgm": "Music resolves to a single held chord",
+      "sfx": [
+        "Timer tick then a soft chime"
+      ],
+      "visual": {
+        "description": "Dark purple gradient background, white sans-serif type, amber accent. A phone timer at 1:00 on a dark background, the 130-word counter inside it. The final question types on in large amber text and holds.",
+        "on_screen_text": "By the time it stops, what does the listener want to know?",
+        "layout": "Centered, large type"
+      },
+      "transition_out": "Fade to black",
+      "source_refs": [
+        "S10.P6",
+        "IS5"
+      ],
+      "claims": [
+        {
+          "text": "Try it on your first episode.",
+          "refs": [
+            "S10.P6"
+          ],
+          "support": "verbatim"
+        },
+        {
+          "text": "Read the first 130 words aloud with a timer running, and ask: by the time it stops, what does the listener want to know?",
+          "refs": [
+            "S10.P6"
+          ],
+          "support": "verbatim"
+        }
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "type": "omitted",
+      "note": "The article's goodbye example discussion (S4.P1) and the fifth/third 'ways in' commentary on first-person voice (S7.P4) were cut for time. Three of the six ways in are shown in full, the rest are named in one line.",
+      "refs": [
+        "S4.P1",
+        "S7.P4"
+      ]
+    },
+    {
+      "type": "omitted",
+      "note": "Detail of the 'The joke that's also the premise' example (Violet's application) was left out: S8.P3 contains an R-rated detail that is better judged by a human editor before it goes on screen.",
+      "refs": [
+        "S8.E2",
+        "S8.P3"
+      ]
+    },
+    {
+      "type": "visual_license",
+      "note": "Show titles are named in credits only. Cover art of real Pocket FM shows is not used; any cover imagery would need Pocket FM's rights and is left to a human.",
+      "refs": [
+        "S1.E2"
+      ]
+    },
+    {
+      "type": "ambiguous",
+      "note": "The article says a first minute is about 130 words (S2.P1) and also that narration runs 120 to 140 words a minute; the video uses '130 words' as the headline and does not explain the range.",
+      "refs": [
+        "S2.P1"
+      ]
+    }
+  ]
+}

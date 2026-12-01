@@ -1,0 +1,123 @@
+{
+  "title": "How do I apply for a Gold contract?",
+  "frames": [
+    {
+      "scene": 1,
+      "shot": "1a",
+      "start_sec": 0,
+      "end_sec": 14,
+      "framing": "Centered counter, badge reveal",
+      "visual": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A word counter spins up to 50,000 over a stack of coffee cups and a desk lamp, then the counter flips into a gold badge.",
+      "motion": "(see scene notes)",
+      "on_screen_text": "50,000 words = ready to apply for Gold",
+      "voiceover_excerpt": "Fifty thousand words. That's a lot of late nights, a lot of cliffhangers, and probably a lot of coffee. Once your story has reached that milestone, you're ready to apply for a Gold contract.",
+      "transition_in": "Fade up from black",
+      "palette_note": ""
+    },
+    {
+      "scene": 2,
+      "shot": "2a",
+      "start_sec": 14,
+      "end_sec": 36,
+      "framing": "Three-node timeline, left to right",
+      "visual": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A horizontal path with three milestone markers lights up in turn: APPLY FOR GOLD, SIGN A GOLD CONTRACT, GET INVITED TO PLATINUM. Small sublabels: '50K words, reply within 15 days' and 'up to 3 attempts'.",
+      "motion": "(see scene notes)",
+      "on_screen_text": "1 Apply for Gold | 2 Sign a Gold contract | 3 Get invited to Platinum",
+      "voiceover_excerpt": "The path has three steps. Step one: apply for Gold. Publish 50K words, and our editors will review your audio series and reply within 15 days. Step two: sign a Gold contract. Apply up to 3 times and get editorial feedback. Step three: get invited to Platinum.",
+      "transition_in": "Zoom into the badge",
+      "palette_note": ""
+    },
+    {
+      "scene": 3,
+      "shot": "3a",
+      "start_sec": 36,
+      "end_sec": 60,
+      "framing": "Checklist left, attempt dots right",
+      "visual": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). Three check-boxes tick one by one: ONGOING ON POCKET FM, AT LEAST 50,000 WORDS, NOT SIGNED ELSEWHERE. A fourth card with a red cross reads 'Completed stories can't apply'. Then three attempt dots appear, the first one pulsing.",
+      "motion": "(see scene notes)",
+      "on_screen_text": "Ongoing | 50,000+ words | Not signed elsewhere | 3 attempts",
+      "voiceover_excerpt": "Can you apply? Yes, if your story is approved and still ongoing on Pocket FM, has at least 50,000 words, and isn't signed with another platform. Completed stories can't apply. Apply at 50,000 words, at 80,000, or later. Each story gets three application attempts, so it pays to get the first one right.",
+      "transition_in": "Pan right along the path, settle on node 1",
+      "palette_note": ""
+    },
+    {
+      "scene": 4,
+      "shot": "4a",
+      "start_sec": 60,
+      "end_sec": 86,
+      "framing": "Clipboard centered, footnote bottom",
+      "visual": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). An editor's desk: a clipboard with five items that get stamped one by one: PREMISE, RETENTION, CONSISTENT POSTING, 8 TO 12 MINUTE EPISODES, YOURS TO SIGN. A small footnote stays on screen: 'Standards may change over time.'",
+      "motion": "(see scene notes)",
+      "on_screen_text": "Premise | Listeners come back | Consistent posting | 8 to 12 min episodes | Yours to sign",
+      "voiceover_excerpt": "Here are the standards our editorial team uses for Gold today. They may change over time. A strong premise in a genre Pocket FM listeners enjoy. Listeners who keep coming back. A consistent posting cadence. Episodes that generally run 8 to 12 minutes. And a story that's yours to sign.",
+      "transition_in": "Wipe up",
+      "palette_note": ""
+    },
+    {
+      "scene": 5,
+      "shot": "5a",
+      "start_sec": 86,
+      "end_sec": 110,
+      "framing": "Notepad centered, icons left",
+      "visual": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A checklist notepad fills line by line, each item with a small icon (envelope, outline, character silhouette, star, calendar, globe).",
+      "motion": "(see scene notes)",
+      "on_screen_text": "Email | Outline | Main character | What stands out | Publish rate and length | Other platforms",
+      "voiceover_excerpt": "Before you start, have these ready: an email address you check often, a clear outline of your story, a few lines on your main character, what makes your story stand out, how often you publish and how long you expect the story to run, and whether the story is posted on any other platform.",
+      "transition_in": "Page turn",
+      "palette_note": ""
+    },
+    {
+      "scene": 6,
+      "shot": "6a",
+      "start_sec": 110,
+      "end_sec": 132,
+      "framing": "Phone mock-up, then clapperboard",
+      "visual": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A banner slides in at the top of a phone-shaped form with the reminder text. Cut to a film-trailer clapperboard and a one-minute timer over a stack of editor's papers.",
+      "motion": "(see scene notes)",
+      "on_screen_text": "Complete this application yourself. Editors want to hear you, not a tool.",
+      "voiceover_excerpt": "At the top of the form you'll see a reminder. Complete this application yourself. Avoid AI-generated content. Editors want to hear you, not a tool. Think of your application as a trailer. In one minute, a busy editor should know why listeners will love your story.",
+      "transition_in": "Notepad flips closed",
+      "palette_note": ""
+    },
+    {
+      "scene": 7,
+      "shot": "7a",
+      "start_sec": 132,
+      "end_sec": 158,
+      "framing": "Form mock-up center, callouts right",
+      "visual": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). The application form from the article's screenshot is rebuilt as a simple vector mock-up with the seven fields highlighted in sequence. A single asterisk appears next to each. At the end the outline field glows.",
+      "motion": "(see scene notes)",
+      "on_screen_text": "7 required fields | Short, specific answers",
+      "voiceover_excerpt": "The form has seven required fields: Email, Story outline, Main character, Book's wow factor, Release Frequency, Estimated length, and whether you've posted it on other platforms. Short, specific answers work best. If an editor can already hear the show from your outline, you've done the job.",
+      "transition_in": "Cut to the form, zoomed out",
+      "palette_note": ""
+    },
+    {
+      "scene": 8,
+      "shot": "8a",
+      "start_sec": 158,
+      "end_sec": 182,
+      "framing": "Confirmation card center, calendar right",
+      "visual": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A Submit button is pressed, a green Application submitted confirmation card appears, and a calendar flips toward 15. A pen-and-note icon marks the editor's note.",
+      "motion": "(see scene notes)",
+      "on_screen_text": "Application submitted | Up to 15 days | Keep publishing",
+      "voiceover_excerpt": "Select Submit. You'll see Application submitted. Reviews can take up to 15 days, and every decision comes with a note, yes or no. Keep publishing while you wait. We give more weight to writers who publish steadily, before and after they apply.",
+      "transition_in": "Push-in to the Submit button",
+      "palette_note": ""
+    },
+    {
+      "scene": 9,
+      "shot": "9a",
+      "start_sec": 182,
+      "end_sec": 204,
+      "framing": "Card center, attempt dots below",
+      "visual": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A decline card with two buttons, Review feedback and Reapply. The editor's note opens, the three attempt dots show one used. The final line sits on a gold gradient.",
+      "motion": "(see scene notes)",
+      "on_screen_text": "Reaching 50,000 words means you can apply. A great application gets you there.",
+      "voiceover_excerpt": "If it's not a yes yet, select Review feedback to read your editor's note, then Reapply when you've made changes. You have three attempts per story. Reaching 50,000 words means you can apply. It doesn't guarantee a contract. A great application is what gets you there.",
+      "transition_in": "Dissolve",
+      "palette_note": ""
+    }
+  ],
+  "auto": true
+}

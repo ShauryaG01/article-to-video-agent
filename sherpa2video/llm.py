@@ -1,0 +1,49 @@
+"""Provider-agnostic LLM call. Standard library only.
+
+Providers: anthropic | openai | gemini (live API, key from env) and `replay` (reads a saved response from disk,
+used for the checked-in samples and for tests). Model names are never hard-coded: pass --model or set S2V_MODEL.
+"""
+from __future__ import annotations
+import json, os, re, urllib.request, urllib.error, pathlib
+
+
+def _post(url, headers, payload):
+    req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers={"content-type": "application/json", **headers})
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"LLM HTTP {e.code}: {e.read().decode()[:400]}")
+
+
+def extract_json(text: str) -> dict:
+    text = text.strip()
+    m = re.search(r"```(?:json)?\s*(.*?)```", text, re.S)
+    if m:
+        text = m.group(1)
+    start, end = text.find("{"), text.rfind("}")
+    return json.loads(text[start:end + 1])
+
+
+def complete(provider: str, model: str | None, system: str, user: str, replay_path: str | None = None) -> dict:
+    model = model or os.environ.get("S2V_MODEL")
+    if provider == "replay":
+        return json.loads(pathlib.Path(replay_path).read_text())
+    if not model:
+        raise SystemExit("Set --model or S2V_MODEL")
+    if provider == "anthropic":
+        r = _post("https://api.anthropic.com/v1/messages",
+                  {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"},
+                  {"model": model, "max_tokens": 16000, "system": system, "messages": [{"role": "user", "content": user}]})
+        return extract_json("".join(b.get("text", "") for b in r["content"]))
+    if provider == "openai":
+        r = _post("https://api.openai.com/v1/chat/completions", {"authorization": "Bearer " + os.environ["OPENAI_API_KEY"]},
+                  {"model": model, "response_format": {"type": "json_object"},
+                   "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]})
+        return extract_json(r["choices"][0]["message"]["content"])
+    if provider == "gemini":
+        r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={os.environ['GEMINI_API_KEY']}", {},
+                  {"systemInstruction": {"parts": [{"text": system}]}, "contents": [{"role": "user", "parts": [{"text": user}]}],
+                   "generationConfig": {"responseMimeType": "application/json"}})
+        return extract_json(r["candidates"][0]["content"]["parts"][0]["text"])
+    raise SystemExit(f"unknown provider {provider}")

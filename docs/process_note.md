@@ -1,0 +1,47 @@
+# Process note: Article-to-Video Agent for Sherpa
+
+## What I built
+A small Python agent (`sherpa2video`) that takes one Sherpa Academy URL and produces: a 3 to 4 minute screenplay (voiceover, BGM, SFX, visual notes per scene), a storyboard (shots, timing, framing, motion, transitions), a list of reviewer flags, and an automatic check report. Five screenplays from five different modules are in `outputs/`, one fully authored storyboard (32 shots), and a silent animatic for that storyboard as the stretch item.
+
+## The one decision that shaped everything
+**Faithfulness is enforced by code, not by asking the model nicely.** An LLM is good at craft (hook, rhythm, visuals) and bad at "never invent anything". So the pipeline splits the job:
+
+| Step | Who does it | Why |
+|---|---|---|
+| Extract article into blocks with ids (`S3.L2`, `IS1`) | Code | The source of truth must be fixed and citable. No model paraphrase upstream. |
+| Write screenplay | LLM | Creative work. Must cite block ids per scene and type every claim as verbatim / paraphrase / inference. |
+| Check screenplay | Code | Rejects: numbers not in the article, quotation marks around text that is not verbatim, unknown citations, unflagged inferences, runtime outside 180-240s, voiceover too long for its scene at 150 wpm, any "In short" bullet neither covered nor flagged as omitted. |
+| Repair | LLM, once | Gets the exact failures back and must fix content, not delete citations. |
+| Storyboard | LLM | Shots must sit inside scene times and quote real VO substrings. |
+| Check storyboard | Code | Timing and VO-excerpt checks. |
+
+"Flag anything it isn't sure about" becomes a first-class output: `flags` of type `uncertain`, `omitted`, `ambiguous`, `external_context`, `visual_license`. The reviewer reads those first.
+
+## Elements I control (the dials)
+- **Prompts** (`prompts/`): hard rules vs craft guidance are separate. Change the rules there.
+- **Schema** (`schema.py`): what a scene must contain. Add fields (for example a B-roll list) and the checker enforces them.
+- **Checks** (`validate.py`): thresholds (runtime window, 150 wpm), what counts as invented (numbers, quotes, name-like words).
+- **Style profile** (`reference/`): pacing hints from reference videos. Hints only, never content.
+- **Model**: provider and model are arguments (`--provider anthropic|openai|gemini --model ...`). Nothing is hard-coded.
+- **Human review**: flags and warnings are printed in every screenplay file.
+
+## What I learned from the articles (and designed around)
+- Every article has an "In short" box. The agent uses it as the coverage checklist, so the video always includes what the writers of the article themselves rank highest.
+- Articles carry facts that live in tables and screenshot alt text (the 10-episode outline table, the Gold form fields). A plain text scrape misses them; the extractor reads tables and image alt text.
+- Some pages repeat content (a screenshot carousel plus the same steps in prose) and end with related-article links. The extractor stops at "Was this article helpful?" and the screenplays cite the prose version. This is flagged where it matters.
+- Show examples are the best material (Sophia, Kevin and Ms. Gray, the Dragon King line), so the prompt says to open with the article's own example. Quotes from them must be verbatim, and the checker enforces that.
+- Some details are sensitive (a dead kitten in one example, an R-rated detail in another). The screenplays leave them out and flag it for a human.
+
+## What is honest to say about the samples
+- I did not have a model API key in the build environment, so the five sample screenplays and the storyboard were written by an LLM (Claude) in-session, following the same prompts and schema, and then run through the repo's own checker. They are not outputs of a hands-off API run. The code path for live API calls, including the repair round, is covered by a stubbed test (`tests/test_pipeline.py`) but **has not been exercised against a real provider**.
+- The checker found real problems while I was writing (episode numbers in captions not matching extracted text, list numbering flagged as invented numbers, a voiceover 2 seconds too long). I fixed the checker or the screenplay each time.
+- **Reference-video analysis did not run.** YouTube blocked yt-dlp from the build environment with a bot check. `reference/analyze_reference.py` is written and its ffmpeg cut-detection was tested on a local file, but `style_profile.json` holds design defaults (150 wpm, about 6 second shots), clearly labelled as not measured. Suggested TED-Ed references are listed in that file. Whisper was not used for the same reason (no captions to compare against, and it is not installed here); captions are the fallback and Whisper is the next step for videos without them.
+- The four storyboards other than the first are one frame per scene, derived by code from the screenplay (`auto_storyboard`). The LLM storyboard step is what produces the richer 1 to 3 shots per scene seen in the hero storyboard.
+- Automatic checks catch invented numbers, fake quotes and bad citations. They do not catch a wrong claim worded in new words (a bad paraphrase). The claim table in each screenplay lets a reviewer check that quickly, but a human still has to.
+
+## Not done, and what I would do next
+1. Run the agent against a live model on all of Sherpa's modules and compare error rates.
+2. Measure real reference videos (TED-Ed style) and let the profile steer cut rate.
+3. Add a semantic faithfulness check: a second model verifies each claim against its cited block.
+4. Render a real video: TTS voiceover, HyperFrames or Remotion for motion graphics, FFmpeg to assemble; the storyboard JSON already has the shot timing needed.
+5. Pull font, palette and logo from Pocket FM brand guidelines instead of a generic purple palette.
