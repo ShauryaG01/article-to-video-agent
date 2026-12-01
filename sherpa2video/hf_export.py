@@ -37,7 +37,13 @@ body{background:#0e1630;font-family:"Helvetica Neue",Arial,sans-serif}
 .cred{position:absolute;left:60px;bottom:150px;color:#aab3d6;font-size:20px;opacity:.75}
 .cap{position:absolute;left:0;right:0;bottom:62px;text-align:center;font-size:42px;color:#a9a5c6;padding:0 150px;line-height:1.3;opacity:0}
 .cap span{display:inline-block;margin:0 .14em}
-.prog{position:absolute;left:0;bottom:0;height:10px;background:%(amber)s;width:0}
+.prog{position:absolute;left:0;bottom:0;height:14px;background:%(amber)s;width:0}
+.kcap{position:absolute;left:0;right:0;bottom:70px;text-align:center;font-size:92px;font-weight:900;color:#fff;line-height:1.1;opacity:0;text-transform:uppercase;letter-spacing:1px;-webkit-text-stroke:0;text-shadow:0 4px 0 #000,0 0 18px rgba(0,0,0,.85),3px 3px 0 #000,-3px 3px 0 #000}
+.kcap span{display:inline-block;margin:0 .16em}
+.flash{position:absolute;inset:0;background:#fff;opacity:0}
+.hook{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 160px;font-size:130px;font-weight:900;line-height:1.08;color:#fff;background:rgba(8,12,30,.72);opacity:0;text-shadow:0 6px 0 #000}
+.hook b{color:%(amber)s}
+.teaser{position:absolute;right:60px;top:90px;background:%(amber)s;color:#10162e;font-weight:800;font-size:34px;padding:12px 26px;border-radius:40px;opacity:0}
 """ % {"amber": AMBER, "headr": "980px", "headt": "300px"}
 
 
@@ -86,6 +92,43 @@ def caption_js(shot, idx):
     return "\n".join(divs), "\n".join(js)
 
 
+def kinetic_js(shot, idx):
+    """3-word pop-in captions; word time is weighted by length and punctuation (better than linear, still not forced alignment)."""
+    ws = shot["words"]
+    if not ws or shot["audio_t1"] <= shot["audio_t0"]:
+        return "", ""
+    a0, a1 = shot["audio_t0"], shot["audio_t1"]
+    wt = [len(w.strip(".,?!;:\"'")) + 2 + (5 if w[-1:] in ".?!" else 2 if w[-1:] in ",;:" else 0) for w in ws]
+    tot = sum(wt); edges = [a0]
+    for x in wt:
+        edges.append(edges[-1] + (a1 - a0) * x / tot)
+    divs, js = [], []
+    for gi, k in enumerate(range(0, len(ws), 3)):
+        g = ws[k:k + 3]; gid = f"k{idx}_{gi}"
+        divs.append(f'<div class="kcap" id="{gid}">' + "".join(f'<span id="{gid}_{j}">{esc(w)}</span>' for j, w in enumerate(g)) + "</div>")
+        gs, ge = edges[k], edges[k + len(g)]
+        js.append(f'tl.fromTo("#{gid}",{{opacity:1,scale:.78,y:18}},{{opacity:1,scale:1,y:0,duration:.16,ease:"back.out(2.5)",immediateRender:false}},{gs:.3f});tl.set("#{gid}",{{opacity:0}},{ge:.3f});')
+        for j in range(len(g)):
+            js.append(f'tl.set("#{gid}_{j}",{{color:"{AMBER}"}},{edges[k + j]:.3f});tl.set("#{gid}_{j}",{{color:"#fff"}},{edges[k + j + 1]:.3f});')
+    return "\n".join(divs), "\n".join(js)
+
+
+def beats_js(cid, t0, d, still):
+    """Punch-in cuts every ~2.6 s inside a shot: alternating zoom origin plus a short flash."""
+    n = max(1, int(d // 2.6)); step = d / n; js = []
+    for b in range(n):
+        bs = t0 + b * step
+        org = ["40% 45%", "60% 50%", "50% 40%"][b % 3]
+        js.append(f'tl.fromTo("{still}",{{scale:{1.0 + 0.02 * (b % 2)},transformOrigin:"{org}"}},{{scale:{1.06 + 0.02 * (b % 2)},duration:{step:.2f},ease:"power1.out"}},{bs:.3f});')
+        if b:
+            js.append(f'tl.fromTo("#{cid}_fl",{{opacity:.35}},{{opacity:0,duration:.18,immediateRender:false}},{bs:.3f});')
+    return "\n".join(js)
+
+
+ENGAGE = False
+HOOK = ""
+
+
 def build(sample_dir, adir, out_dir, audio=True):
     sp = json.load(open(f"{sample_dir}/screenplay.json"))
     sb = json.load(open(f"{sample_dir}/storyboard.json"))
@@ -93,6 +136,8 @@ def build(sample_dir, adir, out_dir, audio=True):
     if os.path.exists(ap):
         art_dsl.register(ap)
     assets = json.load(open(f"{sample_dir}/assets.json")) if os.path.exists(f"{sample_dir}/assets.json") else {}
+    if ENGAGE:
+        rv.LEAD, rv.TAIL = 0.2, 0.3
     scenes, shots, total = rv.build_timeline(sp, sb, adir)
     os.makedirs(f"{out_dir}/assets", exist_ok=True)
     prov, clips, js = [], [], []
@@ -125,11 +170,20 @@ def build(sample_dir, adir, out_dir, audio=True):
         else:
             render_still(sh, sh["scene_rec"]["n"], f"{out_dir}/assets/{sh['shot']}.png")
             body = f'<img class="still" id="{cid}_i" src="assets/{sh["shot"]}.png">{label}'
-            js.append(f'tl.fromTo("#{cid}_i",{{opacity:0}},{{opacity:1,duration:.35,ease:"power2.out"}},{t0:.3f});'
-                      f'tl.fromTo("#{cid}_i",{{scale:1.0}},{{scale:1.04,duration:{d:.2f},ease:"none"}},{t0:.3f});')
+            js.append(f'tl.fromTo("#{cid}_i",{{opacity:0}},{{opacity:1,duration:.35,ease:"power2.out"}},{t0:.3f});')
+            js.append(beats_js(cid, t0, d, f"#{cid}_i") if ENGAGE else f'tl.fromTo("#{cid}_i",{{scale:1.0}},{{scale:1.04,duration:{d:.2f},ease:"none"}},{t0:.3f});')
             prov.append({"shot": sh["shot"], "kind": "code_drawn", "file": f"{sh['shot']}.png", "source": "sherpa2video art (this repo)", "licence": "own work, no external assets", "why": "default; no asset fit the shot"})
-        capdivs, capjs = caption_js(sh, i)
+        capdivs, capjs = (kinetic_js if ENGAGE else caption_js)(sh, i)
         js.append(capjs)
+        if ENGAGE:
+            capdivs += f'<div class="flash" id="{cid}_fl"></div>'
+            nxt = shots[i + 1]["scene_rec"] if i + 1 < len(shots) else None
+            if nxt and nxt["n"] != sh["scene_rec"]["n"] and d > 2:
+                capdivs += f'<div class="teaser" id="{cid}_tz">Next: {esc(nxt["title"])}</div>'
+                js.append(f'tl.fromTo("#{cid}_tz",{{x:300,opacity:0}},{{x:0,opacity:1,duration:.35,ease:"power3.out"}},{t1 - 1.6:.3f});tl.set("#{cid}_tz",{{opacity:0}},{t1 - .05:.3f});')
+            if i == 0 and HOOK:
+                capdivs += f'<div class="hook" id="hook"><div>{HOOK}</div></div>'
+                js.append('tl.fromTo("#hook",{opacity:1,scale:1.25},{opacity:1,scale:1,duration:.35,ease:"power4.out"},0.0);tl.to("#hook",{opacity:0,duration:.3},2.7);')
         clips.append(f'<div class="clip" id="{cid}" data-start="{t0:.3f}" data-duration="{d:.3f}" data-track-index="0">{body}{capdivs}</div>')
     audio_tag = ""
     if audio:
@@ -177,6 +231,12 @@ def render(proj, out, fps=24, chunk=20, quality="draft", only=None):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
+    if "--engage" in a:
+        ENGAGE = True
+        a.remove("--engage")
+        if "--hook" in a:
+            HOOK = a[a.index("--hook") + 1]
+            del a[a.index("--hook"):a.index("--hook") + 2]
     if a and a[0] == "--render":
         render(a[1], a[2], fps=int(a[a.index("--fps") + 1]) if "--fps" in a else 24, chunk=int(a[a.index("--chunk") + 1]) if "--chunk" in a else 20,
                only=int(a[a.index("--only") + 1]) if "--only" in a else None)
