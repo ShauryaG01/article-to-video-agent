@@ -49,7 +49,7 @@
       ]
     }
   ],
-  "target_runtime_sec": 212,
+  "target_runtime_sec": 214,
   "scenes": [
     {
       "n": 1,
@@ -382,7 +382,7 @@
       "title": "Mistakes to avoid",
       "start_sec": 178,
       "duration_sec": 18,
-      "voiceover": "Mistakes to avoid. Waiting for a perfect plan. Skipping the Storyboard. Losing track of drafts. Trusting every suggestion. Sherpa can make mistakes. Read what it writes the way you'd read a co-writer's draft.",
+      "voiceover": "Before you start, a few mistakes to avoid. Waiting for a perfect plan. Skipping the Storyboard. Losing track of drafts. Trusting every suggestion. Sherpa can make mistakes. Read what it writes the way you'd read a co-writer's draft.",
       "bgm": "Groove drops back a little",
       "sfx": [
         "Stamp"
@@ -441,8 +441,8 @@
       "n": 9,
       "title": "When you're stuck",
       "start_sec": 196,
-      "duration_sec": 16,
-      "voiceover": "If you're stuck, take the tour, check the FAQ, or contact Writer Support. Try it now: type your story idea into the box on Home in one sentence, and see what Sherpa asks you next.",
+      "duration_sec": 18,
+      "voiceover": "So we're back at the box where we started. If you're stuck, take the tour, check the FAQ, or contact Writer Support. And try it now: type your story idea into the box on Home in one sentence, and see what Sherpa asks you next.",
       "bgm": "Music resolves",
       "sfx": [
         "Menu pop",

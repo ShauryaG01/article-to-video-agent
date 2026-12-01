@@ -2,10 +2,10 @@
   "errors": [],
   "warnings": [],
   "stats": {
-    "runtime_sec": 212,
+    "runtime_sec": 214,
     "scenes": 9,
-    "vo_words": 454,
-    "vo_wpm": 128,
+    "vo_words": 469,
+    "vo_wpm": 131,
     "flags": 4,
     "in_short_covered": "5/5"
   },

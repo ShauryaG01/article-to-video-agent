@@ -101,7 +101,7 @@
       "visual": "Soft white-to-lavender UI-style background, dark text, violet accent, rounded app-like cards. Four crossed-out cards. The last one, TRUSTING EVERY SUGGESTION, expands to show a co-writer's draft with a pencil making edits.",
       "motion": "(see scene notes)",
       "on_screen_text": "Perfect plan | Skipping Storyboard | Losing drafts | Trusting every suggestion",
-      "voiceover_excerpt": "Mistakes to avoid. Waiting for a perfect plan. Skipping the Storyboard. Losing track of drafts. Trusting every suggestion. Sherpa can make mistakes. Read what it writes the way you'd read a co-writer's draft.",
+      "voiceover_excerpt": "Before you start, a few mistakes to avoid. Waiting for a perfect plan. Skipping the Storyboard. Losing track of drafts. Trusting every suggestion. Sherpa can make mistakes. Read what it writes the way you'd read a co-writer's draft.",
       "transition_in": "Bar wipes to a red strike-through list",
       "palette_note": ""
     },
@@ -109,12 +109,12 @@
       "scene": 9,
       "shot": "9a",
       "start_sec": 196,
-      "end_sec": 212,
+      "end_sec": 214,
       "framing": "Menu, then idea box",
       "visual": "Soft white-to-lavender UI-style background, dark text, violet accent, rounded app-like cards. The editor menu opens showing Show tutorial, How to use Sherpa, Help & Support. Then the idea box returns with a blinking cursor and one sentence typing in.",
       "motion": "(see scene notes)",
       "on_screen_text": "Type your idea in one sentence",
-      "voiceover_excerpt": "If you're stuck, take the tour, check the FAQ, or contact Writer Support. Try it now: type your story idea into the box on Home in one sentence, and see what Sherpa asks you next.",
+      "voiceover_excerpt": "So we're back at the box where we started. If you're stuck, take the tour, check the FAQ, or contact Writer Support. And try it now: type your story idea into the box on Home in one sentence, and see what Sherpa asks you next.",
       "transition_in": "Cards wipe away",
       "palette_note": ""
     }

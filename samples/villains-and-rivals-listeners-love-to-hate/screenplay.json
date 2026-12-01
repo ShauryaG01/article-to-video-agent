@@ -63,7 +63,7 @@
       ]
     }
   ],
-  "target_runtime_sec": 222,
+  "target_runtime_sec": 226,
   "scenes": [
     {
       "n": 1,
@@ -155,7 +155,7 @@
       "title": "What a villain is",
       "start_sec": 54,
       "duration_sec": 26,
-      "voiceover": "A villain is whoever stands between your lead and what they want, on purpose. A rival wants the same thing your lead wants. The best ones share three traits. You can say what they want in one line. You see through them, and the other characters don't. And you trust that payback is coming.",
+      "voiceover": "So what makes a villain work? A villain is whoever stands between your lead and what they want, on purpose. A rival wants the same thing your lead wants. The best ones share three traits. You can say what they want in one line. You see through them, and the other characters don't. And you trust that payback is coming.",
       "bgm": "Groove settles",
       "sfx": [
         "Card flip"
@@ -264,7 +264,7 @@
       "title": "Two kinds of villain",
       "start_sec": 106,
       "duration_sec": 32,
-      "voiceover": "Put female-lead romances next to male-lead dramas and fantasies, and the villains behave differently. In female-lead romance, the main villain usually lives close: a sister, a stepmother, an ex, a friend, and she lasts. Caroline turns up in more than half of Signed & Bound's first 200 episodes. In male-lead drama and fantasy, villains usually come in a ladder, and small rivals fall fast so the listener gets a win every few episodes.",
+      "voiceover": "But villains aren't built the same everywhere. Put female-lead romances next to male-lead dramas and fantasies, and the villains behave differently. In female-lead romance, the main villain usually lives close: a sister, a stepmother, an ex, a friend, and she lasts. Caroline turns up in more than half of Signed & Bound's first 200 episodes. In male-lead drama and fantasy, villains usually come in a ladder, and small rivals fall fast so the listener gets a win every few episodes.",
       "bgm": "Two musical motifs, one per side",
       "sfx": [
         "Timeline tick",
@@ -312,7 +312,7 @@
       "title": "The smiling enemy",
       "start_sec": 138,
       "duration_sec": 28,
-      "voiceover": "The smiling enemy attacks by defending. Caroline says, \"Dad, don't say that. There must be some kind of misunderstanding.\" That line reminds everyone there's something to misunderstand. When Hazel calls her out, it's Hazel who looks cruel. Every kind word she says makes the lead look worse.",
+      "voiceover": "Then there's the villain who smiles. The smiling enemy attacks by defending. Caroline says, \"Dad, don't say that. There must be some kind of misunderstanding.\" That line reminds everyone there's something to misunderstand. When Hazel calls her out, it's Hazel who looks cruel. Every kind word she says makes the lead look worse.",
       "bgm": "Sweet melody over a sour bass note",
       "sfx": [
         "Wedding-hall murmur",
@@ -397,7 +397,7 @@
       "title": "Mistakes to avoid",
       "start_sec": 190,
       "duration_sec": 20,
-      "voiceover": "Mistakes to avoid. Evil with no reason. Too stupid to be a threat. The same trick every time. The disappearing villain. Payback with no witnesses. And the backstory dump. Evil is never a reason. Give every villain one the listener can understand.",
+      "voiceover": "Most weak villains fail in the same few ways: evil with no reason, too stupid to be a threat, the same trick every time, the disappearing villain, payback with no witnesses, and the backstory dump. Evil is never a reason. Give every villain one the listener can understand.",
       "bgm": "Groove quickens",
       "sfx": [
         "Stamp per card"
@@ -473,8 +473,8 @@
       "n": 9,
       "title": "Try it",
       "start_sec": 210,
-      "duration_sec": 12,
-      "voiceover": "Try it on your next villain. Write one line that says what they want, and three lines that tell the story from their side.",
+      "duration_sec": 16,
+      "voiceover": "Remember Ms. Gray? She was there to be paid back where everyone could see it. Now try it on your next villain. Write one line that says what they want, and three lines that tell the story from their side.",
       "bgm": "Music resolves",
       "sfx": [
         "Typewriter keys",
@@ -503,6 +503,14 @@
             "S11.P7"
           ],
           "support": "verbatim"
+        },
+        {
+          "text": "Remember Ms. Gray? She was there to be paid back where everyone could see it.",
+          "refs": [
+            "S1.P4",
+            "IS2"
+          ],
+          "support": "inference"
         }
       ]
     }
@@ -547,6 +555,14 @@
       "note": "Characters are drawn as simple generic silhouettes. No official artwork or covers from the named shows are used.",
       "refs": [
         "S1.P1"
+      ]
+    },
+    {
+      "type": "uncertain",
+      "note": "The closing callback to Ms. Gray applies the article's 'small villain exists to be paid back' line to her. The article does not name her as that example in so many words.",
+      "refs": [
+        "S1.P4",
+        "IS2"
       ]
     }
   ]

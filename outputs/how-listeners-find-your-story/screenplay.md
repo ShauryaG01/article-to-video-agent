@@ -1,8 +1,8 @@
 # Screenplay: How does Pocket FM decide who hears my story?
 
-- Source: https://sherpa.pocketfm.com/academy/grow-your-audience/how-listeners-find-your-story
+- Source: tests/fixtures/how-listeners-find-your-story.html
 - Module: Grow your audience (5 min read)
-- Runtime: 236s, 10 scenes, ~127 wpm voiceover
+- Runtime: 239s, 10 scenes, ~147 wpm voiceover
 - In-short coverage: 5/5
 - Central idea: Pocket FM shows a new series to a small group first and widens the circle only if those listeners keep going, so genre, title, cover, description and the first episodes decide how far a series travels.
 
@@ -18,9 +18,9 @@
 
 ## Scenes
 
-### Scene 1: Episode 1 goes live  (0:00 to 0:22)
+### Scene 1: Episode 1 goes live  (0:00 to 0:23)
 
-**VO:** Say you publish Episode 1 tonight. By tomorrow, a few dozen people have pressed play on it. You'll never meet them, but between them they're about to make the most important decision your series will face this month: whether anyone else gets to hear it.
+**VO:** Say you publish Episode 1 tonight. By tomorrow, a few dozen people have pressed play on it. You'll never meet them, but between them they're about to make the most important decision your series will face this month: whether anyone else gets to hear it. So who are they, and how did they end up there?
 
 **VISUAL:** Deep teal background, white type, orange accent, concentric-circle motif. A phone with a glowing 'Episode 1' card. Small dots (listeners) float in from the edges and a play triangle pulses on each. A question text fades in over them.
 - On-screen text: Will anyone else get to hear it?
@@ -34,7 +34,7 @@
 - [verbatim] By tomorrow, a few dozen people have pressed play on it.  `S1.P1`
 - [verbatim] whether anyone else gets to hear it  `S1.P1`
 
-### Scene 2: Discovery in circles  (0:22 to 0:44)
+### Scene 2: Discovery in circles  (0:23 to 0:43)
 
 **VO:** Your series doesn't go out to everyone at once. It goes to a small group, and that group's listening decides who hears it next. Our system works out what your series is, picks the listeners most likely to enjoy it, and shows it to a small group first.
 
@@ -50,9 +50,9 @@
 - [verbatim] It goes to a small group, and that group's listening decides who hears it next.  `S1.P2`
 - [verbatim] our system works out what your series is, picks the listeners most likely to enjoy it, and shows it to a small group first  `IS1`
 
-### Scene 3: The widening circle  (0:44 to 1:10)
+### Scene 3: The widening circle  (0:43 to 1:17)
 
-**VO:** The system waits for at least 30 to 40 people to start listening. Then it watches what they do. If they keep going, it shows your series to more people like them. 30 to 40 becomes 100, then 300, then 1,000, and so on. Each circle of listeners earns you the next one.
+**VO:** The system waits for at least 30 to 40 people to start listening. Then it watches what they do. If they keep going, it shows your series to more people like them. 30 to 40 becomes 100, then 300, then 1,000, and so on. Each circle of listeners earns you the next one. Nothing in that loop asks how long you've been writing, or how many followers you have elsewhere. It asks one thing at each step: did the people who heard it want more?
 
 **VISUAL:** Deep teal background, white type, orange accent, concentric-circle motif. Concentric rings expand outward in steps with the labels 30-40, 100, 300, 1,000 appearing on each ring, a small 'keep going?' check at each step.
 - On-screen text: 30 to 40  >  100  >  300  >  1,000
@@ -66,9 +66,9 @@
 - [verbatim] 30 to 40 becomes 100, then 300, then 1,000, and so on.  `S2.L7`
 - [verbatim] Each circle of listeners earns you the next one.  `S2.P8`
 
-### Scene 4: Who your first group is  (1:10 to 1:34)
+### Scene 4: Who your first group is  (1:17 to 1:38)
 
-**VO:** Who is in that first group? Four things you write before anyone listens decide it. Your genre. Your title. Your description. Your cover. Choose the genre your first episodes deliver. Picking a bigger genre to reach more people does reach more people, but they're the wrong people.
+**VO:** So who gets to be in that first group? You decide, before anyone listens. Four things you write: your genre, your title, your description, and your cover. Choose the genre your first episodes deliver. Picking a bigger genre to reach more people does reach more people, but they're the wrong people.
 
 **VISUAL:** Deep teal background, white type, orange accent, concentric-circle motif. Four cards flip over in a row: GENRE (a shelf icon), TITLE (a title with the word 'System'), DESCRIPTION (three lines of text), COVER (a small square). The 'bigger genre' line is shown as a crowd of icons with a red outline.
 - On-screen text: Genre | Title | Description | Cover
@@ -81,9 +81,9 @@
 - [verbatim] Choose the genre your first episodes deliver.  `S3.L2`
 - [verbatim] Picking a bigger genre to reach more people does reach more people, but they're the wrong people.  `S3.P6`
 
-### Scene 5: The wrong first group  (1:34 to 1:52)
+### Scene 5: The wrong first group  (1:38 to 2:00)
 
-**VO:** A fantasy fan who presses play on a contract-marriage romance stops after one episode. To the system, that looks like your story didn't hold listeners, when really it reached people who were never going to like it.
+**VO:** A fantasy fan who presses play on a contract-marriage romance stops after one episode. To the system, that looks like your story didn't hold listeners, when really it reached people who were never going to like it. The wrong first group can stop a good series before the right listeners ever see it.
 
 **VISUAL:** Deep teal background, white type, orange accent, concentric-circle motif. A fantasy fan icon taps play on a romance cover, then walks out of frame after a single episode counter 'Ep 1'. A downward line chart appears beside it.
 - On-screen text: Reached the wrong people
@@ -95,7 +95,7 @@
 
 - [verbatim] A fantasy fan who presses play on a contract-marriage romance stops after one episode.  `S3.P6`
 
-### Scene 6: Episode 1 to Episode 2  (1:52 to 2:22)
+### Scene 6: Episode 1 to Episode 2  (2:00 to 2:28)
 
 **VO:** The first place listeners can stop is between Episode 1 and Episode 2, and in every one of our biggest shows, that's where the biggest drop is. Even among shows that have earned more than a million dollars, somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2. Past Episode 10, most episodes keep at least 97 of every 100 listeners.
 
@@ -110,9 +110,9 @@
 - [verbatim] somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2  `S4.P2`
 - [verbatim] past Episode 10, most episodes keep at least 97 of every 100 listeners  `S4.P2`
 
-### Scene 7: What to do about it  (2:22 to 2:44)
+### Scene 7: What to do about it  (2:28 to 2:50)
 
-**VO:** End Episode 1 on something a listener has to resolve. A question, a threat, a choice, a reveal. Get to your story's promise fast. If your series is about revenge, the betrayal belongs in the opening episodes, not Episode 15. Keep the first ten episodes tight.
+**VO:** So what do you do about it? End Episode 1 on something a listener has to resolve. A question, a threat, a choice, a reveal. Get to your story's promise fast. If your series is about revenge, the betrayal belongs in the opening episodes, not Episode 15. And keep the first ten episodes tight.
 
 **VISUAL:** Deep teal background, white type, orange accent, concentric-circle motif. Three action cards slide in: END EPISODE 1 ON SOMETHING TO RESOLVE, REACH THE PROMISE FAST, KEEP THE FIRST TEN EPISODES TIGHT. The word 'betrayal' slides from 'Episode 15' to 'Episode 1'.
 - On-screen text: Resolve | Promise fast | Ten tight episodes
@@ -127,7 +127,7 @@
 - [verbatim] If your series is about revenge, the betrayal belongs in the opening episodes, not Episode 15.  `S4.L5`
 - [verbatim] Keep the first ten episodes tight.  `S4.L6`
 
-### Scene 8: Keep publishing  (2:44 to 3:06)
+### Scene 8: Keep publishing  (2:50 to 3:08)
 
 **VO:** Publishing regularly keeps the system interested. Visibility depends on you continuing to publish. A series that stops updating gives the system, and its listeners, nothing new to come back for. Nothing guarantees that a series is featured, and a feature isn't something you can request.
 
@@ -142,7 +142,7 @@
 - [verbatim] Visibility depends on you continuing to publish.  `S5.L3`
 - [verbatim] Nothing guarantees that a series is featured, and a feature isn't something you can request.  `S5.P4`
 
-### Scene 9: Milestones  (3:06 to 3:30)
+### Scene 9: Milestones  (3:08 to 3:29)
 
 **VO:** Three milestones. Your first chapter: your series goes live. At 25,000 words, we review the series against our content guidelines. At 50,000 words, the system has seen enough of your story, and enough early listeners, to start finding your audience properly. Don't judge your series by its numbers before this point.
 
@@ -157,9 +157,9 @@
 - [paraphrase] 25,000 words: we review the series against our content guidelines.  `S6.L2`
 - [verbatim] Don't judge your series by its numbers before this point.  `S6.L3`
 
-### Scene 10: What works against you  (3:30 to 3:56)
+### Scene 10: What works against you  (3:29 to 3:59)
 
-**VO:** Things that work against you: changing your title again and again, picking the genre with the biggest audience instead of the right one, slow openings, and long gaps between episodes. Before you publish your next series, read your title, cover, and description as a stranger would, and ask whether they promise the same story your first episode delivers.
+**VO:** Some things work against you: changing your title again and again, picking the genre with the biggest audience instead of the right one, slow openings, and long gaps between episodes. So before you publish your next series, read your title, cover, and description as a stranger would, and ask whether they promise the same story your first episode delivers. Remember those few dozen strangers from Episode 1? That's exactly who is about to read them.
 
 **VISUAL:** Deep teal background, white type, orange accent, concentric-circle motif. Four red-tag cards: TITLE CHANGES, WRONG GENRE, SLOW OPENINGS, LONG GAPS. They swipe away; a title, cover and description mock-up of a series appears with a question under it.
 - On-screen text: Do they promise the same story your first episode delivers?
@@ -172,6 +172,7 @@
 - [verbatim] Changing your title again and again.  `S7.L1`
 - [verbatim] Long gaps between episodes.  `S7.L4`
 - [verbatim] Before you publish your next series, read your title, cover, and description as a stranger would, and ask whether they promise the same story your first episode delivers.  `S7.P6`
+- [inference] Remember those few dozen strangers from Episode 1? That's exactly who is about to read them.  `S1.P1, S7.P6`
 
 ## Flags for a human reviewer
 
@@ -180,6 +181,7 @@
 - **omitted**: The article also says the 'Can I share my story outside the app?' article is next up, and that Gold applications open at 50,000 words (IS5 mentions it). The video names the 50,000-word milestone only.  `S6.L3, IS5`
 - **omitted**: The article's longer genre/title/description advice (for example the 'System', 'Alpha' and 'Billionaire' title cues, S3.L3) is reduced to one line per element.  `S3.L3, S3.L4`
 - **visual_license**: The chart is drawn from the article's figures only. No Pocket FM app screenshots or real show covers are used.  `S4.P2`
+- **uncertain**: The closing callback to the 'few dozen people' of Episode 1 is the agent's rhetorical link between S1.P1 and S7.P6. The article does not say the first group reads the title and cover as strangers.  `S1.P1, S7.P6`
 
 ## Automatic checks
 - Errors: 0

@@ -47,14 +47,14 @@
       ]
     }
   ],
-  "target_runtime_sec": 236,
+  "target_runtime_sec": 239,
   "scenes": [
     {
       "n": 1,
       "title": "Episode 1 goes live",
       "start_sec": 0,
-      "duration_sec": 22,
-      "voiceover": "Say you publish Episode 1 tonight. By tomorrow, a few dozen people have pressed play on it. You'll never meet them, but between them they're about to make the most important decision your series will face this month: whether anyone else gets to hear it.",
+      "duration_sec": 23,
+      "voiceover": "Say you publish Episode 1 tonight. By tomorrow, a few dozen people have pressed play on it. You'll never meet them, but between them they're about to make the most important decision your series will face this month: whether anyone else gets to hear it. So who are they, and how did they end up there?",
       "bgm": "Curious, minimal synth pulse",
       "sfx": [
         "Phone chime",
@@ -96,8 +96,8 @@
     {
       "n": 2,
       "title": "Discovery in circles",
-      "start_sec": 22,
-      "duration_sec": 22,
+      "start_sec": 23,
+      "duration_sec": 20,
       "voiceover": "Your series doesn't go out to everyone at once. It goes to a small group, and that group's listening decides who hears it next. Our system works out what your series is, picks the listeners most likely to enjoy it, and shows it to a small group first.",
       "bgm": "Pulse gains a soft beat",
       "sfx": [
@@ -140,9 +140,9 @@
     {
       "n": 3,
       "title": "The widening circle",
-      "start_sec": 44,
-      "duration_sec": 26,
-      "voiceover": "The system waits for at least 30 to 40 people to start listening. Then it watches what they do. If they keep going, it shows your series to more people like them. 30 to 40 becomes 100, then 300, then 1,000, and so on. Each circle of listeners earns you the next one.",
+      "start_sec": 43,
+      "duration_sec": 34,
+      "voiceover": "The system waits for at least 30 to 40 people to start listening. Then it watches what they do. If they keep going, it shows your series to more people like them. 30 to 40 becomes 100, then 300, then 1,000, and so on. Each circle of listeners earns you the next one. Nothing in that loop asks how long you've been writing, or how many followers you have elsewhere. It asks one thing at each step: did the people who heard it want more?",
       "bgm": "Beat builds as the rings expand",
       "sfx": [
         "Rising whoosh per ring",
@@ -188,9 +188,9 @@
     {
       "n": 4,
       "title": "Who your first group is",
-      "start_sec": 70,
-      "duration_sec": 24,
-      "voiceover": "Who is in that first group? Four things you write before anyone listens decide it. Your genre. Your title. Your description. Your cover. Choose the genre your first episodes deliver. Picking a bigger genre to reach more people does reach more people, but they're the wrong people.",
+      "start_sec": 77,
+      "duration_sec": 21,
+      "voiceover": "So who gets to be in that first group? You decide, before anyone listens. Four things you write: your genre, your title, your description, and your cover. Choose the genre your first episodes deliver. Picking a bigger genre to reach more people does reach more people, but they're the wrong people.",
       "bgm": "Beat steady",
       "sfx": [
         "Card flip click"
@@ -230,9 +230,9 @@
     {
       "n": 5,
       "title": "The wrong first group",
-      "start_sec": 94,
-      "duration_sec": 18,
-      "voiceover": "A fantasy fan who presses play on a contract-marriage romance stops after one episode. To the system, that looks like your story didn't hold listeners, when really it reached people who were never going to like it.",
+      "start_sec": 98,
+      "duration_sec": 22,
+      "voiceover": "A fantasy fan who presses play on a contract-marriage romance stops after one episode. To the system, that looks like your story didn't hold listeners, when really it reached people who were never going to like it. The wrong first group can stop a good series before the right listeners ever see it.",
       "bgm": "Beat drops to bass only",
       "sfx": [
         "Door-close thud"
@@ -259,8 +259,8 @@
     {
       "n": 6,
       "title": "Episode 1 to Episode 2",
-      "start_sec": 112,
-      "duration_sec": 30,
+      "start_sec": 120,
+      "duration_sec": 28,
       "voiceover": "The first place listeners can stop is between Episode 1 and Episode 2, and in every one of our biggest shows, that's where the biggest drop is. Even among shows that have earned more than a million dollars, somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2. Past Episode 10, most episodes keep at least 97 of every 100 listeners.",
       "bgm": "Beat returns, tension",
       "sfx": [
@@ -296,9 +296,9 @@
     {
       "n": 7,
       "title": "What to do about it",
-      "start_sec": 142,
+      "start_sec": 148,
       "duration_sec": 22,
-      "voiceover": "End Episode 1 on something a listener has to resolve. A question, a threat, a choice, a reveal. Get to your story's promise fast. If your series is about revenge, the betrayal belongs in the opening episodes, not Episode 15. Keep the first ten episodes tight.",
+      "voiceover": "So what do you do about it? End Episode 1 on something a listener has to resolve. A question, a threat, a choice, a reveal. Get to your story's promise fast. If your series is about revenge, the betrayal belongs in the opening episodes, not Episode 15. And keep the first ten episodes tight.",
       "bgm": "Beat at full energy",
       "sfx": [
         "Card whoosh"
@@ -349,8 +349,8 @@
     {
       "n": 8,
       "title": "Keep publishing",
-      "start_sec": 164,
-      "duration_sec": 22,
+      "start_sec": 170,
+      "duration_sec": 18,
       "voiceover": "Publishing regularly keeps the system interested. Visibility depends on you continuing to publish. A series that stops updating gives the system, and its listeners, nothing new to come back for. Nothing guarantees that a series is featured, and a feature isn't something you can request.",
       "bgm": "Beat steady",
       "sfx": [
@@ -389,8 +389,8 @@
     {
       "n": 9,
       "title": "Milestones",
-      "start_sec": 186,
-      "duration_sec": 24,
+      "start_sec": 188,
+      "duration_sec": 21,
       "voiceover": "Three milestones. Your first chapter: your series goes live. At 25,000 words, we review the series against our content guidelines. At 50,000 words, the system has seen enough of your story, and enough early listeners, to start finding your audience properly. Don't judge your series by its numbers before this point.",
       "bgm": "Beat builds toward the finish",
       "sfx": [
@@ -429,9 +429,9 @@
     {
       "n": 10,
       "title": "What works against you",
-      "start_sec": 210,
-      "duration_sec": 26,
-      "voiceover": "Things that work against you: changing your title again and again, picking the genre with the biggest audience instead of the right one, slow openings, and long gaps between episodes. Before you publish your next series, read your title, cover, and description as a stranger would, and ask whether they promise the same story your first episode delivers.",
+      "start_sec": 209,
+      "duration_sec": 30,
+      "voiceover": "Some things work against you: changing your title again and again, picking the genre with the biggest audience instead of the right one, slow openings, and long gaps between episodes. So before you publish your next series, read your title, cover, and description as a stranger would, and ask whether they promise the same story your first episode delivers. Remember those few dozen strangers from Episode 1? That's exactly who is about to read them.",
       "bgm": "Music resolves",
       "sfx": [
         "Swipe whoosh",
@@ -471,6 +471,14 @@
             "S7.P6"
           ],
           "support": "verbatim"
+        },
+        {
+          "text": "Remember those few dozen strangers from Episode 1? That's exactly who is about to read them.",
+          "refs": [
+            "S1.P1",
+            "S7.P6"
+          ],
+          "support": "inference"
         }
       ]
     }
@@ -512,6 +520,14 @@
       "note": "The chart is drawn from the article's figures only. No Pocket FM app screenshots or real show covers are used.",
       "refs": [
         "S4.P2"
+      ]
+    },
+    {
+      "type": "uncertain",
+      "note": "The closing callback to the 'few dozen people' of Episode 1 is the agent's rhetorical link between S1.P1 and S7.P6. The article does not say the first group reads the title and cover as strangers.",
+      "refs": [
+        "S1.P1",
+        "S7.P6"
       ]
     }
   ]

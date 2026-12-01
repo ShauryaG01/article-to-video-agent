@@ -2,11 +2,11 @@
   "errors": [],
   "warnings": [],
   "stats": {
-    "runtime_sec": 204,
-    "scenes": 9,
-    "vo_words": 418,
-    "vo_wpm": 123,
-    "flags": 6,
+    "runtime_sec": 194,
+    "scenes": 8,
+    "vo_words": 386,
+    "vo_wpm": 119,
+    "flags": 7,
     "in_short_covered": "4/4"
   },
   "repair_rounds": 0

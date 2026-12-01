@@ -1,0 +1,93 @@
+{
+ "total_sec": 196.0,
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Cold open: Sophia",
+   "start": 0.0,
+   "audio_start": 0.5,
+   "audio": 12.12,
+   "end": 13.52
+  },
+  {
+   "n": 2,
+   "title": "What you just learned",
+   "start": 13.52,
+   "audio_start": 14.02,
+   "audio": 17.32,
+   "end": 32.24
+  },
+  {
+   "n": 3,
+   "title": "Why the opening matters in audio",
+   "start": 32.24,
+   "audio_start": 32.74,
+   "audio": 14.36,
+   "end": 48.0
+  },
+  {
+   "n": 4,
+   "title": "Five steps, part one",
+   "start": 48.0,
+   "audio_start": 48.5,
+   "audio": 15.72,
+   "end": 65.12
+  },
+  {
+   "n": 5,
+   "title": "Five steps, part two",
+   "start": 65.12,
+   "audio_start": 65.62,
+   "audio": 13.12,
+   "end": 79.64
+  },
+  {
+   "n": 6,
+   "title": "Six ways in, and the day that decides everything",
+   "start": 79.64,
+   "audio_start": 80.14,
+   "audio": 27.24,
+   "end": 108.28
+  },
+  {
+   "n": 7,
+   "title": "Danger first, explained later",
+   "start": 108.28,
+   "audio_start": 108.78,
+   "audio": 24.88,
+   "end": 134.56
+  },
+  {
+   "n": 8,
+   "title": "Tell them the worst",
+   "start": 134.56,
+   "audio_start": 135.06,
+   "audio": 14.8,
+   "end": 150.76
+  },
+  {
+   "n": 9,
+   "title": "The joke, and the lowest moment",
+   "start": 150.76,
+   "audio_start": 151.26,
+   "audio": 14.64,
+   "end": 166.8
+  },
+  {
+   "n": 10,
+   "title": "Mistakes to avoid",
+   "start": 166.8,
+   "audio_start": 167.3,
+   "audio": 16.08,
+   "end": 184.28
+  },
+  {
+   "n": 11,
+   "title": "Try it",
+   "start": 184.28,
+   "audio_start": 184.78,
+   "audio": 10.32,
+   "end": 196.0
+  }
+ ]
+}

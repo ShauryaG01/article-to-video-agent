@@ -1,0 +1,34 @@
+{
+ "grounding_mean": 0.973,
+ "grounding_min": 0.2,
+ "sentences": 46,
+ "sentences_below_0.6": 1,
+ "low_grounding": [
+  {
+   "scene": 9,
+   "score": 0.2,
+   "sentence": "So we're back at the box where we started.",
+   "new_words": [
+    "back",
+    "start",
+    "we're",
+    "where"
+   ]
+  }
+ ],
+ "claim_support_mean": 1.0,
+ "claims_below_0.8": 0,
+ "verbatim_share": 0.97,
+ "vo_wpm_on_timeline": 131,
+ "avg_sentence_words": 10.2,
+ "pct_sentences_12_or_less": 67,
+ "scene_changes_per_min": 2.5,
+ "hook_first_sentence_words": 13,
+ "max_on_screen_words": 17,
+ "flags_by_type": {
+  "ambiguous": 1,
+  "omitted": 1,
+  "uncertain": 1,
+  "visual_license": 1
+ }
+}

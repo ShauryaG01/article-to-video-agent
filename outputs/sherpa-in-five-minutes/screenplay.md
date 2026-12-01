@@ -1,8 +1,8 @@
 # Screenplay: How to use Sherpa in 5 minutes
 
-- Source: https://sherpa.pocketfm.com/academy/getting-started/sherpa-in-five-minutes
+- Source: tests/fixtures/sherpa-in-five-minutes.html
 - Module: Getting started (4 min read)
-- Runtime: 212s, 9 scenes, ~128 wpm voiceover
+- Runtime: 214s, 9 scenes, ~131 wpm voiceover
 - In-short coverage: 5/5
 - Central idea: Sherpa starts from an idea: Home, the series page and the editor are the three places your work lives, and the Storyboard is the foundation the rest of Sherpa works from.
 
@@ -132,7 +132,7 @@
 
 ### Scene 8: Mistakes to avoid  (2:58 to 3:16)
 
-**VO:** Mistakes to avoid. Waiting for a perfect plan. Skipping the Storyboard. Losing track of drafts. Trusting every suggestion. Sherpa can make mistakes. Read what it writes the way you'd read a co-writer's draft.
+**VO:** Before you start, a few mistakes to avoid. Waiting for a perfect plan. Skipping the Storyboard. Losing track of drafts. Trusting every suggestion. Sherpa can make mistakes. Read what it writes the way you'd read a co-writer's draft.
 
 **VISUAL:** Soft white-to-lavender UI-style background, dark text, violet accent, rounded app-like cards. Four crossed-out cards. The last one, TRUSTING EVERY SUGGESTION, expands to show a co-writer's draft with a pencil making edits.
 - On-screen text: Perfect plan | Skipping Storyboard | Losing drafts | Trusting every suggestion
@@ -148,9 +148,9 @@
 - [verbatim] Sherpa can make mistakes.  `S7.L4`
 - [verbatim] Read what it writes the way you'd read a co-writer's draft.  `S7.L4`
 
-### Scene 9: When you're stuck  (3:16 to 3:32)
+### Scene 9: When you're stuck  (3:16 to 3:34)
 
-**VO:** If you're stuck, take the tour, check the FAQ, or contact Writer Support. Try it now: type your story idea into the box on Home in one sentence, and see what Sherpa asks you next.
+**VO:** So we're back at the box where we started. If you're stuck, take the tour, check the FAQ, or contact Writer Support. And try it now: type your story idea into the box on Home in one sentence, and see what Sherpa asks you next.
 
 **VISUAL:** Soft white-to-lavender UI-style background, dark text, violet accent, rounded app-like cards. The editor menu opens showing Show tutorial, How to use Sherpa, Help & Support. Then the idea box returns with a blinking cursor and one sentence typing in.
 - On-screen text: Type your idea in one sentence

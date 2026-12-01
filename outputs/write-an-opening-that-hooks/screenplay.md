@@ -1,6 +1,6 @@
 # Screenplay: Hook a new listener in your first 130 words
 
-- Source: https://sherpa.pocketfm.com/academy/write-your-episodes/write-an-opening-that-hooks
+- Source: tests/fixtures/write-an-opening-that-hooks.html
 - Module: Write your episodes (7 min read)
 - Runtime: 231s, 11 scenes, ~122 wpm voiceover
 - In-short coverage: 5/5

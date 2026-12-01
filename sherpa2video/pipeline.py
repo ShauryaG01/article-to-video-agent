@@ -9,7 +9,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 def slug_of(url: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", url.rstrip("/").split("/")[-1].lower()).strip("-")
+    return re.sub(r"[^a-z0-9]+", "-", re.sub(r"\.html?$", "", url.rstrip("/").split("/")[-1].lower())).strip("-")
 
 
 def read_prompt(name):

@@ -1,0 +1,72 @@
+{
+  "voice": "Charon",
+  "instructions": "Warm, clear explainer narrator for a short educational video for new writers. Conversational and unhurried, a light smile in the voice, a beat of silence between sentences, a little more energy on the quoted story lines. Natural pace, about 150 words per minute.",
+  "scenes": [
+    {
+      "n": 1,
+      "title": "Cold open: Sophia",
+      "planned_sec": 16,
+      "text": "Sophia has been married to Victor for three years, and he has never touched her. Tomorrow she'll let him go back to the woman he really loves. Tonight, she asks for one thing."
+    },
+    {
+      "n": 2,
+      "title": "What you just learned",
+      "planned_sec": 24,
+      "text": "That's the first 100 words of the show. In that time you learn who she is, what she wants, what's in the way, and that her marriage ends tomorrow. Your first minute is about 130 words of script. That's all a new listener hears before deciding whether to keep going."
+    },
+    {
+      "n": 3,
+      "title": "Why the opening matters in audio",
+      "planned_sec": 22,
+      "text": "A reader can flip ahead. A listener can't. In audio, your opening lines do the job a book's cover and blurb do in a bookstore. They tell the listener what kind of story this is and give them a reason to listen to the next line."
+    },
+    {
+      "n": 4,
+      "title": "Five steps, part one",
+      "planned_sec": 24,
+      "text": "Here is the recipe, in five steps. One: start where something changes. Two: put your lead in the first lines, and let us hear them speak or think. Three: make one promise that matches your title."
+    },
+    {
+      "n": 5,
+      "title": "Five steps, part two",
+      "planned_sec": 18,
+      "text": "Four: leave one question open. By word 130, the listener should want to know something specific. Five: read it aloud and time it. Stop at one minute."
+    },
+    {
+      "n": 6,
+      "title": "Six ways in, and the day that decides everything",
+      "planned_sec": 30,
+      "text": "There are many ways in: a goodbye, the day that decides everything, danger, a warning, a joke, or the lead's lowest moment. Take the day that decides everything. Today was their tenth birthday. Today, luck would decide their fate at this tender age. Count the todays. Three in the first four sentences, so you know this ceremony can't be undone."
+    },
+    {
+      "n": 7,
+      "title": "Danger first, explained later",
+      "planned_sec": 26,
+      "text": "Or open in the middle of a life-or-death moment, and explain who these people are afterwards. \"Run, Aiden! Hurry, son!\" Within the next minute, Samuel hands his son a gold ring with a green stone and walks out to die. Then Aiden wakes up in bed, a grown man, with the ring on his finger. He has had the same dream every night for eighteen years."
+    },
+    {
+      "n": 8,
+      "title": "Tell them the worst",
+      "planned_sec": 18,
+      "text": "Or tell the listener the worst. \"They said the Dragon King burned his brides alive. I never thought I'd become one of them.\" Two sentences, and you know the genre, the danger, and the man she has to marry."
+    },
+    {
+      "n": 9,
+      "title": "The joke, and the lowest moment",
+      "planned_sec": 20,
+      "text": "Some of the best openings are funny. The trick is that the joke has to carry the setup. Or open on the moment the lead is crushed, and make it the exact wound your story will heal. \"Ethan, we need to break up.\""
+    },
+    {
+      "n": 10,
+      "title": "Mistakes to avoid",
+      "planned_sec": 18,
+      "text": "Five mistakes to avoid. Waking up. Backstory first. Weather and scenery. Too many names. And a first minute that has nothing to do with the title. Five characters in the first minute is four too many for the ear."
+    },
+    {
+      "n": 11,
+      "title": "Try it",
+      "planned_sec": 15,
+      "text": "Try it on your first episode. Read the first 130 words aloud with a timer running, and ask: by the time it stops, what does the listener want to know?"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "url": "https://sherpa.pocketfm.com/academy/getting-started/sherpa-in-five-minutes",
+  "url": "tests/fixtures/sherpa-in-five-minutes.html",
   "title": "How to use Sherpa in 5 minutes",
   "subtitle": "How to find your way around Sherpa, from your first idea to your first draft",
   "module": "Getting started",

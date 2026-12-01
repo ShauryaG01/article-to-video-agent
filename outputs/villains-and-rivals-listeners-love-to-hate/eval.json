@@ -1,0 +1,32 @@
+{
+ "grounding_mean": 0.918,
+ "grounding_min": 0.0,
+ "sentences": 46,
+ "sentences_below_0.6": 1,
+ "low_grounding": [
+  {
+   "scene": 5,
+   "score": 0.25,
+   "sentence": "But villains aren't built the same everywhere.",
+   "new_words": [
+    "aren't",
+    "built",
+    "everywhere"
+   ]
+  }
+ ],
+ "claim_support_mean": 1.0,
+ "claims_below_0.8": 0,
+ "verbatim_share": 0.87,
+ "vo_wpm_on_timeline": 132,
+ "avg_sentence_words": 10.8,
+ "pct_sentences_12_or_less": 67,
+ "scene_changes_per_min": 2.4,
+ "hook_first_sentence_words": 20,
+ "max_on_screen_words": 19,
+ "flags_by_type": {
+  "omitted": 3,
+  "uncertain": 2,
+  "visual_license": 1
+ }
+}

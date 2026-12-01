@@ -1,8 +1,8 @@
 # Screenplay: Villains and rivals listeners love to hate
 
-- Source: https://sherpa.pocketfm.com/academy/build-characters/villains-and-rivals-listeners-love-to-hate
+- Source: tests/fixtures/villains-and-rivals-listeners-love-to-hate.html
 - Module: Build characters (11 min read)
-- Runtime: 222s, 9 scenes, ~124 wpm voiceover
+- Runtime: 226s, 9 scenes, ~132 wpm voiceover
 - In-short coverage: 5/5
 - Central idea: Listeners love to hate a villain when they can name what the villain wants and see through them while other characters can't; give them payback in front of witnesses and a reason the listener can understand.
 
@@ -53,7 +53,7 @@
 
 ### Scene 3: What a villain is  (0:54 to 1:20)
 
-**VO:** A villain is whoever stands between your lead and what they want, on purpose. A rival wants the same thing your lead wants. The best ones share three traits. You can say what they want in one line. You see through them, and the other characters don't. And you trust that payback is coming.
+**VO:** So what makes a villain work? A villain is whoever stands between your lead and what they want, on purpose. A rival wants the same thing your lead wants. The best ones share three traits. You can say what they want in one line. You see through them, and the other characters don't. And you trust that payback is coming.
 
 **VISUAL:** Near-black background, crimson and cream type, comic-panel framing. Three numbered cards on a split frame: ONE LINE (Kate wants the duke), YOU SEE THROUGH THEM, PAYBACK IS COMING (a clock icon). The article's own examples fill the first card.
 - On-screen text: 1 Say what they want in one line | 2 You see through them | 3 Payback is coming
@@ -87,7 +87,7 @@
 
 ### Scene 5: Two kinds of villain  (1:46 to 2:18)
 
-**VO:** Put female-lead romances next to male-lead dramas and fantasies, and the villains behave differently. In female-lead romance, the main villain usually lives close: a sister, a stepmother, an ex, a friend, and she lasts. Caroline turns up in more than half of Signed & Bound's first 200 episodes. In male-lead drama and fantasy, villains usually come in a ladder, and small rivals fall fast so the listener gets a win every few episodes.
+**VO:** But villains aren't built the same everywhere. Put female-lead romances next to male-lead dramas and fantasies, and the villains behave differently. In female-lead romance, the main villain usually lives close: a sister, a stepmother, an ex, a friend, and she lasts. Caroline turns up in more than half of Signed & Bound's first 200 episodes. In male-lead drama and fantasy, villains usually come in a ladder, and small rivals fall fast so the listener gets a win every few episodes.
 
 **VISUAL:** Near-black background, crimson and cream type, comic-panel framing. Split screen. Left: a single villain figure staying beside the lead across a long timeline bar. Right: a ladder with rungs, small rivals falling off the lower rungs while a big shadow waits on top.
 - On-screen text: Female-lead: stays close | Male-lead: a ladder
@@ -103,7 +103,7 @@
 
 ### Scene 6: The smiling enemy  (2:18 to 2:46)
 
-**VO:** The smiling enemy attacks by defending. Caroline says, "Dad, don't say that. There must be some kind of misunderstanding." That line reminds everyone there's something to misunderstand. When Hazel calls her out, it's Hazel who looks cruel. Every kind word she says makes the lead look worse.
+**VO:** Then there's the villain who smiles. The smiling enemy attacks by defending. Caroline says, "Dad, don't say that. There must be some kind of misunderstanding." That line reminds everyone there's something to misunderstand. When Hazel calls her out, it's Hazel who looks cruel. Every kind word she says makes the lead look worse.
 
 **VISUAL:** Near-black background, crimson and cream type, comic-panel framing. A wedding hall panel: Caroline in the foreground with a soft smile, a one-frame flicker to a cold expression, then back. Guests gasp. Hazel in the background with a red outline.
 - On-screen text: Signed & Bound, Episode 1
@@ -134,7 +134,7 @@
 
 ### Scene 8: Mistakes to avoid  (3:10 to 3:30)
 
-**VO:** Mistakes to avoid. Evil with no reason. Too stupid to be a threat. The same trick every time. The disappearing villain. Payback with no witnesses. And the backstory dump. Evil is never a reason. Give every villain one the listener can understand.
+**VO:** Most weak villains fail in the same few ways: evil with no reason, too stupid to be a threat, the same trick every time, the disappearing villain, payback with no witnesses, and the backstory dump. Evil is never a reason. Give every villain one the listener can understand.
 
 **VISUAL:** Near-black background, crimson and cream type, comic-panel framing. Six crossed-out cards in a quick rhythm; the last frame has the word EVIL in a red circle with a strike-through and the words 'give them a reason'.
 - On-screen text: Evil with no reason | Too stupid | Same trick | Disappearing | No witnesses | Backstory dump
@@ -152,9 +152,9 @@
 - [verbatim] The backstory dump.  `S11.L6`
 - [paraphrase] Evil is never a reason. Give every villain one the listener can understand.  `IS5`
 
-### Scene 9: Try it  (3:30 to 3:42)
+### Scene 9: Try it  (3:30 to 3:46)
 
-**VO:** Try it on your next villain. Write one line that says what they want, and three lines that tell the story from their side.
+**VO:** Remember Ms. Gray? She was there to be paid back where everyone could see it. Now try it on your next villain. Write one line that says what they want, and three lines that tell the story from their side.
 
 **VISUAL:** Near-black background, crimson and cream type, comic-panel framing. A blank notepad. One line types in, then three more under it. The last line reads in cream type.
 - On-screen text: One line: what they want. Three lines: their side.
@@ -166,6 +166,7 @@
 
 - [verbatim] Try it on your next villain.  `S11.P7`
 - [verbatim] Write one line that says what they want, and three lines that tell the story from their side.  `S11.P7`
+- [inference] Remember Ms. Gray? She was there to be paid back where everyone could see it.  `S1.P4, IS2`
 
 ## Flags for a human reviewer
 
@@ -174,6 +175,7 @@
 - **omitted**: The Duke's Masked Bride example (S7.E2) contains a dead kitten. The video leaves it out and uses only the wedding-dress detail. A human may want to decide whether to show this at all.  `S7.P1, S7.E2`
 - **uncertain**: The article calls the Kevin example 'Insta Empire, Episode 53' while the same section says Ms. Gray is in the story for one episode. The video does not state which episode numbers Bradley or Ms. Gray appear in.  `S1.E2, S4.P3`
 - **visual_license**: Characters are drawn as simple generic silhouettes. No official artwork or covers from the named shows are used.  `S1.P1`
+- **uncertain**: The closing callback to Ms. Gray applies the article's 'small villain exists to be paid back' line to her. The article does not name her as that example in so many words.  `S1.P4, IS2`
 
 ## Automatic checks
 - Errors: 0
