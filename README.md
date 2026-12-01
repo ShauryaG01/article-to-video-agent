@@ -40,3 +40,6 @@ python -m unittest discover tests -v
 | Getting started | How to use Sherpa in 5 minutes | 3:34 | `outputs/sherpa-in-five-minutes/` |
 
 The sample responses were authored by an LLM in-session (no API key was available) and verified with the repo's own checks; see the process note. Offline replay uses saved article pages in `tests/fixtures/`: `python -m sherpa2video tests/fixtures/<slug>.html --provider replay`.
+
+## HyperFrames export
+`python -m sherpa2video.hf_export <deck>` builds build/hf/<deck>/ (HTML composition, assets, mix.wav, provenance.json). Render with `npx hyperframes render build/hf/<deck> out.mp4 -f 24 -q draft`, in chunks with `--start/--end` for long decks.

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "b224928c-4402-4552-937a-432394b8983f",
-  "currentRevision": "b8cc57aa-808e-4298-ab43-b2a564bfd809",
+  "currentRevision": "e88d0349-088f-4b98-8958-f19e4f802b6d",
   "pendingChanges": false,
   "files": {
     "assets/01-apply-for-contract.webp": {
@@ -109,8 +109,8 @@
       "content": "/home/sandbox/.cache/hyperframes/history/b224928c-4402-4552-937a-432394b8983f/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
     },
     "index.html": {
-      "hash": "9d3c563179a3dcc2552dfe10b2340d09b48fdb1fca00be9d418c87f7033994d1",
-      "content": "/home/sandbox/.cache/hyperframes/history/b224928c-4402-4552-937a-432394b8983f/blobs/9d/9d3c563179a3dcc2552dfe10b2340d09b48fdb1fca00be9d418c87f7033994d1"
+      "hash": "943f03f58d6b3bc2f87837893b87d00014f5e6550ea479181c3118a953e50c8c",
+      "content": "/home/sandbox/.cache/hyperframes/history/b224928c-4402-4552-937a-432394b8983f/blobs/94/943f03f58d6b3bc2f87837893b87d00014f5e6550ea479181c3118a953e50c8c"
     },
     "meta.json": {
       "hash": "26024206011829a6d152a4fabd43de08cee8f614c3e4f8dd663676a8503a8d86",
@@ -139,10 +139,6 @@
     "assets/stoppuhr_hanhart.jpg": {
       "hash": "b84544a14dc3ac0f17aa2933fc5c5208ddb028c32127b6fcf629d7ec871eacfd",
       "content": "/home/sandbox/.cache/hyperframes/history/b224928c-4402-4552-937a-432394b8983f/blobs/b8/b84544a14dc3ac0f17aa2933fc5c5208ddb028c32127b6fcf629d7ec871eacfd"
-    },
-    "chunks/list.txt": {
-      "hash": "17ac189e40b1c49526d2ebb6df7cd37fd59b6b52550d3ea88e075bdbb62f13c0",
-      "content": "/home/sandbox/.cache/hyperframes/history/b224928c-4402-4552-937a-432394b8983f/blobs/17/17ac189e40b1c49526d2ebb6df7cd37fd59b6b52550d3ea88e075bdbb62f13c0"
     }
   },
   "revisions": {
@@ -172,6 +168,25 @@
           "after": "/home/sandbox/.cache/hyperframes/history/b224928c-4402-4552-937a-432394b8983f/blobs/52/52daaeb9922bf242cc1876be7cc69a8a884394384bb892efe9caa8bb3f05721c"
         }
       }
+    },
+    "e88d0349-088f-4b98-8958-f19e4f802b6d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796138672573,
+      "endedAt": 1796138672603,
+      "files": {
+        "chunks/list.txt": {
+          "before": "/home/sandbox/.cache/hyperframes/history/b224928c-4402-4552-937a-432394b8983f/blobs/17/17ac189e40b1c49526d2ebb6df7cd37fd59b6b52550d3ea88e075bdbb62f13c0",
+          "after": null
+        },
+        "index.html": {
+          "before": "/home/sandbox/.cache/hyperframes/history/b224928c-4402-4552-937a-432394b8983f/blobs/9d/9d3c563179a3dcc2552dfe10b2340d09b48fdb1fca00be9d418c87f7033994d1",
+          "after": "/home/sandbox/.cache/hyperframes/history/b224928c-4402-4552-937a-432394b8983f/blobs/94/943f03f58d6b3bc2f87837893b87d00014f5e6550ea479181c3118a953e50c8c"
+        }
+      }
     }
   },
   "checks": {
@@ -186,13 +201,14 @@
   },
   "renders": {
     "latest": {
-      "id": "66873aea-279f-410a-8ff6-518b389d75e7",
-      "completedAt": 1796136821173,
-      "output": "/downloads/article-to-video-agent/build/hf/gold/chunks/c05.mp4",
+      "id": "750d6dd9-c9d5-4a36-967c-0edd8490f3c2",
+      "completedAt": 1796138949138,
+      "output": "/downloads/article-to-video-agent/build/hf/gold/chunks/c07.mp4",
       "status": "completed",
-      "revision": "b8cc57aa-808e-4298-ab43-b2a564bfd809"
+      "revision": "e88d0349-088f-4b98-8958-f19e4f802b6d"
     },
     "retainedRevisions": [
+      "e88d0349-088f-4b98-8958-f19e4f802b6d",
       "b8cc57aa-808e-4298-ab43-b2a564bfd809"
     ]
   },

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "aae5b2bf-4950-4ba2-b4b8-a45ee194a118",
-  "currentRevision": null,
+  "currentRevision": "cf9b1bcc-da1f-4fd4-923d-772c597cb126",
   "pendingChanges": false,
   "files": {
     "assets/V1a.png": {
@@ -81,8 +81,8 @@
       "content": "/home/sandbox/.cache/hyperframes/history/aae5b2bf-4950-4ba2-b4b8-a45ee194a118/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
     },
     "index.html": {
-      "hash": "0daaaf1f0a2c87da52d788a85e1f11e1c07dfaedf676023e4ca45007f059cc12",
-      "content": "/home/sandbox/.cache/hyperframes/history/aae5b2bf-4950-4ba2-b4b8-a45ee194a118/blobs/0d/0daaaf1f0a2c87da52d788a85e1f11e1c07dfaedf676023e4ca45007f059cc12"
+      "hash": "fb3d83bde0a89f4864a6a2b8a656aa484c011b114cc1ad6050c063fe0d4e2b96",
+      "content": "/home/sandbox/.cache/hyperframes/history/aae5b2bf-4950-4ba2-b4b8-a45ee194a118/blobs/fb/fb3d83bde0a89f4864a6a2b8a656aa484c011b114cc1ad6050c063fe0d4e2b96"
     },
     "meta.json": {
       "hash": "c288c8ef633c5e8b68c4da9faf6f8894fef2918f09d5d923c6123a788b62ba96",
@@ -109,7 +109,23 @@
       "content": "/home/sandbox/.cache/hyperframes/history/aae5b2bf-4950-4ba2-b4b8-a45ee194a118/blobs/74/74d5eeb912bb7c1784d005253c7e3c05071091f27adadf4e3879efd4b5e8a210"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "cf9b1bcc-da1f-4fd4-923d-772c597cb126": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796139316625,
+      "endedAt": 1796139316634,
+      "files": {
+        "index.html": {
+          "before": "/home/sandbox/.cache/hyperframes/history/aae5b2bf-4950-4ba2-b4b8-a45ee194a118/blobs/0d/0daaaf1f0a2c87da52d788a85e1f11e1c07dfaedf676023e4ca45007f059cc12",
+          "after": "/home/sandbox/.cache/hyperframes/history/aae5b2bf-4950-4ba2-b4b8-a45ee194a118/blobs/fb/fb3d83bde0a89f4864a6a2b8a656aa484c011b114cc1ad6050c063fe0d4e2b96"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -122,13 +138,15 @@
   },
   "renders": {
     "latest": {
-      "id": "65e56d92-0d08-4263-8d49-8a4a3f898b6f",
-      "completedAt": 1796137561305,
+      "id": "bb22e34a-765b-4056-b23b-117b0bfce896",
+      "completedAt": 1796139669566,
       "output": "/downloads/article-to-video-agent/build/hf/villains/chunks/c09.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "cf9b1bcc-da1f-4fd4-923d-772c597cb126"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "cf9b1bcc-da1f-4fd4-923d-772c597cb126"
+    ]
   },
   "pendingArtifactCleanup": []
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "8f688ac2-0466-41ef-a436-2cf002a52307",
-  "currentRevision": null,
+  "currentRevision": "c25e8a36-1448-4036-a1b8-52ab913eaba0",
   "pendingChanges": false,
   "files": {
     "assets/S1a.png": {
@@ -85,8 +85,8 @@
       "content": "/home/sandbox/.cache/hyperframes/history/8f688ac2-0466-41ef-a436-2cf002a52307/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
     },
     "index.html": {
-      "hash": "cf5d9da73b68fe2b8474e0f089ffd24e34bc8b5ef8a47df15151f462eaa1f7b5",
-      "content": "/home/sandbox/.cache/hyperframes/history/8f688ac2-0466-41ef-a436-2cf002a52307/blobs/cf/cf5d9da73b68fe2b8474e0f089ffd24e34bc8b5ef8a47df15151f462eaa1f7b5"
+      "hash": "56e3664fb8849079e31488125318a42d517cad3ec9c00e34c7281ad63bbfad9b",
+      "content": "/home/sandbox/.cache/hyperframes/history/8f688ac2-0466-41ef-a436-2cf002a52307/blobs/56/56e3664fb8849079e31488125318a42d517cad3ec9c00e34c7281ad63bbfad9b"
     },
     "meta.json": {
       "hash": "36129a58f204a59d625335ffc32e898509601fdbc5216398f47ca446f5db0776",
@@ -113,7 +113,23 @@
       "content": "/home/sandbox/.cache/hyperframes/history/8f688ac2-0466-41ef-a436-2cf002a52307/blobs/3f/3f6ea9c8a70ee8f732b2c3dbb90712ad9653f9b6da5d72d328db511198d135b6"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "c25e8a36-1448-4036-a1b8-52ab913eaba0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796140104888,
+      "endedAt": 1796140104897,
+      "files": {
+        "index.html": {
+          "before": "/home/sandbox/.cache/hyperframes/history/8f688ac2-0466-41ef-a436-2cf002a52307/blobs/cf/cf5d9da73b68fe2b8474e0f089ffd24e34bc8b5ef8a47df15151f462eaa1f7b5",
+          "after": "/home/sandbox/.cache/hyperframes/history/8f688ac2-0466-41ef-a436-2cf002a52307/blobs/56/56e3664fb8849079e31488125318a42d517cad3ec9c00e34c7281ad63bbfad9b"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -126,13 +142,15 @@
   },
   "renders": {
     "latest": {
-      "id": "5e1a67e1-2dfa-425f-a8de-76045c4f1d3e",
-      "completedAt": 1796138423797,
+      "id": "785c2eea-aed5-47d4-8d33-1937009062f7",
+      "completedAt": 1796140461535,
       "output": "/downloads/article-to-video-agent/build/hf/sherpa5/chunks/c09.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "c25e8a36-1448-4036-a1b8-52ab913eaba0"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "c25e8a36-1448-4036-a1b8-52ab913eaba0"
+    ]
   },
   "pendingArtifactCleanup": []
 }
