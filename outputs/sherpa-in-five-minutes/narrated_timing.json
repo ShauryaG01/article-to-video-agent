@@ -1,0 +1,77 @@
+{
+ "total_sec": 188.8,
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The idea box",
+   "start": 0.0,
+   "audio_start": 0.5,
+   "audio": 15.04,
+   "end": 16.44
+  },
+  {
+   "n": 2,
+   "title": "Start from an idea",
+   "start": 16.44,
+   "audio_start": 16.94,
+   "audio": 17.88,
+   "end": 35.72
+  },
+  {
+   "n": 3,
+   "title": "Home",
+   "start": 35.72,
+   "audio_start": 36.22,
+   "audio": 21.52,
+   "end": 58.64
+  },
+  {
+   "n": 4,
+   "title": "Your series page",
+   "start": 58.64,
+   "audio_start": 59.14,
+   "audio": 23.16,
+   "end": 83.2
+  },
+  {
+   "n": 5,
+   "title": "Journey to top writer",
+   "start": 83.2,
+   "audio_start": 83.7,
+   "audio": 26.04,
+   "end": 110.64
+  },
+  {
+   "n": 6,
+   "title": "The editor",
+   "start": 110.64,
+   "audio_start": 111.14,
+   "audio": 19.32,
+   "end": 131.36
+  },
+  {
+   "n": 7,
+   "title": "Your first steps",
+   "start": 131.36,
+   "audio_start": 131.86,
+   "audio": 21.0,
+   "end": 153.76
+  },
+  {
+   "n": 8,
+   "title": "Mistakes to avoid",
+   "start": 153.76,
+   "audio_start": 154.26,
+   "audio": 16.72,
+   "end": 171.88
+  },
+  {
+   "n": 9,
+   "title": "When you're stuck",
+   "start": 171.88,
+   "audio_start": 172.38,
+   "audio": 15.52,
+   "end": 188.8
+  }
+ ]
+}

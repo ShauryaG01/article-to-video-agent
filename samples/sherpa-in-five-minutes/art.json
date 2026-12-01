@@ -1,0 +1,295 @@
+{
+ "S1a": {
+  "layout": "one",
+  "a": [
+   "phone",
+   {
+    "text": "Explore a story idea with Sherpa",
+    "sub": "sample ideas type themselves out"
+   }
+  ]
+ },
+ "S1b": {
+  "layout": "one",
+  "a": [
+   "quote",
+   {
+    "text": "Or the weakest student unlocking limitless powers.",
+    "size": 40
+   }
+  ]
+ },
+ "S2a": {
+  "layout": "two",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "Type an idea",
+     "Say it with voice chat",
+     "Drop in files you've written"
+    ],
+    "mode": "check",
+    "w": 520
+   }
+  ],
+  "b": [
+   "text",
+   {
+    "lines": [
+     "No finished plan needed"
+    ],
+    "size": 40
+   }
+  ]
+ },
+ "S2b": {
+  "layout": "one",
+  "a": [
+   "flow",
+   {
+    "boxes": [
+     "Home",
+     "Your series page",
+     "The editor"
+    ]
+   }
+  ]
+ },
+ "S3a": {
+  "layout": "two",
+  "a": [
+   "phone",
+   {
+    "text": "Explore a story idea",
+    "sub": "Let's start | voice chat",
+    "h": 400
+   }
+  ],
+  "b": [
+   "cards",
+   {
+    "items": [
+     "The idea box",
+     "Upload notes or chapters",
+     "Contests",
+     "Your series"
+    ],
+    "w": 480
+   }
+  ]
+ },
+ "S3b": {
+  "layout": "two",
+  "a": [
+   "tags",
+   {
+    "items": [
+     "Contests with prize money",
+     "Genre filter"
+    ]
+   }
+  ],
+  "b": [
+   "text",
+   {
+    "lines": [
+     "Language selector",
+     "at the top right"
+    ],
+    "size": 36,
+    "sub": "Choose before you start a series"
+   }
+  ]
+ },
+ "S4a": {
+  "layout": "one",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "Total words",
+     "Total listeners",
+     "Earnings"
+    ],
+    "w": 520
+   }
+  ]
+ },
+ "S4b": {
+  "layout": "two",
+  "a": [
+   "tags",
+   {
+    "items": [
+     "Published",
+     "Drafts",
+     "Notes"
+    ]
+   }
+  ],
+  "b": [
+   "cards",
+   {
+    "items": [
+     "Up to three drafts",
+     "Published in order",
+     "1,000 words per draft"
+    ],
+    "mode": "check",
+    "w": 520
+   }
+  ]
+ },
+ "S5a": {
+  "layout": "one",
+  "a": [
+   "ladder",
+   {
+    "steps": [
+     "Publish your first episode",
+     "10,000 words: more covers",
+     "30,000 words: 150 free coins",
+     "Every 20,000 after 50,000: 300 coins"
+    ]
+   }
+  ]
+ },
+ "S5b": {
+  "layout": "two",
+  "a": [
+   "counter",
+   {
+    "big": "50,000",
+    "sub": "words: you can apply for Gold"
+   }
+  ],
+  "b": [
+   "counter",
+   {
+    "big": "100,000",
+    "sub": "words: a reminder to apply",
+    "color": [
+     255,
+     255,
+     255
+    ]
+   }
+  ]
+ },
+ "S6a": {
+  "layout": "one",
+  "a": [
+   "editor",
+   {}
+  ]
+ },
+ "S6b": {
+  "layout": "one",
+  "a": [
+   "editor",
+   {
+    "hl": 2
+   }
+  ]
+ },
+ "S7a": {
+  "layout": "one",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "Your first ten minutes",
+     "in five steps"
+    ],
+    "size": 52
+   }
+  ]
+ },
+ "S7b": {
+  "layout": "one",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "Pick your language",
+     "Start from an idea",
+     "Fill in your series details",
+     "Check the Storyboard",
+     "Open your first draft and write"
+    ],
+    "mode": "num",
+    "w": 720
+   }
+  ]
+ },
+ "S8a": {
+  "layout": "one",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "Waiting for a perfect plan",
+     "Skipping the Storyboard",
+     "Losing track of drafts",
+     "Trusting every suggestion"
+    ],
+    "mode": "strike",
+    "w": 660
+   }
+  ]
+ },
+ "S8b": {
+  "layout": "two",
+  "a": [
+   "phone",
+   {
+    "text": "Sherpa can make mistakes",
+    "h": 400
+   }
+  ],
+  "b": [
+   "text",
+   {
+    "lines": [
+     "Read what it writes the way you'd read a co-writer's draft"
+    ],
+    "size": 34
+   }
+  ]
+ },
+ "S9a": {
+  "layout": "one",
+  "a": [
+   "phone",
+   {
+    "text": "Explore a story idea with Sherpa"
+   }
+  ]
+ },
+ "S9b": {
+  "layout": "one",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "Take the tour",
+     "Check the FAQ",
+     "Contact Writer Support"
+    ],
+    "w": 620
+   }
+  ]
+ },
+ "S9c": {
+  "layout": "one",
+  "a": [
+   "phone",
+   {
+    "text": "Your story idea, in one sentence",
+    "sub": "see what Sherpa asks next",
+    "with_play": true
+   }
+  ]
+ }
+}

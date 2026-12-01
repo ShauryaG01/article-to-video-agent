@@ -49,8 +49,8 @@
       }
     ],
     "creative_direction": {
-      "default_hook": "B",
-      "why": "Live writers are already watching their numbers, so the video opens on the metric the article says matters, then offers the two fixes.",
+      "default_hook": "A",
+      "why": "The shipped screenplay opens inside the first 24 hours after publishing, which fits writers about to publish. B (the Episode 1 to 2 drop) is the first challenger for writers already live, who are watching their numbers.",
       "ending": "Ends on the stranger test for title, cover and description"
     },
     "feedback_loop": [
@@ -79,5 +79,7 @@
     ]
   },
   "errors": [],
-  "warnings": []
+  "warnings": [
+    "number(s) ['24'] in the plan are not from the article (fine only if labelled as a target or assumption)"
+  ]
 }

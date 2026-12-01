@@ -49,8 +49,8 @@
       }
     ],
     "creative_direction": {
-      "default_hook": "B",
-      "why": "Activation fails because new writers think they need a plan, so the hook removes that belief first and the idea box is the one action.",
+      "default_hook": "A",
+      "why": "The shipped screenplay opens on the idea box and its sample ideas, which shows a blank-page writer what an idea looks like. B (no finished plan needed) is the first challenger: if the blocker is believing a plan is required, it should win on series started.",
       "ending": "Ends where it starts, at the idea box"
     },
     "feedback_loop": [

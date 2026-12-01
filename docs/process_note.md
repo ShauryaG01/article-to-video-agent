@@ -1,23 +1,38 @@
 # Process note: Article-to-Video Agent for Sherpa
 
 ## The argument (read this first)
-Balaji's brief says the problem is that writers watch far more than they read. A video that explains an article is a better format and still top of funnel: it changes what a writer sees, not what they do. The Sherpa funnel is a writer's own path: start a series, publish Episode 1, hold listeners past Episode 2, reach 50,000 words, apply for Gold. Each article sits at one step. **So the agent's first job is to decide what the video is for, before it writes anything.**
+Balaji's brief says writers watch far more than they read. The obvious reading is a format problem; the growth reading is a funnel problem. Pocket FM's input is writer supply, and Sherpa is the machine that turns a sign-up into a publishing, earning writer. That machine has known steps, and the Academy's articles already sit one per step:
 
-1. **One next action per video.** Taken from the article's own instruction, quoted verbatim (hooks: "Read your first 130 words aloud and time them."; Gold: "A great application is what gets you there."; Getting started: type your idea into the box on Home). The ending has to say it. A check reports how much of the CTA the last two scenes actually say.
-2. **A named segment and stage.** For example Gold is for writers at or near 50,000 words who have not applied. Getting started is for sign-ups without a series. No invented demographics.
-3. **A metric and a guardrail.** The metric is the share of viewers who take the action within a window. The guardrail stops a win that hurts quality. For Gold the metric is application rate, and the guardrail is editor rejections (more applications that editors reject spend writers' three attempts). For Grow the guardrail is title churn, because the article itself says changing a title again and again hurts discovery.
-4. **Three hook variants, same body.** Each is a verbatim line from the article of a different type (story, stat, mistake, process, question). Only the first 15 seconds change, so a test shows the hook's effect and nothing else. The shipped screenplay uses the default and the brief says why.
-5. **A feedback loop.** Retention drop at a scene, high watch with low action, or high action with a worse guardrail each map to one specific edit. Scenes are the unit of editing, so a fix is one scene wide.
-6. **What we do not know.** Every brief ends with its unknowns. I have no Sherpa traffic, baselines or logs. The plan assumes Sherpa can tell who watched and log the action, and uses a deep link in the CTA if it cannot. The windows (1, 7, 14, 30 days) are proposals. The code rejects a brief with no stated unknowns, and rejects hook lines or CTAs that are not in the article.
+| Funnel step | Article | The action the video must cause |
+|---|---|---|
+| Sign up, no series yet | Sherpa in five minutes | Type an idea into the box on Home |
+| About to publish | Write an opening that hooks | Read the first 130 words aloud and time them |
+| Holding listeners | Villains and rivals | Give the villain a reason the listener understands |
+| Ep 1 to Ep 2 drop-off | How listeners find your story | Pick the genre your first episodes deliver; keep publishing |
+| 50K words, not earning | Apply for a Gold contract | Send the application |
 
-**How the agent chooses creative direction.** Stage decides the default hook. Writers who qualify but doubt (Gold) get the quality-bar quote first. Writers about to publish (hooks, Grow) get an example. Blank-page writers (Getting started) get a picture of what an idea looks like. The challenger is the hook that attacks the likeliest blocker (process unclear, plan needed, numbers worry). That is a hypothesis per video, and the test is how it gets checked.
+If writers never finish the article, the instruction at that step never lands, and the funnel leaks at that step. **So a video is not a friendlier article. It is how the instruction reaches a writer who watches.** The agent's first job is to decide which step a video serves and what one action it must cause, before it writes a word. That is step 0 in the pipeline (the growth brief), and the code enforces it.
 
-**How it would be measured.** Exposed writers against a held-out group of the same stage who only get the article. Same action, same window. Read action rate, then the guardrail, then retention by scene. Size the test once a baseline for the action exists. Ship a hook only if it wins on action rate and holds the guardrail.
+Why an agent and not five hand-made videos: **coverage and consistency are the growth play.** Hand-making one good video proves nothing about the funnel. An agent that turns every article into a measured intervention makes the whole Academy addressable by funnel step: find the step with the worst drop-off, point video effort there, and judge content spend like growth spend, by action rate, not views. Manual production cannot cover the library; the agent can, and every video it ships carries its own metric.
+
+The discipline that keeps this from being fluff:
+
+1. **One next action per video, quoted from the article itself.** The ending has to say it; a check reports how much of the CTA the last two scenes actually say.
+2. **A named segment and stage per video.** No invented demographics: Gold is for writers at or near 50,000 words who have not applied; Getting started is for sign-ups without a series.
+3. **A metric and a guardrail.** Metric: share of viewers who act within a window. Guardrail: the quality check that stops a bad win. Gold's guardrail is editor rejections (pushing unready writers spends their three attempts). Grow's guardrail is title churn, because the article itself says changing a title again and again hurts discovery.
+4. **Three hook variants, same body.** Verbatim article lines of different types (story, stat, mistake, process, question); only the first 15 seconds change, so a test isolates the hook. The shipped cut uses the default and the brief says why.
+5. **A feedback loop with scene-sized edits.** Retention drop at a scene, high watch with low action, high action with a worse guardrail: each maps to one specific edit, one scene wide.
+6. **Decision rules, not dashboards.** If exposed writers do not act more than the holdout, the video is a cost, kill or re-hook it. If action rises but the guardrail worsens, it is net-negative, fix the qualifier, not the hook. If both move, scale the pattern to every article at that funnel step.
+7. **Stated unknowns.** No Sherpa traffic, baselines or logs exist here. The plan assumes Sherpa can tell who watched and log the action, and falls back to a deep link in the CTA if it cannot. The windows (1, 7, 14, 30 days) are proposals. The code rejects a brief with no stated unknowns, and rejects hook lines or CTAs that are not in the article.
+
+**How the agent chooses creative direction.** Funnel stage decides the default hook. Writers who qualify but doubt (Gold) get the quality-bar quote. Writers about to publish (hooks, Grow) get an example. Blank-page writers (Getting started) get a picture of what an idea looks like. The challenger hook attacks the likeliest blocker at that step (process unclear, plan needed, numbers worry). One hypothesis per video, and the A/B test is how it gets settled.
+
+**What would prove this wrong.** If held-out writers act at the same rate, video is not a lever at that step and the agent should stop making them there. If the real bottleneck is editor capacity, Gold's guardrail (editor rejections) shows it before the metric does. The argument is falsifiable per video, which is what makes it a growth plan and not a content preference.
 
 Where this lives in the code: `sherpa2video/growth.py`, `prompts/growth_brief_system.md`, `samples/<slug>/growth_brief.json`, `outputs/<slug>/growth_brief.md`, tests in `tests/test_growth.py`. These briefs were authored in-session like the screenplays, so they are samples of the format and not model output.
 
 ## What I built
-A small Python agent (`sherpa2video`) that takes one Sherpa Academy URL and produces: a 3 to 4 minute screenplay (voiceover, BGM, SFX, visual notes per scene), a storyboard (shots, timing, framing, motion, transitions), a list of reviewer flags, and an automatic check report. Five screenplays from five different modules are in `outputs/`, one fully authored storyboard (32 shots), and a silent animatic for that storyboard as the stretch item.
+A small Python agent (`sherpa2video`) that takes one Sherpa Academy URL and produces: a growth brief, a 3 to 4 minute screenplay (voiceover, BGM, SFX, visual notes per scene), a storyboard (shots, timing, framing, motion, transitions), a list of reviewer flags, and an automatic check report. Five screenplays from five different modules are in `outputs/`, each with a fully authored storyboard (18 to 32 shots) and a narrated, illustrated video (code-drawn flat frames, synthesized music and SFX, generated voiceover, word-by-word captions).
 
 ## The one decision that shaped everything
 **Faithfulness is enforced by code, not by asking the model nicely.** An LLM is good at craft (hook, rhythm, visuals) and bad at "never invent anything". So the pipeline splits the job:
@@ -52,12 +67,14 @@ A small Python agent (`sherpa2video`) that takes one Sherpa Academy URL and prod
 - I did not have a model API key in the build environment, so the five sample screenplays and the storyboard were written by an LLM (Claude) in-session, following the same prompts and schema, and then run through the repo's own checker. They are not outputs of a hands-off API run. The code path for live API calls, including the repair round, is covered by a stubbed test (`tests/test_pipeline.py`) but **has not been exercised against a real provider**.
 - The checker found real problems while I was writing (episode numbers in captions not matching extracted text, list numbering flagged as invented numbers, a voiceover 2 seconds too long). I fixed the checker or the screenplay each time.
 - **Reference analysis is partly measured.** YouTube blocks yt-dlp from the build environment (bot check), so cut rate is not measured; `analyze_reference.py` works on a local file or with `S2V_COOKIES`. Transcripts of four TED-Ed videos were readable though, and `reference/analyze_transcripts.py` measured them: about 143 wpm, about 16-word sentences, 3.2 questions per video, 4.2 "you" per 100 words, and endings that call back to the opening. That is `reference/style_profile.measured.json`, which the pipeline now prefers. Shot length remains a design default (about 6 seconds). Whisper was not used (not installed; captions were available).
-- The four storyboards other than the first are one frame per scene, derived by code from the screenplay (`auto_storyboard`). The LLM storyboard step is what produces the richer 1 to 3 shots per scene seen in the hero storyboard.
+- All illustrations are drawn in code (`art.py`, `art_dsl.py`): flat geometric frames, no external imagery, so there is no licensing question. Music and SFX are also synthesized in code (`sound.py`: a pad ducked under the narration, a tick per shot change, a whoosh per scene change), for the same reason. Voiceover is generated TTS, spot-checked but not fully listened to.
+- All five storyboards are authored (18 to 32 shots each) and validated. The earlier one-frame-per-scene fallback (`auto_storyboard`) remains for the live path.
 - Automatic checks catch invented numbers, fake quotes and bad citations. They do not catch a wrong claim worded in new words (a bad paraphrase). The claim table in each screenplay lets a reviewer check that quickly, but a human still has to.
 
 ## Not done, and what I would do next
 1. Run the agent against a live model on all of Sherpa's modules and compare error rates.
-2. Measure real reference videos (TED-Ed style) and let the profile steer cut rate.
+2. Measure real reference videos (TED-Ed style) and let the profile steer cut rate (still blocked by YouTube's bot check from the build environment).
+3. Listen to every narration clip end to end; only spot checks were done.
 3. Add a semantic faithfulness check: a second model verifies each claim against its cited block.
 4. Render a real video: TTS voiceover, HyperFrames or Remotion for motion graphics, FFmpeg to assemble; the storyboard JSON already has the shot timing needed.
 5. Pull font, palette and logo from Pocket FM brand guidelines instead of a generic purple palette.

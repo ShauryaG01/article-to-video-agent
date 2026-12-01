@@ -14,7 +14,7 @@
 - **B (stat)** "somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2" [S4.P2]. Expect: Sharpest for writers already live who wonder why listeners are low.
 - **C (mistake)** "A fantasy fan who presses play on a contract-marriage romance stops after one episode." [S3.P6]. Expect: Makes genre choice feel like a decision with a cost. Narrow but memorable.
 
-**Default:** B. Live writers are already watching their numbers, so the video opens on the metric the article says matters, then offers the two fixes.
+**Default:** A. The shipped screenplay opens inside the first 24 hours after publishing, which fits writers about to publish. B (the Episode 1 to 2 drop) is the first challenger for writers already live, who are watching their numbers.
 **Ending:** Ends on the stranger test for title, cover and description
 
 ## How it improves

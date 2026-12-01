@@ -9,7 +9,7 @@ Word highlight timing is a linear estimate across the shot, not forced alignment
 """
 import json, math, os, re, subprocess, sys, tempfile, textwrap
 from PIL import Image, ImageDraw, ImageFont
-from . import art
+from . import art, art_dsl
 
 W, H, FPS = 1280, 720, 15
 LEAD, TAIL = 0.5, 0.9
@@ -25,6 +25,12 @@ def font(p, s):
     if (p, s) not in _f:
         _f[(p, s)] = ImageFont.truetype(p, s)
     return _f[(p, s)]
+
+
+def audio_path(adir, n):
+    import glob
+    c = [os.path.join(adir, f"scene{n:02d}.wav")] + sorted(glob.glob(os.path.join(adir, f"*-{n:02d}.wav")))
+    return next(x for x in c if os.path.exists(x))
 
 
 def dur(path):
@@ -63,7 +69,7 @@ def build_timeline(sp, sb, adir):
     t = 0.0
     scenes, shots = [], []
     for s in sp["scenes"]:
-        a = dur(os.path.join(adir, f"scene{s['n']:02d}.wav"))
+        a = dur(audio_path(adir, s["n"]))
         sc = {"n": s["n"], "title": s["title"], "start": t, "audio_start": t + LEAD, "audio": a, "end": t + LEAD + a + TAIL}
         scenes.append(sc)
         vw = words_of(s["voiceover"]); rw = raw_tokens(s["voiceover"])
@@ -90,7 +96,10 @@ def build_timeline(sp, sb, adir):
 
 
 def frame(shot, t, total, bgs, scene_idx):
-    img = bgs[scene_idx % len(bgs)].copy()
+    key = art.palette(shot["shot"], scene_idx)
+    if key not in bgs:
+        bgs[key] = bg(key)
+    img = bgs[key].copy()
     d = ImageDraw.Draw(img, "RGBA")
     local = t - shot["t0"]
     k = ease(local / 0.45)
@@ -130,7 +139,10 @@ def frame(shot, t, total, bgs, scene_idx):
 def main(sp_path, sb_path, adir, out):
     sp, sb = json.load(open(sp_path)), json.load(open(sb_path))
     scenes, shots, total = build_timeline(sp, sb, adir)
-    bgs = [bg(p) for p in PALETTES]
+    ap = os.path.join(os.path.dirname(sp_path), 'art.json')
+    if os.path.exists(ap):
+        art_dsl.register(ap)
+    bgs = {}
     tmp = tempfile.mkdtemp()
     n = int(total * FPS)
     si = 0
@@ -138,15 +150,17 @@ def main(sp_path, sb_path, adir, out):
         t = i / FPS
         while si + 1 < len(shots) and t >= shots[si]["t1"]:
             si += 1
-        frame(shots[si], t, total, bgs, shots[si]["scene_rec"]["n"] - 1).save(f"{tmp}/f{i:05d}.jpg", quality=88)
+        frame(shots[si], t, total, bgs, shots[si]["scene_rec"]["n"]).save(f"{tmp}/f{i:05d}.jpg", quality=88)
     # audio: silence-padded scenes concatenated
     parts = []
     for sc in scenes:
-        parts += ["-f", "lavfi", "-t", str(LEAD), "-i", "anullsrc=r=24000:cl=mono", "-i", os.path.join(adir, f"scene{sc['n']:02d}.wav"),
+        parts += ["-f", "lavfi", "-t", str(LEAD), "-i", "anullsrc=r=24000:cl=mono", "-i", audio_path(adir, sc["n"]),
                   "-f", "lavfi", "-t", str(TAIL), "-i", "anullsrc=r=24000:cl=mono"]
     fc = "".join(f"[{i}:a]" for i in range(len(scenes) * 3)) + f"concat=n={len(scenes) * 3}:v=0:a=1[a]"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *parts, "-filter_complex", fc, "-map", "[a]", f"{tmp}/narr.wav"], check=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/f%05d.jpg", "-i", f"{tmp}/narr.wav",
+    from . import sound
+    sound.mix(f"{tmp}/narr.wav", [x["t0"] for x in shots[1:]], [sc["start"] for sc in scenes[1:]], f"{tmp}/mix.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/f%05d.jpg", "-i", f"{tmp}/mix.wav",
                     "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "24", "-c:a", "aac", "-b:a", "96k", "-shortest", out], check=True)
     json.dump({"total_sec": round(total, 1), "scenes": [{k: round(v, 2) if isinstance(v, float) else v for k, v in s.items()} for s in scenes]},
               open(os.path.splitext(out)[0] + "_timing.json", "w"), indent=1)

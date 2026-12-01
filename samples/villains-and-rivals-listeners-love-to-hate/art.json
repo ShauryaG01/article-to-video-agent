@@ -1,0 +1,296 @@
+{
+ "V1a": {
+  "layout": "two",
+  "a": [
+   "icon",
+   {
+    "name": "bank",
+    "label": "Kevin is secretly the richest man in Chicago"
+   }
+  ],
+  "b": [
+   "icon",
+   {
+    "name": "vip"
+   }
+  ]
+ },
+ "V1b": {
+  "layout": "one",
+  "a": [
+   "quote",
+   {
+    "text": "Judging by Kevin's clothes, the woman immediately determined that he was just an ordinary customer and wasn't qualified to go to the VIP section.",
+    "size": 30
+   }
+  ]
+ },
+ "V2a": {
+  "layout": "two",
+  "a": [
+   "icon",
+   {
+    "name": "card"
+   }
+  ],
+  "b": [
+   "counter",
+   {
+    "big": "Two million",
+    "sub": "dollars in cash"
+   }
+  ]
+ },
+ "V2b": {
+  "layout": "one",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "A small villain exists to be paid back where other people can see it"
+    ],
+    "size": 42
+   }
+  ]
+ },
+ "V3a": {
+  "layout": "two",
+  "a": [
+   "icon",
+   {
+    "name": "wall"
+   }
+  ],
+  "b": [
+   "text",
+   {
+    "lines": [
+     "Stands between your lead and what they want",
+     "on purpose"
+    ],
+    "size": 34
+   }
+  ]
+ },
+ "V3b": {
+  "layout": "one",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "Say what they want in one line",
+     "You see through them, others don't",
+     "You trust payback is coming"
+    ],
+    "mode": "check",
+    "w": 700
+   }
+  ]
+ },
+ "V4a": {
+  "layout": "one",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "What do they want, and why?",
+     "What does losing look like?",
+     "When did it start?",
+     "Why do they keep going?"
+    ],
+    "mode": "num",
+    "w": 700
+   }
+  ]
+ },
+ "V4b": {
+  "layout": "two",
+  "a": [
+   "figs",
+   {
+    "n": 1,
+    "keep": 0,
+    "labels": [
+     "Your villain"
+    ],
+    "s": 2.2
+   }
+  ],
+  "b": [
+   "text",
+   {
+    "lines": [
+     "Tell the story from their side",
+     "In that version, they are the hero"
+    ],
+    "size": 34
+   }
+  ]
+ },
+ "V5a": {
+  "layout": "two",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "Female-lead romance"
+    ],
+    "size": 36,
+    "sub": "The main villain lives close: a sister, a stepmother, an ex, a friend. She lasts."
+   }
+  ],
+  "b": [
+   "text",
+   {
+    "lines": [
+     "Male-lead drama and fantasy"
+    ],
+    "size": 36,
+    "sub": "Villains come in a ladder"
+   }
+  ]
+ },
+ "V5b": {
+  "layout": "two",
+  "a": [
+   "counter",
+   {
+    "big": "More than half",
+    "sub": "of Signed & Bound's first 200 episodes: Caroline"
+   }
+  ],
+  "b": [
+   "ladder",
+   {
+    "steps": [
+     "Small rival falls",
+     "Bigger rival falls",
+     "Main villain"
+    ],
+    "lit": 3
+   }
+  ]
+ },
+ "V6a": {
+  "layout": "two",
+  "a": [
+   "bubble",
+   {
+    "text": "Dad, don't say that. There must be some kind of misunderstanding.",
+    "who": "villain",
+    "size": 26
+   }
+  ],
+  "b": [
+   "text",
+   {
+    "lines": [
+     "The smiling enemy",
+     "attacks by defending"
+    ],
+    "size": 36
+   }
+  ]
+ },
+ "V6b": {
+  "layout": "one",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "Hazel calls her out.",
+     "Hazel looks cruel."
+    ],
+    "size": 44,
+    "sub": "Every kind word she says makes the lead look worse"
+   }
+  ]
+ },
+ "V7a": {
+  "layout": "one",
+  "a": [
+   "icon",
+   {
+    "name": "dress",
+    "label": "Kate is about to bury the wedding dress Alessandra kept from her mother"
+   }
+  ]
+ },
+ "V7b": {
+  "layout": "one",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "A villain who's sure she's right",
+     "is more frightening than one who knows she's cruel"
+    ],
+    "size": 38
+   }
+  ]
+ },
+ "V8a": {
+  "layout": "one",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "Evil with no reason",
+     "Too stupid to be a threat",
+     "The same trick every time",
+     "The disappearing villain",
+     "Payback with no witnesses",
+     "The backstory dump"
+    ],
+    "mode": "strike",
+    "w": 640,
+    "size": 24
+   }
+  ]
+ },
+ "V8b": {
+  "layout": "one",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "Evil is never a reason."
+    ],
+    "size": 52,
+    "sub": "Give every villain one the listener can understand"
+   }
+  ]
+ },
+ "V9a": {
+  "layout": "two",
+  "a": [
+   "icon",
+   {
+    "name": "vip"
+   }
+  ],
+  "b": [
+   "text",
+   {
+    "lines": [
+     "Ms. Gray was there to be paid back where everyone could see it"
+    ],
+    "size": 32
+   }
+  ]
+ },
+ "V9b": {
+  "layout": "one",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "One line: what they want",
+     "Three lines: their side of the story"
+    ],
+    "mode": "num",
+    "w": 700
+   }
+  ]
+ }
+}

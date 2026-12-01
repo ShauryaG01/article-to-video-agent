@@ -1,0 +1,336 @@
+{
+ "R1a": {
+  "layout": "one",
+  "a": [
+   "phone",
+   {
+    "text": "Episode 1",
+    "sub": "goes live tonight",
+    "with_play": true
+   }
+  ]
+ },
+ "R1b": {
+  "layout": "two",
+  "a": [
+   "figs",
+   {
+    "n": 3,
+    "s": 1.3
+   }
+  ],
+  "b": [
+   "text",
+   {
+    "lines": [
+     "A few dozen strangers decide whether anyone else hears it"
+    ],
+    "size": 36
+   }
+  ]
+ },
+ "R2a": {
+  "layout": "one",
+  "a": [
+   "circles",
+   {
+    "labels": [
+     "first group"
+    ],
+    "rings": 1
+   }
+  ]
+ },
+ "R2b": {
+  "layout": "one",
+  "a": [
+   "flow",
+   {
+    "boxes": [
+     "What your series is",
+     "Who would enjoy it",
+     "Show a small group"
+    ]
+   }
+  ]
+ },
+ "R3a": {
+  "layout": "one",
+  "a": [
+   "counter",
+   {
+    "big": "30 to 40",
+    "sub": "people start listening, then the system watches"
+   }
+  ]
+ },
+ "R3b": {
+  "layout": "one",
+  "a": [
+   "circles",
+   {
+    "labels": [
+     "30-40",
+     "100",
+     "300",
+     "1,000"
+    ],
+    "rings": 4
+   }
+  ]
+ },
+ "R3c": {
+  "layout": "one",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "Did the people who heard it want more?"
+    ],
+    "size": 44,
+    "sub": "Not: how long you've been writing, or how many followers you have elsewhere"
+   }
+  ]
+ },
+ "R4a": {
+  "layout": "one",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "Genre",
+     "Title",
+     "Description",
+     "Cover"
+    ],
+    "mode": "num"
+   }
+  ]
+ },
+ "R4b": {
+  "layout": "two",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "Choose the genre your first episodes deliver"
+    ],
+    "size": 36
+   }
+  ],
+  "b": [
+   "text",
+   {
+    "lines": [
+     "A bigger genre reaches more people",
+     "but the wrong people"
+    ],
+    "size": 34,
+    "color": [
+     232,
+     84,
+     84
+    ]
+   }
+  ]
+ },
+ "R5a": {
+  "layout": "two",
+  "a": [
+   "phone",
+   {
+    "text": "Contract-marriage romance",
+    "with_play": true,
+    "h": 400
+   }
+  ],
+  "b": [
+   "text",
+   {
+    "lines": [
+     "A fantasy fan",
+     "stops after one episode"
+    ],
+    "size": 38,
+    "color": [
+     232,
+     84,
+     84
+    ]
+   }
+  ]
+ },
+ "R5b": {
+  "layout": "one",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "The wrong first group can stop a good series before the right listeners ever see it"
+    ],
+    "size": 40
+   }
+  ]
+ },
+ "R6a": {
+  "layout": "one",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "Episode 1 to Episode 2",
+     "is where the biggest drop is"
+    ],
+    "size": 46
+   }
+  ]
+ },
+ "R6b": {
+  "layout": "one",
+  "a": [
+   "bars",
+   {
+    "bars": [
+     [
+      "Ep 1",
+      100
+     ],
+     [
+      "Ep 2 low",
+      45,
+      "red"
+     ],
+     [
+      "Ep 2 high",
+      80,
+      "red"
+     ],
+     [
+      "Ep 10+",
+      97
+     ]
+    ],
+    "note": "Shows that earned over a million dollars: of every 100 Episode 1 listeners"
+   }
+  ]
+ },
+ "R7a": {
+  "layout": "one",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "A question",
+     "A threat",
+     "A choice",
+     "A reveal"
+    ],
+    "mode": "check"
+   }
+  ]
+ },
+ "R7b": {
+  "layout": "one",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "End Episode 1 on something to resolve",
+     "Get to your story's promise fast",
+     "Keep the first ten episodes tight"
+    ],
+    "mode": "num",
+    "w": 720
+   }
+  ]
+ },
+ "R8a": {
+  "layout": "one",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "Visibility depends on you continuing to publish"
+    ],
+    "size": 44
+   }
+  ]
+ },
+ "R8b": {
+  "layout": "one",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "No guarantee of a feature",
+     "and you can't request one"
+    ],
+    "size": 44,
+    "color": [
+     232,
+     84,
+     84
+    ]
+   }
+  ]
+ },
+ "R9a": {
+  "layout": "one",
+  "a": [
+   "ladder",
+   {
+    "steps": [
+     "First chapter: your series goes live",
+     "25,000 words: content review",
+     "50,000 words: the system starts finding your audience"
+    ]
+   }
+  ]
+ },
+ "R9b": {
+  "layout": "one",
+  "a": [
+   "text",
+   {
+    "lines": [
+     "Don't judge your series by its numbers before this point"
+    ],
+    "size": 42
+   }
+  ]
+ },
+ "R10a": {
+  "layout": "one",
+  "a": [
+   "cards",
+   {
+    "items": [
+     "Changing your title again and again",
+     "Biggest genre, not the right one",
+     "Slow openings",
+     "Long gaps between episodes"
+    ],
+    "mode": "strike",
+    "w": 720
+   }
+  ]
+ },
+ "R10b": {
+  "layout": "two",
+  "a": [
+   "phone",
+   {
+    "text": "Title, cover, description",
+    "sub": "read as a stranger would",
+    "h": 420
+   }
+  ],
+  "b": [
+   "figs",
+   {
+    "n": 3,
+    "s": 1.3
+   }
+  ]
+ }
+}

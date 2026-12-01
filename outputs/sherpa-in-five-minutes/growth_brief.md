@@ -14,7 +14,7 @@
 - **B (process)** "Sherpa starts from an idea, so you don't need a finished plan before you begin." [S1.P2]. Expect: Removes the biggest blocker for new sign-ups, which is thinking they need a plan.
 - **C (mistake)** "Waiting for a perfect plan." [S7.L1]. Expect: Names the habit. Works if the first hook is not enough on its own.
 
-**Default:** B. Activation fails because new writers think they need a plan, so the hook removes that belief first and the idea box is the one action.
+**Default:** A. The shipped screenplay opens on the idea box and its sample ideas, which shows a blank-page writer what an idea looks like. B (no finished plan needed) is the first challenger: if the blocker is believing a plan is required, it should win on series started.
 **Ending:** Ends where it starts, at the idea box
 
 ## How it improves

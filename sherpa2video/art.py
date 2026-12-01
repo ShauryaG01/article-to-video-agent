@@ -186,19 +186,19 @@ def s_2b(d, p, s):
         d.line((150, y + 24, 150 + 480 * k, y + 24), fill=AMBER + (255,), width=6)
         if k > .3: tag(d, 1000, y + 14, t, a=int(255 * k), size=22)
 def s_2c(d, p, s):
-    stopwatch(d, 640, 370, 170, ez(p), "130", "")
-    ctext(d, 640, 570, "130 words = your first minute", 30, AMBER)
+    stopwatch(d, 640, 352, 148, ez(p), "130", "")
+    ctext(d, 640, 512, "130 words = your first minute", 28, AMBER)
 def s_3a(d, p, s):
     book(d, 380, 380); phone(d, 900, 380, 440)
     play(d, 900, 380, 40)
     k = ez(p * 2.5)
     d.arc((300, 160, 460, 260), 200, 340, fill=WHITE + (255,), width=6)
     if k > .6: cross(d, 380, 380, 70)
-    ctext(d, 380, 575, "A reader can flip ahead", 26, WHITE, B); ctext(d, 900, 612, "A listener can't", 26, AMBER, B)
+    ctext(d, 380, 505, "A reader can flip ahead", 26, WHITE, B); ctext(d, 900, 505, "A listener can't", 26, AMBER, B)
 def s_3b(d, p, s):
     k = ez(p * 1.5); book(d, int(380 - 600 * k), 380)
     phone(d, 900, 380, 440); waveform(d, 820, 380, 160, 120, p, AMBER)
-    ctext(d, 900, 612, "your opening lines = cover + blurb", 24, AMBER, B)
+    ctext(d, 900, 505, "your opening lines = cover + blurb", 24, AMBER, B)
 def s_3c(d, p, s):
     sc = phone(d, 640, 370, 520); tag(d, 640, 300, "ROMANCE", size=26); ctext(d, 640, 345, "Her Secret Twins", 22, WHITE, B)
     if p > .4: play(d, 640, 430, 44)
@@ -272,10 +272,10 @@ def s_10b(d, p, s):
 def s_10c(d, p, s):
     for i in range(5):
         k = 1.0 if i == 2 else 1 - ez(p * 2 - i * .1)
-        person(d, 240 + i * 200, 470, 1.8, AMBER if i == 2 else WHITE, int(255 * max(k, .12 if i != 2 else 1)))
-    ctext(d, 640, 570, "Five characters is four too many", 30, WHITE)
+        person(d, 240 + i * 200, 425, 1.7, AMBER if i == 2 else WHITE, int(255 * max(k, .12 if i != 2 else 1)))
+    ctext(d, 640, 505, "Five characters is four too many", 30, WHITE)
 def s_11a(d, p, s):
-    stopwatch(d, 640, 380, 140, 0.25, "1:00", ""); ctext(d, 640, 570, "Try it on your first episode", 32, AMBER)
+    stopwatch(d, 640, 352, 132, 0.25, "1:00", ""); ctext(d, 640, 508, "Try it on your first episode", 30, AMBER)
 def s_11b(d, p, s):
     phone(d, 400, 380, 480); ctext(d, 400, 350, "1:00", 60, AMBER)
     ctext(d, 880, 270, "What does the", 44, AMBER); ctext(d, 880, 325, "listener want", 44, AMBER); ctext(d, 880, 380, "to know?", 44, AMBER)
@@ -325,7 +325,7 @@ def g2a(d, p, s):
         ctext(d, x, 440, t, 22, WHITE, B)
     tag(d, 240, 280, "50K words", size=24); ctext(d, 240, 500, "reply within 15 days", 24, GOLD)
 def g2b(d, p, s):
-    g2a(d, 0, s); d.ellipse((606, 346, 674, 414), fill=GOLD + (255,)); ctext(d, 640, 355, "2", 40, (60, 40, 10)); dots(d, 640, 540, 3, 0); ctext(d, 640, 585, "up to 3 attempts, with editor feedback", 22, WHITE, R)
+    g2a(d, 0, s); d.ellipse((606, 346, 674, 414), fill=GOLD + (255,)); ctext(d, 640, 355, "2", 40, (60, 40, 10)); dots(d, 640, 495, 3, 0); ctext(d, 640, 518, "up to 3 attempts, with editor feedback", 22, WHITE, R)
 def g2c(d, p, s):
     g2b(d, 0, s); d.ellipse((1006, 346, 1074, 414), fill=GOLD + (255,)); ctext(d, 1040, 355, "3", 40, (60, 40, 10)); badge(d, 1040, 250, 55, "PLAT", 255)
 def g3a(d, p, s):
@@ -336,19 +336,19 @@ def g3b(d, p, s):
 def g3c(d, p, s):
     dots(d, 640, 340, 3, 0, 30); ctext(d, 640, 430, "3 attempts per story", 38, GOLD); ctext(d, 640, 495, "Make the first one count", 26, WHITE, R)
 def g4a(d, p, s):
-    rrect(d, (420, 150, 860, 560), 20, fill=(245, 240, 225, 255)); rrect(d, (560, 130, 720, 175), 12, fill=(120, 120, 140, 255)); ctext(d, 640, 205, "GOLD STANDARDS", 26, (60, 40, 70))
-    lines(d, 460, 270, 320, 6, 1.0, 40, fill=(150, 140, 170)); ctext(d, 640, 600, "Standards may change over time", 28, GOLD)
+    rrect(d, (420, 140, 860, 505), 20, fill=(245, 240, 225, 255)); rrect(d, (560, 120, 720, 165), 12, fill=(120, 120, 140, 255)); ctext(d, 640, 195, "GOLD STANDARDS", 26, (60, 40, 70))
+    lines(d, 460, 255, 320, 6, 1.0, 36, fill=(150, 140, 170)); ctext(d, 640, 522, "Standards may change over time", 24, GOLD)
 def g4_items(n):
     def f(d, p, s):
         its = ["Premise", "Listeners come back", "Consistent posting", "8 to 12 min episodes", "Yours to sign"]
-        rrect(d, (360, 130, 920, 570), 20, fill=(245, 240, 225, 255))
+        rrect(d, (360, 120, 920, 510), 20, fill=(245, 240, 225, 255))
         for i in range(5):
-            y = 165 + i * 78; k = ez(p * 3 - (i - (0 if n == 3 else 3)) * .8) if (i < 3 if n == 3 else i >= 3) else (1 if n == 5 else 0)
+            y = 148 + i * 70; k = ez(p * 3 - (i - (0 if n == 3 else 3)) * .8) if (i < 3 if n == 3 else i >= 3) else (1 if n == 5 else 0)
             if i < 3 and n == 5: k = 1
             d.ellipse((392, y, 440, y + 48), outline=(60, 40, 70, 255), width=3)
             if k > .2: d.line((402, y + 25, 413, y + 38, 432, y + 12), fill=(60, 170, 110, 255), width=7)
             d.text((460, y + 8), its[i], font=F(B, 28), fill=(40, 30, 70, int(255 * min(1, max(.15, k)))))
-        ctext(d, 640, 600, "Standards may change over time", 22, (200, 205, 230), R)
+        ctext(d, 640, 520, "Standards may change over time", 20, (200, 205, 230), R)
     return f
 def g5a(d, p, s):
     rrect(d, (360, 180, 640, 400), 10, fill=(30, 28, 50, 255), outline=WHITE + (255,), width=4); d.rectangle((360, 180, 640, 230), fill=WHITE + (255,))
@@ -381,7 +381,7 @@ def g7b(d, p, s):
 def g7c(d, p, s):
     for i in range(4):
         rrect(d, (430 + i * 28, 480 - i * 78 - 30, 850 + i * 28, 520 - i * 78 - 30), 10, fill=(245, 240, 230, 255 - i * 20)); ctext(d, 640 + i * 28, 484 - i * 78 - 30, f"Episode {i + 1}", 22, (60, 40, 70))
-    ctext(d, 640, 600, "Keep publishing while you wait", 32, GOLD)
+    ctext(d, 640, 520, "Keep publishing while you wait", 30, GOLD)
 def g8a(d, p, s):
     rrect(d, (300, 180, 700, 500), 18, fill=(245, 240, 230, 255)); ctext(d, 500, 215, "Not yet", 40, RED); lines(d, 340, 300, 320, 4, 1, 34, fill=(150, 140, 170))
     tag(d, 880, 270, "Review feedback", size=26, fill=(255, 255, 255)); tag(d, 880, 350, "Reapply", size=28)
@@ -402,6 +402,14 @@ DRAW = {"1a": s_1a, "1b": s_1b, "1c": s_1c, "2a": s_2a, "2b": s_2b, "2c": s_2c, 
 DRAW.update({'G1a': g1a, 'G1b': g1b, 'G1c': g1c, 'G2a': g2a, 'G2b': g2b, 'G2c': g2c, 'G3a': g3a, 'G3b': g3b, 'G3c': g3c, 'G4a': g4a, 'G4b': g4_items(3), 'G4c': g4_items(5), 'G5a': g5a, 'G5b': g5b, 'G6a': g6a, 'G6b': g6b, 'G6c': g6c, 'G6d': g6d, 'G7a': g7a, 'G7b': g7b, 'G7c': g7c, 'G8a': g8a, 'G8b': g8b, 'G8c': g8c, 'G8d': g8d})
 # 5a in the storyboard is the question-mark shot, 5b the timer shot: override the slot placeholders
 DRAW["5a"], DRAW["5b"] = s_5a, s_5b
+
+
+DECK = {"G": ((14, 22, 48), (28, 40, 78)), "R": ((12, 52, 70), (20, 100, 120)), "V": ((60, 24, 50), (110, 36, 66)), "S": ((22, 58, 48), (36, 104, 80))}
+SCENE = [((43, 35, 80), (74, 43, 99)), ((20, 50, 80), (30, 90, 110)), ((70, 30, 60), (110, 40, 70)), ((30, 60, 55), (40, 100, 80))]
+
+
+def palette(shot_id, scene):
+    return DECK.get(shot_id[0]) if shot_id[0] in DECK and not shot_id[0].isdigit() else SCENE[(scene - 1) % 4]
 
 
 def draw_shot(img, shot_id, p):

@@ -1,0 +1,85 @@
+{
+ "total_sec": 227.3,
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Episode 1 goes live",
+   "start": 0.0,
+   "audio_start": 0.5,
+   "audio": 19.12,
+   "end": 20.52
+  },
+  {
+   "n": 2,
+   "title": "Discovery in circles",
+   "start": 20.52,
+   "audio_start": 21.02,
+   "audio": 15.12,
+   "end": 37.04
+  },
+  {
+   "n": 3,
+   "title": "The widening circle",
+   "start": 37.04,
+   "audio_start": 37.54,
+   "audio": 28.52,
+   "end": 66.96
+  },
+  {
+   "n": 4,
+   "title": "Who your first group is",
+   "start": 66.96,
+   "audio_start": 67.46,
+   "audio": 20.68,
+   "end": 89.04
+  },
+  {
+   "n": 5,
+   "title": "The wrong first group",
+   "start": 89.04,
+   "audio_start": 89.54,
+   "audio": 18.48,
+   "end": 108.92
+  },
+  {
+   "n": 6,
+   "title": "Episode 1 to Episode 2",
+   "start": 108.92,
+   "audio_start": 109.42,
+   "audio": 25.36,
+   "end": 135.68
+  },
+  {
+   "n": 7,
+   "title": "What to do about it",
+   "start": 135.68,
+   "audio_start": 136.18,
+   "audio": 20.56,
+   "end": 157.64
+  },
+  {
+   "n": 8,
+   "title": "Keep publishing",
+   "start": 157.64,
+   "audio_start": 158.14,
+   "audio": 17.92,
+   "end": 176.96
+  },
+  {
+   "n": 9,
+   "title": "Milestones",
+   "start": 176.96,
+   "audio_start": 177.46,
+   "audio": 19.88,
+   "end": 198.24
+  },
+  {
+   "n": 10,
+   "title": "What works against you",
+   "start": 198.24,
+   "audio_start": 198.74,
+   "audio": 27.64,
+   "end": 227.28
+  }
+ ]
+}
