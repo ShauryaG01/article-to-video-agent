@@ -1,0 +1,205 @@
+{
+ "total_sec": 159.0,
+ "shots": [
+  {
+   "shot": "G1a",
+   "kind": "code_drawn",
+   "file": "G1a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G1b",
+   "kind": "code_drawn",
+   "file": "G1b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G1c",
+   "kind": "article_screenshot",
+   "file": "01-apply-for-contract.webp",
+   "source": "https://sherpa.pocketfm.com/academy/earn/how-to-apply-for-a-gold-contract (image 01-apply-for-contract)",
+   "licence": "Pocket FM's own article image; used for an application to Pocket FM, not for redistribution",
+   "why": "Shows the Gold contract card on the story home screen, the thing the narration says you are ready to apply for"
+  },
+  {
+   "shot": "G2a",
+   "kind": "code_drawn",
+   "file": "G2a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G2b",
+   "kind": "code_drawn",
+   "file": "G2b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G2c",
+   "kind": "code_drawn",
+   "file": "G2c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G3a",
+   "kind": "code_drawn",
+   "file": "G3a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G3b",
+   "kind": "code_drawn",
+   "file": "G3b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G3c",
+   "kind": "code_drawn",
+   "file": "G3c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G4a",
+   "kind": "code_drawn",
+   "file": "G4a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G4b",
+   "kind": "code_drawn",
+   "file": "G4b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G4c",
+   "kind": "code_drawn",
+   "file": "G4c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G5a",
+   "kind": "code_drawn",
+   "file": "G5a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G5b",
+   "kind": "article_screenshot",
+   "file": "03-form-mobile-top.webp",
+   "source": "same article, image 03-form-mobile-top",
+   "licence": "Pocket FM's own article image",
+   "why": "The real top of the application with the 'complete this yourself' reminder"
+  },
+  {
+   "shot": "G6a",
+   "kind": "article_screenshot",
+   "file": "02-application-form.webp",
+   "source": "same article, image 02-application-form",
+   "licence": "Pocket FM's own article image",
+   "why": "The real seven-field form the narration walks through"
+  },
+  {
+   "shot": "G6b",
+   "kind": "code_drawn",
+   "file": "G6b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G6c",
+   "kind": "code_drawn",
+   "file": "G6c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G6d",
+   "kind": "code_drawn",
+   "file": "G6d.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G7a",
+   "kind": "article_screenshot",
+   "file": "04-application-submitted.webp",
+   "source": "same article, image 04-application-submitted",
+   "licence": "Pocket FM's own article image",
+   "why": "The real submitted confirmation"
+  },
+  {
+   "shot": "G7b",
+   "kind": "article_screenshot",
+   "file": "08-note-from-editor.webp",
+   "source": "same article, image 08-note-from-editor",
+   "licence": "Pocket FM's own article image",
+   "why": "Editor note screen matches 'a yes or no with a reason'"
+  },
+  {
+   "shot": "G7c",
+   "kind": "article_screenshot",
+   "file": "05-review-in-progress.webp",
+   "source": "same article, image 05-review-in-progress",
+   "licence": "Pocket FM's own article image",
+   "why": "Review-in-progress screen while the writer keeps publishing"
+  },
+  {
+   "shot": "G8a",
+   "kind": "article_screenshot",
+   "file": "07-review-feedback-reapply.webp",
+   "source": "same article, image 07-review-feedback-reapply",
+   "licence": "Pocket FM's own article image",
+   "why": "The real not-approved card with review feedback and reapply"
+  },
+  {
+   "shot": "G8b",
+   "kind": "code_drawn",
+   "file": "G8b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G8c",
+   "kind": "code_drawn",
+   "file": "G8c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "G8d",
+   "kind": "code_drawn",
+   "file": "G8d.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  }
+ ]
+}

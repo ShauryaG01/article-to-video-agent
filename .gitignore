@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 out/
+build/hf/*/chunks/
+build/hf/*/mix_raw.wav
+build/hf/*/narr.wav
