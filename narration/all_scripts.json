@@ -1,0 +1,258 @@
+{
+ "voice": "Charon",
+ "instructions": "Warm, clear explainer narrator for a short educational video for new writers. Conversational and unhurried, a light smile in the voice, a beat of silence between sentences, a little more energy on the quoted story lines. Natural pace, about 150 words per minute. Say 'Ms. Gray' as 'Miz Gray', and '50K' as 'fifty K'.",
+ "clips": [
+  {
+   "id": "gold-01",
+   "sample": "how-to-apply-for-a-gold-contract",
+   "scene": 1,
+   "title": "The test",
+   "text": "Here is a line worth keeping in mind before you apply. \"If we have to read your whole show to understand your application, the application isn't doing its job.\" Fifty thousand words. That's a lot of late nights, a lot of cliffhangers, and probably a lot of coffee. Once your story has reached that milestone, you're ready to apply for a Gold contract."
+  },
+  {
+   "id": "gold-02",
+   "sample": "how-to-apply-for-a-gold-contract",
+   "scene": 2,
+   "title": "The three-step path",
+   "text": "The path has three steps. Step one: apply for Gold. Publish 50K words, and our editors will review your audio series and reply within 15 days. Step two: sign a Gold contract. Apply up to 3 times and get editorial feedback. Step three: get invited to Platinum."
+  },
+  {
+   "id": "gold-03",
+   "sample": "how-to-apply-for-a-gold-contract",
+   "scene": 3,
+   "title": "Can I apply?",
+   "text": "Can you apply? Yes, if your story is approved and still ongoing on Pocket FM, has at least 50,000 words, and isn't signed with another platform. Completed stories can't apply. Each story gets three application attempts, so it pays to get the first one right."
+  },
+  {
+   "id": "gold-04",
+   "sample": "how-to-apply-for-a-gold-contract",
+   "scene": 4,
+   "title": "What editors look for",
+   "text": "Here are the standards our editorial team uses for Gold today. They may change over time. A strong premise in a genre Pocket FM listeners enjoy. Listeners who keep coming back. A consistent posting cadence. Episodes that generally run 8 to 12 minutes. A story that's yours to sign."
+  },
+  {
+   "id": "gold-05",
+   "sample": "how-to-apply-for-a-gold-contract",
+   "scene": 5,
+   "title": "Your application is a trailer",
+   "text": "Think of your application as a trailer. In one minute, a busy editor should know why listeners will love your story. And write it yourself. The form carries a reminder: Complete this application yourself. Avoid AI-generated content. Editors want to hear you, not a tool."
+  },
+  {
+   "id": "gold-06",
+   "sample": "how-to-apply-for-a-gold-contract",
+   "scene": 6,
+   "title": "Three fields that sell the story",
+   "text": "The form has seven required fields. Three of them ask you to write about the story itself. In the story outline: who wants what, what stands in the way, and what's at stake? For your main character: why will listeners follow them episode after episode? And the wow factor: what makes someone tap next episode? Short, specific answers work best."
+  },
+  {
+   "id": "gold-07",
+   "sample": "how-to-apply-for-a-gold-contract",
+   "scene": 7,
+   "title": "After you submit",
+   "text": "Select Submit, and you'll see Application submitted. Reviews can take up to 15 days, and every decision comes with a note, yes or no. Keep publishing while you wait."
+  },
+  {
+   "id": "gold-08",
+   "sample": "how-to-apply-for-a-gold-contract",
+   "scene": 8,
+   "title": "If it's not a yes yet",
+   "text": "If it's not a yes yet, read your editor's note, then Reapply when you've made changes. You have three attempts per story. Reaching 50,000 words means you can apply. It doesn't guarantee a contract. A great application is what gets you there. So make yours do its job."
+  },
+  {
+   "id": "grow-01",
+   "sample": "how-listeners-find-your-story",
+   "scene": 1,
+   "title": "Episode 1 goes live",
+   "text": "Say you publish Episode 1 tonight. By tomorrow, a few dozen people have pressed play on it. You'll never meet them, but between them they're about to make the most important decision your series will face this month: whether anyone else gets to hear it. So who are they, and how did they end up there?"
+  },
+  {
+   "id": "grow-02",
+   "sample": "how-listeners-find-your-story",
+   "scene": 2,
+   "title": "Discovery in circles",
+   "text": "Your series doesn't go out to everyone at once. It goes to a small group, and that group's listening decides who hears it next. Our system works out what your series is, picks the listeners most likely to enjoy it, and shows it to a small group first."
+  },
+  {
+   "id": "grow-03",
+   "sample": "how-listeners-find-your-story",
+   "scene": 3,
+   "title": "The widening circle",
+   "text": "The system waits for at least 30 to 40 people to start listening. Then it watches what they do. If they keep going, it shows your series to more people like them. 30 to 40 becomes 100, then 300, then 1,000, and so on. Each circle of listeners earns you the next one. Nothing in that loop asks how long you've been writing, or how many followers you have elsewhere. It asks one thing at each step: did the people who heard it want more?"
+  },
+  {
+   "id": "grow-04",
+   "sample": "how-listeners-find-your-story",
+   "scene": 4,
+   "title": "Who your first group is",
+   "text": "So who gets to be in that first group? You decide, before anyone listens. Four things you write: your genre, your title, your description, and your cover. Choose the genre your first episodes deliver. Picking a bigger genre to reach more people does reach more people, but they're the wrong people."
+  },
+  {
+   "id": "grow-05",
+   "sample": "how-listeners-find-your-story",
+   "scene": 5,
+   "title": "The wrong first group",
+   "text": "A fantasy fan who presses play on a contract-marriage romance stops after one episode. To the system, that looks like your story didn't hold listeners, when really it reached people who were never going to like it. The wrong first group can stop a good series before the right listeners ever see it."
+  },
+  {
+   "id": "grow-06",
+   "sample": "how-listeners-find-your-story",
+   "scene": 6,
+   "title": "Episode 1 to Episode 2",
+   "text": "The first place listeners can stop is between Episode 1 and Episode 2, and in every one of our biggest shows, that's where the biggest drop is. Even among shows that have earned more than a million dollars, somewhere between about 45 and 80 of every 100 Episode 1 listeners press play on Episode 2. Past Episode 10, most episodes keep at least 97 of every 100 listeners."
+  },
+  {
+   "id": "grow-07",
+   "sample": "how-listeners-find-your-story",
+   "scene": 7,
+   "title": "What to do about it",
+   "text": "So what do you do about it? End Episode 1 on something a listener has to resolve. A question, a threat, a choice, a reveal. Get to your story's promise fast. If your series is about revenge, the betrayal belongs in the opening episodes, not Episode 15. And keep the first ten episodes tight."
+  },
+  {
+   "id": "grow-08",
+   "sample": "how-listeners-find-your-story",
+   "scene": 8,
+   "title": "Keep publishing",
+   "text": "Publishing regularly keeps the system interested. Visibility depends on you continuing to publish. A series that stops updating gives the system, and its listeners, nothing new to come back for. Nothing guarantees that a series is featured, and a feature isn't something you can request."
+  },
+  {
+   "id": "grow-09",
+   "sample": "how-listeners-find-your-story",
+   "scene": 9,
+   "title": "Milestones",
+   "text": "Three milestones. Your first chapter: your series goes live. At 25,000 words, we review the series against our content guidelines. At 50,000 words, the system has seen enough of your story, and enough early listeners, to start finding your audience properly. Don't judge your series by its numbers before this point."
+  },
+  {
+   "id": "grow-10",
+   "sample": "how-listeners-find-your-story",
+   "scene": 10,
+   "title": "What works against you",
+   "text": "Some things work against you: changing your title again and again, picking the genre with the biggest audience instead of the right one, slow openings, and long gaps between episodes. So before you publish your next series, read your title, cover, and description as a stranger would, and ask whether they promise the same story your first episode delivers. Remember those few dozen strangers from Episode 1? That's exactly who is about to read them."
+  },
+  {
+   "id": "villains-01",
+   "sample": "villains-and-rivals-listeners-love-to-hate",
+   "scene": 1,
+   "title": "Kevin and Ms. Gray",
+   "text": "Kevin is secretly the richest man in Chicago, but he still dresses like the guy who washes his in-laws' dishes. He walks into his bank and heads for the VIP windows. A clerk named Ms. Gray steps into his path. \"Judging by Kevin's clothes, the woman immediately determined that he was just an ordinary customer and wasn't qualified to go to the VIP section.\""
+  },
+  {
+   "id": "villains-02",
+   "sample": "villains-and-rivals-listeners-love-to-hate",
+   "scene": 2,
+   "title": "The payback",
+   "text": "Kevin slaps down a bank card and asks for two million dollars in cash. The branch manager sees it and nearly loses the use of his legs. It's a black card, and there isn't another one in Chicago. A small villain exists to be paid back where other people can see it."
+  },
+  {
+   "id": "villains-03",
+   "sample": "villains-and-rivals-listeners-love-to-hate",
+   "scene": 3,
+   "title": "What a villain is",
+   "text": "So what makes a villain work? A villain is whoever stands between your lead and what they want, on purpose. A rival wants the same thing your lead wants. The best ones share three traits. You can say what they want in one line. You see through them, and the other characters don't. And you trust that payback is coming."
+  },
+  {
+   "id": "villains-04",
+   "sample": "villains-and-rivals-listeners-love-to-hate",
+   "scene": 4,
+   "title": "Four questions",
+   "text": "Before you write a villain, answer four questions. What do they want, and why? What does losing look like, and will they stop? When did it start? Why do they keep going? Then tell the story from your villain's side, in two or three sentences. In that version, they should be the hero."
+  },
+  {
+   "id": "villains-05",
+   "sample": "villains-and-rivals-listeners-love-to-hate",
+   "scene": 5,
+   "title": "Two kinds of villain",
+   "text": "But villains aren't built the same everywhere. Put female-lead romances next to male-lead dramas and fantasies, and the villains behave differently. In female-lead romance, the main villain usually lives close: a sister, a stepmother, an ex, a friend, and she lasts. Caroline turns up in more than half of Signed & Bound's first 200 episodes. In male-lead drama and fantasy, villains usually come in a ladder, and small rivals fall fast so the listener gets a win every few episodes."
+  },
+  {
+   "id": "villains-06",
+   "sample": "villains-and-rivals-listeners-love-to-hate",
+   "scene": 6,
+   "title": "The smiling enemy",
+   "text": "Then there's the villain who smiles. The smiling enemy attacks by defending. Caroline says, \"Dad, don't say that. There must be some kind of misunderstanding.\" That line reminds everyone there's something to misunderstand. When Hazel calls her out, it's Hazel who looks cruel. Every kind word she says makes the lead look worse."
+  },
+  {
+   "id": "villains-07",
+   "sample": "villains-and-rivals-listeners-love-to-hate",
+   "scene": 7,
+   "title": "The villain who thinks she's right",
+   "text": "Then there's the villain who thinks she's right. Kate is about to bury the wedding dress Alessandra kept from her mother, and she thinks it's a kindness. A villain who's sure she's right is more frightening than one who knows she's cruel, because nothing anyone says will stop her."
+  },
+  {
+   "id": "villains-08",
+   "sample": "villains-and-rivals-listeners-love-to-hate",
+   "scene": 8,
+   "title": "Mistakes to avoid",
+   "text": "Most weak villains fail in the same few ways: evil with no reason, too stupid to be a threat, the same trick every time, the disappearing villain, payback with no witnesses, and the backstory dump. Evil is never a reason. Give every villain one the listener can understand."
+  },
+  {
+   "id": "villains-09",
+   "sample": "villains-and-rivals-listeners-love-to-hate",
+   "scene": 9,
+   "title": "Try it",
+   "text": "Remember Ms. Gray? She was there to be paid back where everyone could see it. Now try it on your next villain. Write one line that says what they want, and three lines that tell the story from their side."
+  },
+  {
+   "id": "sherpa5-01",
+   "sample": "sherpa-in-five-minutes",
+   "scene": 1,
+   "title": "The idea box",
+   "text": "The first time you sign in to Sherpa, you won't see a form. You'll see a box that says \"Explore a story idea with Sherpa\", with sample ideas typing themselves out above it. One of them reads: \"Or the weakest student unlocking limitless powers.\""
+  },
+  {
+   "id": "sherpa5-02",
+   "sample": "sherpa-in-five-minutes",
+   "scene": 2,
+   "title": "Start from an idea",
+   "text": "Sherpa starts from an idea, so you don't need a finished plan before you begin. You can type an idea, say it with voice chat, or drop in files you've already written, and build the series from there. Your work lives in three places: Home, your series page, and the editor."
+  },
+  {
+   "id": "sherpa5-03",
+   "sample": "sherpa-in-five-minutes",
+   "scene": 3,
+   "title": "Home",
+   "text": "Home is your starting point. The idea box: type a story idea and press Let's start, or use voice chat. Upload notes or chapters you've already written. Contests, with prize money and a genre filter. And every series you've started. The language selector sits at the top right. Choose the language you want to write in before you start a series."
+  },
+  {
+   "id": "sherpa5-04",
+   "sample": "sherpa-in-five-minutes",
+   "scene": 4,
+   "title": "Your series page",
+   "text": "Open a series and this page is your series at a glance. The numbers: total words, total listeners, and earnings. Episodes live in three tabs: Published, Drafts, and Notes. You can keep up to three draft episodes at a time. You publish them in order. And Sherpa asks for at least 1,000 words per draft to give you better suggestions."
+  },
+  {
+   "id": "sherpa5-05",
+   "sample": "sherpa-in-five-minutes",
+   "scene": 5,
+   "title": "Journey to top writer",
+   "text": "Tap Track progress to see your Journey to top writer. It's a ladder of milestones: publish your first episode, then 10,000 words to unlock more covers, 30,000 words for 150 free coins, and 300 coins at every 20,000 words after 50,000. At 100,000 words, you'll get a reminder about applying for a Gold contract. You can already apply from 50,000 words."
+  },
+  {
+   "id": "sherpa5-06",
+   "sample": "sherpa-in-five-minutes",
+   "scene": 6,
+   "title": "The editor",
+   "text": "Open a draft, and you're in the editor. It has three parts. On the left, Sherpa chat. In the middle, your episode. On the right, Storyboard, Notes, and Feedback. Start with the Storyboard, because it's what the rest of Sherpa works from. A clear storyboard makes every chat and every feedback pass more useful."
+  },
+  {
+   "id": "sherpa5-07",
+   "sample": "sherpa-in-five-minutes",
+   "scene": 7,
+   "title": "Your first steps",
+   "text": "Your first ten minutes, in five steps. Pick your language. Start from an idea. Fill in your series details: a title of up to 25 characters, a description, a genre and subgenre. Open the Storyboard and check that Sherpa has your lead, your conflict, and your setting right. Then open your first draft and write."
+  },
+  {
+   "id": "sherpa5-08",
+   "sample": "sherpa-in-five-minutes",
+   "scene": 8,
+   "title": "Mistakes to avoid",
+   "text": "Before you start, a few mistakes to avoid. Waiting for a perfect plan. Skipping the Storyboard. Losing track of drafts. Trusting every suggestion. Sherpa can make mistakes. Read what it writes the way you'd read a co-writer's draft."
+  },
+  {
+   "id": "sherpa5-09",
+   "sample": "sherpa-in-five-minutes",
+   "scene": 9,
+   "title": "When you're stuck",
+   "text": "So we're back at the box where we started. If you're stuck, take the tour, check the FAQ, or contact Writer Support. And try it now: type your story idea into the box on Home in one sentence, and see what Sherpa asks you next."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+  "target_segment": "Writers with an ongoing, approved story at or near 50,000 words who have not applied yet",
+  "funnel_stage": "earn",
+  "desired_action": {
+    "text": "Apply for Gold once the story has 50,000 words, and write the application yourself.",
+    "source_refs": [
+      "S7.P8",
+      "S23.P4"
+    ],
+    "cta_line": "A great application is what gets you there."
+  },
+  "primary_metric": {
+    "name": "Gold application rate",
+    "definition": "Share of viewers with a story over 50,000 words who submit a Gold application within 14 days of watching.",
+    "window_days": 14,
+    "unit": "eligible viewer"
+  },
+  "guardrail_metric": {
+    "name": "Editor rejection of applications for being unreadable or AI-written",
+    "why": "The video should raise good applications. If it raises applications that editors reject, it wastes editor time and spends writers' three attempts."
+  },
+  "hook_variants": [
+    {
+      "id": "A",
+      "type": "story",
+      "line": "If we have to read your whole show to understand your application, the application isn't doing its job.",
+      "source_refs": [
+        "S7.E9"
+      ],
+      "hypothesis": "Best for writers who are unsure their application is good enough. Sets the quality bar before the process."
+    },
+    {
+      "id": "B",
+      "type": "process",
+      "line": "Publish 50K words, and our editors will review your audio series and reply within 15 days.",
+      "source_refs": [
+        "S2.P1"
+      ],
+      "hypothesis": "Best for eligible writers who are not applying because the process feels unclear."
+    },
+    {
+      "id": "C",
+      "type": "question",
+      "line": "Each story gets three application attempts, so it pays to get the first one right.",
+      "source_refs": [
+        "S5.P5"
+      ],
+      "hypothesis": "Raises the stakes of attempt one. Risk: makes careful writers wait longer."
+    }
+  ],
+  "creative_direction": {
+    "default_hook": "A",
+    "why": "The shipped screenplay opens on the editor's quote because it sets the quality bar for a writer who qualifies but doubts the application. B (process) is the first challenger: if the blocker is not knowing what happens, it should win on action rate.",
+    "ending": "Ends on 'make yours do its job' tied to reaching 50,000 words"
+  },
+  "feedback_loop": [
+    {
+      "signal": "viewers drop off at one scene of the retention curve",
+      "change": "cut or move that scene, and re-test; the screenplay's scene table makes the edit one scene wide"
+    },
+    {
+      "signal": "watch-through is high but few viewers take the action",
+      "change": "add the apply step to the first 15 seconds and end on the form's first field"
+    },
+    {
+      "signal": "many take the action but the guardrail worsens",
+      "change": "raise the weight of the three story fields and the 'write it yourself' reminder"
+    },
+    {
+      "signal": "a hook variant wins on action rate for two cycles",
+      "change": "retest quote versus process on writers who have already been rejected once"
+    }
+  ],
+  "assumptions": [
+    "We do not know Sherpa's traffic, so the test cannot be sized yet. Size it once a baseline for the action is known.",
+    "We assume Sherpa can tell which writers watched a video and log the action. If it cannot, the proxy is a deep link in the CTA.",
+    "Whether approval rates are visible per applicant is unknown. The guardrail needs the editors' decisions.",
+    "Measurement windows (1, 7, 14 or 30 days) are proposals to tune, not findings."
+  ]
+}

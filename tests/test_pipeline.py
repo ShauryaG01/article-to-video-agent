@@ -17,6 +17,8 @@ class T(unittest.TestCase):
 
         def fake(provider, model, system, user, replay_path=None):
             calls.append(user[:40])
+            if "growth strategist" in system:
+                return json.load(open(ROOT / "samples/write-an-opening-that-hooks/growth_brief.json"))
             if "CHECK FAILURES" in user:
                 return GOOD
             if "SCREENPLAY JSON" in user:
@@ -26,7 +28,7 @@ class T(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(llm, "complete", fake):
             art, sp, sb, errors, warns, stats = pipeline.run(FIXTURE, d, "anthropic", "stub-model")
         self.assertEqual(errors, [])
-        self.assertGreaterEqual(len(calls), 3)  # draft, repair, storyboard
+        self.assertGreaterEqual(len(calls), 4)  # growth brief, draft, repair, storyboard
         self.assertIsNotNone(sb)
 
 

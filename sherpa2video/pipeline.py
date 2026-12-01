@@ -2,7 +2,7 @@
 from __future__ import annotations
 import argparse, json, pathlib, re, sys
 from dataclasses import asdict
-from . import extract, llm, render, schema
+from . import extract, llm, render, schema, growth
 from .validate import validate_screenplay, validate_storyboard
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -26,6 +26,15 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
     if style_path and pathlib.Path(style_path).exists():
         style = "\n\nSTYLE PROFILE (from reference videos):\n" + pathlib.Path(style_path).read_text()
 
+    # step 0: decide what the video is for (growth brief), checked against the article
+    rg = f"{replay_dir}/{slug}/growth_brief.json" if replay_dir and (pathlib.Path(replay_dir) / slug / "growth_brief.json").exists() else None
+    gb, gerr = None, []
+    if rg or provider != "replay":
+        gb = llm.complete(provider, model, read_prompt("growth_brief_system.md") + "\n" + growth.GROWTH_SHAPE, "ARTICLE:\n\n" + art.to_prompt_text(), rg)
+        gerr, gwarn = growth.check_growth(gb, art)
+        (d / "growth_brief.json").write_text(json.dumps({"brief": gb, "errors": gerr, "warnings": gwarn}, indent=2, ensure_ascii=False))
+        if not gerr:
+            style += "\n\nGROWTH BRIEF (write the video to drive this action; end on the CTA; open with the default hook):\n" + json.dumps({k: gb[k] for k in ("target_segment", "funnel_stage", "desired_action", "creative_direction")})
     sys_sp = read_prompt("screenplay_system.md") + "\n" + schema.SCREENPLAY_SHAPE
     user = "ARTICLE (ids in [brackets] are what you cite):\n\n" + art.to_prompt_text() + style
     rp = f"{replay_dir}/{slug}/screenplay.json" if replay_dir else None
@@ -41,6 +50,8 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
     (d / "screenplay.md").write_text(render.screenplay_md(sp, art, errors, warns, stats))
     (d / "checks.json").write_text(json.dumps({"errors": errors, "warnings": warns, "stats": stats, "repair_rounds": attempts}, indent=2))
 
+    if gb is not None and not gerr:
+        (d / "growth_brief.md").write_text(growth.brief_md(gb, growth.cta_in_screenplay(gb, sp)))
     sb = None
     if not errors:
         sys_sb = read_prompt("storyboard_system.md") + "\n" + schema.STORYBOARD_SHAPE

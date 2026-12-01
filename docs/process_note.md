@@ -1,5 +1,21 @@
 # Process note: Article-to-Video Agent for Sherpa
 
+## The argument (read this first)
+Balaji's brief says the problem is that writers watch far more than they read. A video that explains an article is a better format and still top of funnel: it changes what a writer sees, not what they do. The Sherpa funnel is a writer's own path: start a series, publish Episode 1, hold listeners past Episode 2, reach 50,000 words, apply for Gold. Each article sits at one step. **So the agent's first job is to decide what the video is for, before it writes anything.**
+
+1. **One next action per video.** Taken from the article's own instruction, quoted verbatim (hooks: "Read your first 130 words aloud and time them."; Gold: "A great application is what gets you there."; Getting started: type your idea into the box on Home). The ending has to say it. A check reports how much of the CTA the last two scenes actually say.
+2. **A named segment and stage.** For example Gold is for writers at or near 50,000 words who have not applied. Getting started is for sign-ups without a series. No invented demographics.
+3. **A metric and a guardrail.** The metric is the share of viewers who take the action within a window. The guardrail stops a win that hurts quality. For Gold the metric is application rate, and the guardrail is editor rejections (more applications that editors reject spend writers' three attempts). For Grow the guardrail is title churn, because the article itself says changing a title again and again hurts discovery.
+4. **Three hook variants, same body.** Each is a verbatim line from the article of a different type (story, stat, mistake, process, question). Only the first 15 seconds change, so a test shows the hook's effect and nothing else. The shipped screenplay uses the default and the brief says why.
+5. **A feedback loop.** Retention drop at a scene, high watch with low action, or high action with a worse guardrail each map to one specific edit. Scenes are the unit of editing, so a fix is one scene wide.
+6. **What we do not know.** Every brief ends with its unknowns. I have no Sherpa traffic, baselines or logs. The plan assumes Sherpa can tell who watched and log the action, and uses a deep link in the CTA if it cannot. The windows (1, 7, 14, 30 days) are proposals. The code rejects a brief with no stated unknowns, and rejects hook lines or CTAs that are not in the article.
+
+**How the agent chooses creative direction.** Stage decides the default hook. Writers who qualify but doubt (Gold) get the quality-bar quote first. Writers about to publish (hooks, Grow) get an example. Blank-page writers (Getting started) get a picture of what an idea looks like. The challenger is the hook that attacks the likeliest blocker (process unclear, plan needed, numbers worry). That is a hypothesis per video, and the test is how it gets checked.
+
+**How it would be measured.** Exposed writers against a held-out group of the same stage who only get the article. Same action, same window. Read action rate, then the guardrail, then retention by scene. Size the test once a baseline for the action exists. Ship a hook only if it wins on action rate and holds the guardrail.
+
+Where this lives in the code: `sherpa2video/growth.py`, `prompts/growth_brief_system.md`, `samples/<slug>/growth_brief.json`, `outputs/<slug>/growth_brief.md`, tests in `tests/test_growth.py`. These briefs were authored in-session like the screenplays, so they are samples of the format and not model output.
+
 ## What I built
 A small Python agent (`sherpa2video`) that takes one Sherpa Academy URL and produces: a 3 to 4 minute screenplay (voiceover, BGM, SFX, visual notes per scene), a storyboard (shots, timing, framing, motion, transitions), a list of reviewer flags, and an automatic check report. Five screenplays from five different modules are in `outputs/`, one fully authored storyboard (32 shots), and a silent animatic for that storyboard as the stretch item.
 

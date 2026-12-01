@@ -3,13 +3,14 @@ digraph G {
   url [label="Sherpa article URL", fillcolor="#fff5dc"];
   ext [label="1. EXTRACT\n(code, no LLM)\nHTML -> blocks with ids\nIn-short, steps, tables,\nexamples + their source"];
   style [label="Style profile\n(pacing hints from\nreference videos)", fillcolor="#e8f7f2"];
+  gb [label="0. GROWTH BRIEF\n(LLM, checked by code)\nsegment, funnel stage, ONE action\nmetric + guardrail, 3 hook variants\nCTA + hooks must be verbatim\nassumptions must be stated", fillcolor="#ffe9c7"];
   sp [label="2. SCREENPLAY\n(LLM)\nscenes: VO, BGM, SFX, visual,\nsource_refs, claims, flags", fillcolor="#e1d8ff"];
   val [label="CHECKS (code, no LLM)\nnumbers + quotes must exist in article\nrefs exist, claims typed\ninference must be flagged\n180-240s, VO fits scene at 150 wpm\nevery In-short bullet covered or flagged", shape=box, fillcolor="#ffe3e3"];
   rep [label="one repair round:\nerrors fed back to LLM", fillcolor="#ffe3e3"];
   sb [label="3. STORYBOARD\n(LLM)\n1-3 shots per scene,\ntiming, framing, motion,\ntransition, exact VO excerpt", fillcolor="#e1d8ff"];
   val2 [label="CHECKS\nshot times inside scene\nVO excerpt is a real substring", fillcolor="#ffe3e3"];
-  out [label="Outputs\nscreenplay.md/json\nstoryboard.md/html/json\nchecks.json (errors, warnings)\nreviewer flags", fillcolor="#fff5dc"];
+  out [label="Outputs\ngrowth_brief.md\nscreenplay.md/json\nstoryboard.md/html/json\nchecks.json (errors, warnings)\nreviewer flags", fillcolor="#fff5dc"];
   vid [label="Stretch: animatic.mp4\n(Pillow + ffmpeg)\nreal video = next step", style="rounded,dashed", fillcolor="white"];
   human [label="Human review\nflags + warnings", fillcolor="#fff5dc"];
-  url -> ext -> sp; style -> sp; sp -> val; val -> rep [label="errors"]; rep -> sp [style=dashed]; val -> sb [label="pass"]; sb -> val2 -> out -> human; out -> vid [style=dashed];
+  url -> ext -> gb -> sp; ext -> sp; style -> sp; sp -> val; val -> rep [label="errors"]; rep -> sp [style=dashed]; val -> sb [label="pass"]; sb -> val2 -> out -> human; out -> vid [style=dashed];
 }

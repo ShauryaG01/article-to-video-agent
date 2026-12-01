@@ -1,0 +1,85 @@
+{
+  "brief": {
+    "target_segment": "Writers mid-story whose villain is not landing, or who are planning a villain",
+    "funnel_stage": "publish_quality",
+    "desired_action": {
+      "text": "Write one line that says what your villain wants, and three lines that tell the story from their side.",
+      "source_refs": [
+        "S11.P7"
+      ],
+      "cta_line": "Try it on your next villain."
+    },
+    "primary_metric": {
+      "name": "Exercise start rate",
+      "definition": "Share of viewers who open a series draft or notes within 7 days of watching.",
+      "window_days": 7,
+      "unit": "viewer"
+    },
+    "guardrail_metric": {
+      "name": "Whether the villain's later episodes keep listeners",
+      "why": "A writer finishing the exercise is not the goal. The villain has to hold listeners over later episodes."
+    },
+    "hook_variants": [
+      {
+        "id": "A",
+        "type": "story",
+        "line": "A clerk named Ms. Gray steps into his path.",
+        "source_refs": [
+          "S1.P1",
+          "S1.E2"
+        ],
+        "hypothesis": "Best opener because payback is the thing listeners come for. Strongest watch-through."
+      },
+      {
+        "id": "B",
+        "type": "process",
+        "line": "A villain is whoever stands between your lead and what they want, on purpose.",
+        "source_refs": [
+          "S2.P1"
+        ],
+        "hypothesis": "Clear and short. Better for writers who need a definition before an example."
+      },
+      {
+        "id": "C",
+        "type": "mistake",
+        "line": "Evil is never a reason. Give every villain one the listener can understand.",
+        "source_refs": [
+          "S11.L1",
+          "IS5"
+        ],
+        "hypothesis": "Provokes a writer whose villain is flat. Narrow audience, high action."
+      }
+    ],
+    "creative_direction": {
+      "default_hook": "A",
+      "why": "The craft is hard to explain in the abstract, so the article's own example does the teaching and the four questions turn it into a task.",
+      "ending": "Callback to Ms. Gray, then the one-line, three-line exercise"
+    },
+    "feedback_loop": [
+      {
+        "signal": "viewers drop off at one scene of the retention curve",
+        "change": "cut or move that scene, and re-test; the screenplay's scene table makes the edit one scene wide"
+      },
+      {
+        "signal": "watch-through is high but few viewers take the action",
+        "change": "put the exercise in the first 90 seconds and cut the genre-difference scene"
+      },
+      {
+        "signal": "many take the action but the guardrail worsens",
+        "change": "add the mistakes list before the exercise"
+      },
+      {
+        "signal": "a hook variant wins on action rate for two cycles",
+        "change": "shift the default to the mistake hook for writers with a live series"
+      }
+    ],
+    "assumptions": [
+      "We do not know Sherpa's traffic, so the test cannot be sized yet. Size it once a baseline for the action is known.",
+      "We assume Sherpa can tell which writers watched a video and log the action. If it cannot, the proxy is a deep link in the CTA.",
+      "The 'open a draft or notes' proxy assumes Sherpa logs it. The real outcome, listeners staying with the villain, is not visible to us.",
+      "Measurement windows (1, 7, 14 or 30 days) are proposals to tune, not findings."
+    ]
+  },
+  "errors": [],
+  "warnings": []
+}
