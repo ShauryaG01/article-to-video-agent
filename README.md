@@ -26,6 +26,7 @@ python -m unittest discover tests -v
 - `sherpa2video/validate.py` deterministic checks (numbers, verbatim quotes, citations, inference flags, runtime, pacing, coverage)
 - `prompts/` system prompts; `schema.py` output shapes; `llm.py` provider layer (stdlib only)
 - `samples/` the LLM responses used for the five sample runs; `outputs/<slug>/` rendered results
+- `sherpa2video/art.py` code-drawn illustration per storyboard shot (stills in `outputs/write-an-opening-that-hooks/frames/`)
 - `narration/hooks/` the 11 TTS narration clips for the hooks sample (Charon voice); `outputs/write-an-opening-that-hooks/narrated.mp4` is the narrated typography cut
 - `reference/analyze_transcripts.py` pacing/wording stats from reference-video transcripts (measured); `reference/analyze_reference.py` yt-dlp + ffmpeg pacing analysis for reference videos
 

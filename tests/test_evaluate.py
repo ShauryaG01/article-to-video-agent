@@ -24,3 +24,10 @@ class T(unittest.TestCase):
         t = "Sophia has a dream, doesn't she? Yes."
         self.assertEqual(len(raw_tokens(t)), len(words_of(t)))
         self.assertEqual(raw_tokens(t)[0], "Sophia")
+
+
+class ArtT(unittest.TestCase):
+    def test_every_hooks_shot_has_a_drawing(self):
+        from sherpa2video import art
+        sb = json.load(open(ROOT / "samples/write-an-opening-that-hooks/storyboard.json"))
+        self.assertEqual([f["shot"] for f in sb["frames"] if f["shot"] not in art.DRAW], [])

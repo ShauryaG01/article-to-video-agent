@@ -9,6 +9,7 @@ Word highlight timing is a linear estimate across the shot, not forced alignment
 """
 import json, math, os, re, subprocess, sys, tempfile, textwrap
 from PIL import Image, ImageDraw, ImageFont
+from . import art
 
 W, H, FPS = 1280, 720, 15
 LEAD, TAIL = 0.5, 0.9
@@ -16,6 +17,7 @@ B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 R = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 PALETTES = [((43, 35, 80), (74, 43, 99)), ((20, 50, 80), (30, 90, 110)), ((70, 30, 60), (110, 40, 70)), ((30, 60, 55), (40, 100, 80))]
 AMBER = (245, 185, 74)
+HEAD = {'1a', '1b', '2a', '3c', '6a', '8a', '9a'}
 _f = {}
 
 
@@ -92,14 +94,11 @@ def frame(shot, t, total, bgs, scene_idx):
     d = ImageDraw.Draw(img, "RGBA")
     local = t - shot["t0"]
     k = ease(local / 0.45)
-    text = shot.get("on_screen_text") or shot["framing"]
-    size = 62 if len(text) < 40 else 50 if len(text) < 80 else 40
-    lines = textwrap.wrap(text, int(1150 / (size * 0.62)))[:4]
-    y = 250 - (len(lines) * (size + 14)) // 2 + int((1 - k) * 40)
-    for ln in lines:
-        w = d.textlength(ln, font=font(B, size))
-        d.text(((W - w) / 2, y), ln, font=font(B, size), fill=(255, 255, 255, int(255 * k)))
-        y += size + 14
+    img = art.draw_shot(img, shot["shot"], min(1.0, local / max(0.5, (shot["t1"] - shot["t0"]) * 0.8)))
+    d = ImageDraw.Draw(img, "RGBA")
+    if shot["shot"] in HEAD and shot.get("on_screen_text"):
+        for i, ln in enumerate(textwrap.wrap(shot["on_screen_text"], 50)[:2]):
+            w = d.textlength(ln, font=font(B, 32)); d.text(((W - w) / 2, 66 + i * 40), ln, font=font(B, 32), fill=(255, 255, 255, int(255 * k)))
     d.text((40, 28), f"{shot['scene_rec']['n']:02d}  {shot['scene_rec']['title']}", font=font(R, 22), fill=AMBER + (230,))
     tag = shot["framing"]
     d.text((W - 40 - d.textlength(tag, font=font(R, 20)), 30), tag, font=font(R, 20), fill=(210, 200, 240, 170))
