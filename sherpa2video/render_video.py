@@ -65,6 +65,17 @@ def ease(x):
     return 1 - (1 - x) ** 3
 
 
+USE_ALIGN = False
+
+
+def _wt(adir, n, nwords):
+    f = audio_path(adir, n) + ".words.json"
+    if USE_ALIGN and os.path.exists(f):
+        w = json.load(open(f))
+        return w if len(w) == nwords else None
+    return None
+
+
 def build_timeline(sp, sb, adir):
     t = 0.0
     scenes, shots = [], []
@@ -73,6 +84,8 @@ def build_timeline(sp, sb, adir):
         sc = {"n": s["n"], "title": s["title"], "start": t, "audio_start": t + LEAD, "audio": a, "end": t + LEAD + a + TAIL}
         scenes.append(sc)
         vw = words_of(s["voiceover"]); rw = raw_tokens(s["voiceover"])
+        wt = _wt(adir, s["n"], len(vw))
+        at = (lambda k: wt[k][0] if k < len(wt) else a) if wt else (lambda k: a * k / len(vw))
         fr = [f for f in sb["frames"] if f["scene"] == s["n"]]
         starts = []
         for f in fr:
@@ -87,10 +100,11 @@ def build_timeline(sp, sb, adir):
         for i, f in enumerate(fr):
             w0 = starts[i]
             w1 = starts[i + 1] if i + 1 < len(fr) else len(vw)
-            t0 = sc["start"] if i == 0 else sc["audio_start"] + a * w0 / len(vw)
-            t1 = sc["end"] if i + 1 == len(fr) else sc["audio_start"] + a * w1 / len(vw)
+            t0 = sc["start"] if i == 0 else sc["audio_start"] + at(w0)
+            t1 = sc["end"] if i + 1 == len(fr) else sc["audio_start"] + at(w1)
             shots.append({**f, "t0": t0, "t1": t1, "words": rw[w0:w1] if w1 > w0 else rw[w0:], "scene_rec": sc,
-                          "audio_t0": sc["audio_start"] + a * w0 / len(vw), "audio_t1": sc["audio_start"] + a * w1 / len(vw)})
+                          "audio_t0": sc["audio_start"] + at(w0), "audio_t1": sc["audio_start"] + at(w1),
+                          "wt": [[sc["audio_start"] + x, sc["audio_start"] + y] for x, y in wt[w0:w1]] if wt else None})
         t = sc["end"]
     return scenes, shots, t
 

@@ -39,7 +39,7 @@ body{background:#0e1630;font-family:"Helvetica Neue",Arial,sans-serif}
 .cap span{display:inline-block;margin:0 .14em}
 .prog{position:absolute;left:0;bottom:0;height:14px;background:%(amber)s;width:0}
 .kcap{position:absolute;left:0;right:0;bottom:70px;text-align:center;font-size:92px;font-weight:900;color:#fff;line-height:1.1;opacity:0;text-transform:uppercase;letter-spacing:1px;-webkit-text-stroke:0;text-shadow:0 4px 0 #000,0 0 18px rgba(0,0,0,.85),3px 3px 0 #000,-3px 3px 0 #000}
-.kcap span{display:inline-block;margin:0 .16em}
+.kcap span{display:inline-block;margin:0 .1em;padding:0 .14em;border-radius:18px}
 .flash{position:absolute;inset:0;background:#fff;opacity:0}
 .hook{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 160px;font-size:130px;font-weight:900;line-height:1.08;color:#fff;background:rgba(8,12,30,.72);opacity:0;text-shadow:0 6px 0 #000}
 .hook b{color:%(amber)s}
@@ -98,10 +98,13 @@ def kinetic_js(shot, idx):
     if not ws or shot["audio_t1"] <= shot["audio_t0"]:
         return "", ""
     a0, a1 = shot["audio_t0"], shot["audio_t1"]
-    wt = [len(w.strip(".,?!;:\"'")) + 2 + (5 if w[-1:] in ".?!" else 2 if w[-1:] in ",;:" else 0) for w in ws]
-    tot = sum(wt); edges = [a0]
-    for x in wt:
-        edges.append(edges[-1] + (a1 - a0) * x / tot)
+    if shot.get("wt") and len(shot["wt"]) == len(ws):
+        edges = [x[0] for x in shot["wt"]] + [shot["wt"][-1][1]]
+    else:
+        wt = [len(w.strip(".,?!;:\"'")) + 2 + (5 if w[-1:] in ".?!" else 2 if w[-1:] in ",;:" else 0) for w in ws]
+        tot = sum(wt); edges = [a0]
+        for x in wt:
+            edges.append(edges[-1] + (a1 - a0) * x / tot)
     divs, js = [], []
     for gi, k in enumerate(range(0, len(ws), 3)):
         g = ws[k:k + 3]; gid = f"k{idx}_{gi}"
@@ -109,7 +112,9 @@ def kinetic_js(shot, idx):
         gs, ge = edges[k], edges[k + len(g)]
         js.append(f'tl.fromTo("#{gid}",{{opacity:1,scale:.78,y:18}},{{opacity:1,scale:1,y:0,duration:.16,ease:"back.out(2.5)",immediateRender:false}},{gs:.3f});tl.set("#{gid}",{{opacity:0}},{ge:.3f});')
         for j in range(len(g)):
-            js.append(f'tl.set("#{gid}_{j}",{{color:"{AMBER}"}},{edges[k + j]:.3f});tl.set("#{gid}_{j}",{{color:"#fff"}},{edges[k + j + 1]:.3f});')
+            on = '{color:"#10162e",backgroundColor:"%s",scale:1.12,boxShadow:"none",textShadow:"none"}' % AMBER if STYLE == "B" else '{color:"%s",scale:1.12}' % AMBER
+            off = '{color:"#fff",backgroundColor:"rgba(0,0,0,0)",scale:1}'
+            js.append(f'tl.set("#{gid}_{j}",{on},{edges[k + j]:.3f});tl.set("#{gid}_{j}",{off},{(edges[k + j + 1] if j + 1 == len(g) else edges[k + j + 1]):.3f});')
     return "\n".join(divs), "\n".join(js)
 
 
@@ -126,6 +131,8 @@ def beats_js(cid, t0, d, still):
 
 
 ENGAGE = False
+STYLE = "A"
+OUTRO = ""
 HOOK = ""
 
 
@@ -138,6 +145,7 @@ def build(sample_dir, adir, out_dir, audio=True):
     assets = json.load(open(f"{sample_dir}/assets.json")) if os.path.exists(f"{sample_dir}/assets.json") else {}
     if ENGAGE:
         rv.LEAD, rv.TAIL = 0.2, 0.3
+        rv.USE_ALIGN = True
     scenes, shots, total = rv.build_timeline(sp, sb, adir)
     os.makedirs(f"{out_dir}/assets", exist_ok=True)
     prov, clips, js = [], [], []
@@ -181,6 +189,9 @@ def build(sample_dir, adir, out_dir, audio=True):
             if nxt and nxt["n"] != sh["scene_rec"]["n"] and d > 2:
                 capdivs += f'<div class="teaser" id="{cid}_tz">Next: {esc(nxt["title"])}</div>'
                 js.append(f'tl.fromTo("#{cid}_tz",{{x:300,opacity:0}},{{x:0,opacity:1,duration:.35,ease:"power3.out"}},{t1 - 1.6:.3f});tl.set("#{cid}_tz",{{opacity:0}},{t1 - .05:.3f});')
+            if i == len(shots) - 1 and OUTRO:
+                capdivs += f'<div class="hook" id="outro"><div>{OUTRO}</div></div>'
+                js.append(f'tl.fromTo("#outro",{{opacity:0,scale:.9}},{{opacity:1,scale:1,duration:.4,ease:"power3.out",immediateRender:false}},{t1 - 3.4:.3f});')
             if i == 0 and HOOK:
                 capdivs += f'<div class="hook" id="hook"><div>{HOOK}</div></div>'
                 js.append('tl.fromTo("#hook",{opacity:1,scale:1.25},{opacity:1,scale:1,duration:.35,ease:"power4.out"},0.0);tl.to("#hook",{opacity:0,duration:.3},2.7);')
@@ -234,6 +245,12 @@ if __name__ == "__main__":
     if "--engage" in a:
         ENGAGE = True
         a.remove("--engage")
+        if "--style" in a:
+            STYLE = a[a.index("--style") + 1]
+            del a[a.index("--style"):a.index("--style") + 2]
+        if "--outro" in a:
+            OUTRO = a[a.index("--outro") + 1]
+            del a[a.index("--outro"):a.index("--outro") + 2]
         if "--hook" in a:
             HOOK = a[a.index("--hook") + 1]
             del a[a.index("--hook"):a.index("--hook") + 2]
