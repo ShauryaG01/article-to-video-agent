@@ -280,10 +280,126 @@ def s_11b(d, p, s):
     phone(d, 400, 380, 480); ctext(d, 400, 350, "1:00", 60, AMBER)
     ctext(d, 880, 270, "What does the", 44, AMBER); ctext(d, 880, 325, "listener want", 44, AMBER); ctext(d, 880, 380, "to know?", 44, AMBER)
 
+
+# ---- Gold-contract deck (shot ids start with G) -----------------------------------------
+GOLD = (236, 190, 70)
+
+
+def badge(d, cx, cy, r=90, text="GOLD", a=255):
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=GOLD + (a,), outline=(255, 235, 170, a), width=6)
+    d.ellipse((cx - r * .78, cy - r * .78, cx + r * .78, cy + r * .78), outline=(150, 100, 20, a), width=4)
+    ctext(d, cx, cy - r * .3, text, int(r * .5), (90, 55, 10), B, a)
+
+
+def dots(d, cx, cy, n=3, used=0, r=18):
+    for i in range(n):
+        x = cx + (i - (n - 1) / 2) * 60
+        d.ellipse((x - r, cy - r, x + r, cy + r), fill=(255, 255, 255, 60) if i < used else GOLD + (255,), outline=(255, 255, 255, 200), width=3)
+
+
+def check_row(d, x, y, w, text, k=1.0, bad=False):
+    rrect(d, (x, y, x + w, y + 64), 14, fill=(255, 255, 255, int(235 * min(1, k * 3))))
+    if k > .3:
+        c = RED if bad else (60, 170, 110)
+        d.ellipse((x + 14, y + 12, x + 54, y + 52), fill=c + (255,))
+        d.line((x + 24, y + 33, x + 32, y + 42, x + 46, y + 22), fill=WHITE + (255,), width=6)
+    d.text((x + 72, y + 18), text, font=F(B, 26), fill=(40, 30, 70, int(255 * min(1, k * 3))))
+
+
+def g1a(d, p, s):
+    ctext(d, 640, 150, "\u201c", 160, GOLD)
+    for i, ln in enumerate(["If we have to read your whole show", "to understand your application,", "the application isn't doing its job."]):
+        a = int(255 * ez(p * 3 - i * .5)); ctext(d, 640, 270 + i * 62, ln, 40, WHITE, B, a)
+    ctext(d, 640, 520, "Sherpa editor, on Gold applications", 22, (200, 205, 230), R)
+def g1b(d, p, s):
+    d.polygon([(280, 340), (370, 340), (410, 260), (240, 260)], fill=(240, 220, 150, 255)); d.rectangle((318, 340, 332, 520), fill=(200, 190, 150, 255)); d.rectangle((270, 520, 380, 540), fill=(200, 190, 150, 255))
+    for i, x in enumerate((900, 1000)):
+        d.rounded_rectangle((x - 40, 460, x + 40, 540), 12, fill=(245, 240, 230, 255)); d.arc((x + 25, 475, x + 70, 520), -80, 80, fill=(245, 240, 230, 255), width=8)
+    ctext(d, 640, 300, f"{int(50000 * ez(p * 1.4)):,}", 110, GOLD); ctext(d, 640, 430, "words", 36, WHITE, R)
+def g1c(d, p, s):
+    badge(d, 640, 330, 120 * ez(p * 2) + 10); ctext(d, 640, 520, "You're ready to apply", 36, WHITE)
+def g2a(d, p, s):
+    d.line((140, 380, 1140, 380), fill=(255, 255, 255, 100), width=8)
+    for i, (x, t) in enumerate([(240, "APPLY FOR GOLD"), (640, "SIGN A GOLD CONTRACT"), (1040, "GET INVITED TO PLATINUM")]):
+        d.ellipse((x - 34, 346, x + 34, 414), fill=GOLD + (255,) if i == 0 else (255, 255, 255, 60)); ctext(d, x, 355, str(i + 1), 40, (60, 40, 10) if i == 0 else WHITE)
+        ctext(d, x, 440, t, 22, WHITE, B)
+    tag(d, 240, 280, "50K words", size=24); ctext(d, 240, 500, "reply within 15 days", 24, GOLD)
+def g2b(d, p, s):
+    g2a(d, 0, s); d.ellipse((606, 346, 674, 414), fill=GOLD + (255,)); ctext(d, 640, 355, "2", 40, (60, 40, 10)); dots(d, 640, 540, 3, 0); ctext(d, 640, 585, "up to 3 attempts, with editor feedback", 22, WHITE, R)
+def g2c(d, p, s):
+    g2b(d, 0, s); d.ellipse((1006, 346, 1074, 414), fill=GOLD + (255,)); ctext(d, 1040, 355, "3", 40, (60, 40, 10)); badge(d, 1040, 250, 55, "PLAT", 255)
+def g3a(d, p, s):
+    for i, t in enumerate(["Ongoing on Pocket FM", "At least 50,000 words", "Not signed elsewhere"]):
+        check_row(d, 300, 200 + i * 92, 680, t, ez(p * 4 - i * 1.1))
+def g3b(d, p, s):
+    rrect(d, (380, 220, 900, 460), 20, fill=(245, 240, 235, 255)); ctext(d, 640, 290, "COMPLETED STORY", 34, (60, 40, 70)); cross(d, 640, 390, 40); ctext(d, 640, 500, "Completed stories can't apply", 30, WHITE)
+def g3c(d, p, s):
+    dots(d, 640, 340, 3, 0, 30); ctext(d, 640, 430, "3 attempts per story", 38, GOLD); ctext(d, 640, 495, "Make the first one count", 26, WHITE, R)
+def g4a(d, p, s):
+    rrect(d, (420, 150, 860, 560), 20, fill=(245, 240, 225, 255)); rrect(d, (560, 130, 720, 175), 12, fill=(120, 120, 140, 255)); ctext(d, 640, 205, "GOLD STANDARDS", 26, (60, 40, 70))
+    lines(d, 460, 270, 320, 6, 1.0, 40, fill=(150, 140, 170)); ctext(d, 640, 600, "Standards may change over time", 28, GOLD)
+def g4_items(n):
+    def f(d, p, s):
+        its = ["Premise", "Listeners come back", "Consistent posting", "8 to 12 min episodes", "Yours to sign"]
+        rrect(d, (360, 130, 920, 570), 20, fill=(245, 240, 225, 255))
+        for i in range(5):
+            y = 165 + i * 78; k = ez(p * 3 - (i - (0 if n == 3 else 3)) * .8) if (i < 3 if n == 3 else i >= 3) else (1 if n == 5 else 0)
+            if i < 3 and n == 5: k = 1
+            d.ellipse((392, y, 440, y + 48), outline=(60, 40, 70, 255), width=3)
+            if k > .2: d.line((402, y + 25, 413, y + 38, 432, y + 12), fill=(60, 170, 110, 255), width=7)
+            d.text((460, y + 8), its[i], font=F(B, 28), fill=(40, 30, 70, int(255 * min(1, max(.15, k)))))
+        ctext(d, 640, 600, "Standards may change over time", 22, (200, 205, 230), R)
+    return f
+def g5a(d, p, s):
+    rrect(d, (360, 180, 640, 400), 10, fill=(30, 28, 50, 255), outline=WHITE + (255,), width=4); d.rectangle((360, 180, 640, 230), fill=WHITE + (255,))
+    for i in range(6): d.polygon([(360 + i * 48, 180), (400 + i * 48, 180), (376 + i * 48, 230), (336 + i * 48, 230)], fill=(30, 28, 50, 255))
+    ctext(d, 500, 290, "TRAILER", 40, GOLD); stopwatch(d, 860, 340, 100, ez(p), "1:00", ""); ctext(d, 640, 520, "One minute to show why listeners will love it", 28, WHITE, R)
+def g5b(d, p, s):
+    sc = phone(d, 640, 370, 520); rrect(d, (sc[0] + 8, sc[1] + 12, sc[2] - 8, sc[1] + 130), 10, fill=GOLD + (255,))
+    ctext(d, 640, sc[1] + 22, "Complete this", 18, (60, 40, 10)); ctext(d, 640, sc[1] + 44, "application yourself.", 18, (60, 40, 10)); ctext(d, 640, sc[1] + 72, "Avoid AI-generated", 14, (60, 40, 10), R); ctext(d, 640, sc[1] + 90, "content.", 14, (60, 40, 10), R)
+    lines(d, sc[0] + 24, sc[1] + 170, 150, 5, 1, 34, fill=(210, 205, 235)); ctext(d, 1000, 340, "Editors want to hear", 30, WHITE); ctext(d, 1000, 385, "you, not a tool.", 30, GOLD)
+def _form(d, glow, p=1.0):
+    rrect(d, (300, 130, 700, 590), 18, fill=(245, 240, 230, 255))
+    names = ["Email", "Release frequency", "Estimated length", "Story outline", "Main character", "Book's wow factor", "Other platforms"]
+    for i, nme in enumerate(names):
+        y = 160 + i * 58; g = i in glow
+        rrect(d, (326, y, 674, y + 44), 10, fill=GOLD + (255,) if g else (225, 220, 235, 255)); d.text((342, y + 9), nme, font=F(B, 22), fill=(60, 40, 10) if g else (110, 100, 130))
+def g6a(d, p, s):
+    _form(d, [3, 4, 5]); ctext(d, 960, 300, "7 required fields", 36, WHITE); ctext(d, 960, 350, "3 about the story", 30, GOLD)
+def g6b(d, p, s):
+    _form(d, [3]); bubble(d, 740, 200, 460, 170, "Who wants what? What stands in the way? What's at stake?", 26)
+def g6c(d, p, s):
+    _form(d, [4]); bubble(d, 740, 240, 460, 140, "Why will listeners follow them, episode after episode?", 26)
+def g6d(d, p, s):
+    _form(d, [5]); bubble(d, 740, 220, 460, 120, "What makes someone tap next episode?", 26); tag(d, 960, 440, "Short and specific", size=28)
+def g7a(d, p, s):
+    k = ez(p * 2); rrect(d, (440, 300, 840, 380), 40, fill=GOLD + (255,)); ctext(d, 640, 320, "Submit", 38, (60, 40, 10))
+    rrect(d, (400, 430, 880, 520), 18, fill=(60, 170, 110, int(255 * k))); ctext(d, 640, 455, "Application submitted", 34, WHITE, B, int(255 * k))
+def g7b(d, p, s):
+    rrect(d, (260, 180, 600, 480), 18, fill=(245, 240, 230, 255)); d.rectangle((260, 180, 600, 250), fill=RED + (255,)); ctext(d, 430, 195, "15 DAYS", 36, WHITE); ctext(d, 430, 300, "15", 120, (60, 40, 70))
+    rrect(d, (720, 230, 1020, 430), 10, fill=(255, 245, 200, 255)); ctext(d, 870, 260, "Editor's note", 26, (80, 50, 10)); lines(d, 750, 320, 230, 4, 1, 28, fill=(150, 130, 90)); ctext(d, 870, 460, "yes or no, with a reason", 24, WHITE, R)
+def g7c(d, p, s):
+    for i in range(4):
+        rrect(d, (430 + i * 28, 480 - i * 78 - 30, 850 + i * 28, 520 - i * 78 - 30), 10, fill=(245, 240, 230, 255 - i * 20)); ctext(d, 640 + i * 28, 484 - i * 78 - 30, f"Episode {i + 1}", 22, (60, 40, 70))
+    ctext(d, 640, 600, "Keep publishing while you wait", 32, GOLD)
+def g8a(d, p, s):
+    rrect(d, (300, 180, 700, 500), 18, fill=(245, 240, 230, 255)); ctext(d, 500, 215, "Not yet", 40, RED); lines(d, 340, 300, 320, 4, 1, 34, fill=(150, 140, 170))
+    tag(d, 880, 270, "Review feedback", size=26, fill=(255, 255, 255)); tag(d, 880, 350, "Reapply", size=28)
+def g8b(d, p, s):
+    dots(d, 640, 330, 3, 1, 34); ctext(d, 640, 430, "3 attempts per story", 38, WHITE); ctext(d, 640, 490, "1 used", 28, GOLD, R)
+def g8c(d, p, s):
+    ctext(d, 640, 150, "50,000 words", 66, GOLD); ctext(d, 640, 250, "= you can apply", 36, WHITE, R)
+    rrect(d, (440, 330, 840, 450), 14, outline=RED + (255,), width=4); ctext(d, 640, 365, "NOT a guaranteed contract", 30, RED); ctext(d, 640, 520, "A great application is what gets you there.", 30, WHITE)
+def g8d(d, p, s):
+    ctext(d, 640, 230, "The application isn't doing its job.", 40, (255, 255, 255), B, int(255 * (1 - ez(p))) + 90)
+    ctext(d, 640, 330, "Make yours do its job.", 58, GOLD)
+    badge(d, 640, 490, 70)
+
 DRAW = {"1a": s_1a, "1b": s_1b, "1c": s_1c, "2a": s_2a, "2b": s_2b, "2c": s_2c, "3a": s_3a, "3b": s_3b, "3c": s_3c,
         "4a": s_slots(0, ITEMS), "4b": s_slots(1, ITEMS), "4c": s_slots(2, ITEMS), "4d": s_slots(3, ITEMS), "5a": s_slots(4, ITEMS), "5b": s_slots(5, ITEMS),
         "6a": s_6a, "6b": s_6b, "6c": s_6c, "7a": s_7a, "7b": s_7b, "7c": s_7c, "8a": s_8a, "8b": s_8b, "8c": s_8c, "9a": s_9a, "9b": s_9b, "9c": s_9c,
         "10a": s_10a, "10b": s_10b, "10c": s_10c, "11a": s_11a, "11b": s_11b}
+DRAW.update({'G1a': g1a, 'G1b': g1b, 'G1c': g1c, 'G2a': g2a, 'G2b': g2b, 'G2c': g2c, 'G3a': g3a, 'G3b': g3b, 'G3c': g3c, 'G4a': g4a, 'G4b': g4_items(3), 'G4c': g4_items(5), 'G5a': g5a, 'G5b': g5b, 'G6a': g6a, 'G6b': g6b, 'G6c': g6c, 'G6d': g6d, 'G7a': g7a, 'G7b': g7b, 'G7c': g7c, 'G8a': g8a, 'G8b': g8b, 'G8c': g8c, 'G8d': g8d})
 # 5a in the storyboard is the question-mark shot, 5b the timer shot: override the slot placeholders
 DRAW["5a"], DRAW["5b"] = s_5a, s_5b
 
@@ -308,9 +424,10 @@ def bg(pal):
 if __name__ == "__main__":
     sb = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
     PAL = [((43, 35, 80), (74, 43, 99)), ((20, 50, 80), (30, 90, 110)), ((70, 30, 60), (110, 40, 70)), ((30, 60, 55), (40, 100, 80))]
+    GOLDPAL = ((14, 22, 48), (28, 40, 78))
     thumbs = []
     for fr in sb["frames"]:
-        img = bg(PAL[(fr["scene"] - 1) % 4]); d = ImageDraw.Draw(img, "RGBA")
+        img = bg(GOLDPAL if fr["shot"].startswith("G") else PAL[(fr["scene"] - 1) % 4]); d = ImageDraw.Draw(img, "RGBA")
         draw_shot(img, fr["shot"], 1.0)
         d = ImageDraw.Draw(img, "RGBA"); d.text((40, 28), f"{fr['shot']}  {fr['framing']}", font=F(R, 22), fill=AMBER + (230,))
         img.save(f"{out}/{fr['shot']}.png"); thumbs.append(img.resize((320, 180)))
