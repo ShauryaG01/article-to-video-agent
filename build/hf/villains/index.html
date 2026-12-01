@@ -1,0 +1,676 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1920, height=1080">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden}
+body{background:#0e1630;font-family:"Helvetica Neue",Arial,sans-serif}
+#root{position:relative;width:1920px;height:1080px}
+.clip{position:absolute;inset:0;overflow:hidden}
+.bg{position:absolute;inset:0}
+.still{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.label{position:absolute;top:36px;left:60px;color:#f5b942;font-size:28px;opacity:.9}
+.tag{position:absolute;top:36px;right:60px;color:#d2c8f0;font-size:24px;opacity:.7}
+.head{position:absolute;left:120px;right:980px;top:300px;color:#fff;font-weight:800;font-size:76px;line-height:1.15}
+.sub{margin-top:28px;font-size:34px;font-weight:400;color:#cfc9ea}
+.frame{position:absolute;background:#0b0f1f;border-radius:44px;padding:16px;box-shadow:0 30px 90px rgba(0,0,0,.55);border:3px solid #3a4572}
+.frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:30px;background:#fff}
+.browser{border-radius:18px;padding:0;overflow:hidden}
+.browser .bar{height:38px;background:#222a47;display:flex;align-items:center;gap:8px;padding-left:16px}
+.browser .bar i{width:12px;height:12px;border-radius:50%;background:#6b7499;display:block}
+.browser img{border-radius:0;height:calc(100% - 38px)}
+.cred{position:absolute;left:60px;bottom:150px;color:#aab3d6;font-size:20px;opacity:.75}
+.cap{position:absolute;left:0;right:0;bottom:62px;text-align:center;font-size:42px;color:#a9a5c6;padding:0 150px;line-height:1.3;opacity:0}
+.cap span{display:inline-block;margin:0 .14em}
+.prog{position:absolute;left:0;bottom:0;height:10px;background:#f5b942;width:0}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="195.800" data-width="1920" data-height="1080">
+<div class="clip" id="s0" data-start="0.000" data-duration="11.641" data-track-index="0"><img class="still" id="s0_i" src="assets/V1a.png"><div class="label">01 &nbsp;Kevin and Ms. Gray</div><div class="tag">Bank</div><div class="cap" id="c0_0"><span id="c0_0_0">Kevin</span><span id="c0_0_1">is</span><span id="c0_0_2">secretly</span><span id="c0_0_3">the</span><span id="c0_0_4">richest</span><span id="c0_0_5">man</span><span id="c0_0_6">in</span><span id="c0_0_7">Chicago,</span><span id="c0_0_8">but</span></div>
+<div class="cap" id="c0_1"><span id="c0_1_0">he</span><span id="c0_1_1">still</span><span id="c0_1_2">dresses</span><span id="c0_1_3">like</span><span id="c0_1_4">the</span><span id="c0_1_5">guy</span><span id="c0_1_6">who</span><span id="c0_1_7">washes</span><span id="c0_1_8">his</span></div>
+<div class="cap" id="c0_2"><span id="c0_2_0">in-laws&#x27;</span><span id="c0_2_1">dishes.</span><span id="c0_2_2">He</span><span id="c0_2_3">walks</span><span id="c0_2_4">into</span><span id="c0_2_5">his</span><span id="c0_2_6">bank</span><span id="c0_2_7">and</span><span id="c0_2_8">heads</span></div>
+<div class="cap" id="c0_3"><span id="c0_3_0">for</span><span id="c0_3_1">the</span><span id="c0_3_2">VIP</span><span id="c0_3_3">windows.</span></div></div>
+<div class="clip" id="s1" data-start="11.641" data-duration="12.759" data-track-index="0"><img class="still" id="s1_i" src="assets/V1b.png"><div class="label">01 &nbsp;Kevin and Ms. Gray</div><div class="tag">Quote</div><div class="cap" id="c1_0"><span id="c1_0_0">A</span><span id="c1_0_1">clerk</span><span id="c1_0_2">named</span><span id="c1_0_3">Ms.</span><span id="c1_0_4">Gray</span><span id="c1_0_5">steps</span><span id="c1_0_6">into</span><span id="c1_0_7">his</span><span id="c1_0_8">path.</span></div>
+<div class="cap" id="c1_1"><span id="c1_1_0">&quot;Judging</span><span id="c1_1_1">by</span><span id="c1_1_2">Kevin&#x27;s</span><span id="c1_1_3">clothes,</span><span id="c1_1_4">the</span><span id="c1_1_5">woman</span><span id="c1_1_6">immediately</span><span id="c1_1_7">determined</span><span id="c1_1_8">that</span></div>
+<div class="cap" id="c1_2"><span id="c1_2_0">he</span><span id="c1_2_1">was</span><span id="c1_2_2">just</span><span id="c1_2_3">an</span><span id="c1_2_4">ordinary</span><span id="c1_2_5">customer</span><span id="c1_2_6">and</span><span id="c1_2_7">wasn&#x27;t</span><span id="c1_2_8">qualified</span></div>
+<div class="cap" id="c1_3"><span id="c1_3_0">to</span><span id="c1_3_1">go</span><span id="c1_3_2">to</span><span id="c1_3_3">the</span><span id="c1_3_4">VIP</span><span id="c1_3_5">section.&quot;</span></div></div>
+<div class="clip" id="s2" data-start="24.400" data-duration="12.894" data-track-index="0"><img class="still" id="s2_i" src="assets/V2a.png"><div class="label">02 &nbsp;The payback</div><div class="tag">Payback</div><div class="cap" id="c2_0"><span id="c2_0_0">Kevin</span><span id="c2_0_1">slaps</span><span id="c2_0_2">down</span><span id="c2_0_3">a</span><span id="c2_0_4">bank</span><span id="c2_0_5">card</span><span id="c2_0_6">and</span><span id="c2_0_7">asks</span><span id="c2_0_8">for</span></div>
+<div class="cap" id="c2_1"><span id="c2_1_0">two</span><span id="c2_1_1">million</span><span id="c2_1_2">dollars</span><span id="c2_1_3">in</span><span id="c2_1_4">cash.</span><span id="c2_1_5">The</span><span id="c2_1_6">branch</span><span id="c2_1_7">manager</span><span id="c2_1_8">sees</span></div>
+<div class="cap" id="c2_2"><span id="c2_2_0">it</span><span id="c2_2_1">and</span><span id="c2_2_2">nearly</span><span id="c2_2_3">loses</span><span id="c2_2_4">the</span><span id="c2_2_5">use</span><span id="c2_2_6">of</span><span id="c2_2_7">his</span><span id="c2_2_8">legs.</span></div>
+<div class="cap" id="c2_3"><span id="c2_3_0">It&#x27;s</span><span id="c2_3_1">a</span><span id="c2_3_2">black</span><span id="c2_3_3">card,</span><span id="c2_3_4">and</span><span id="c2_3_5">there</span><span id="c2_3_6">isn&#x27;t</span><span id="c2_3_7">another</span><span id="c2_3_8">one</span></div>
+<div class="cap" id="c2_4"><span id="c2_4_0">in</span><span id="c2_4_1">Chicago.</span></div></div>
+<div class="clip" id="s3" data-start="37.294" data-duration="5.466" data-track-index="0"><img class="still" id="s3_i" src="assets/V2b.png"><div class="label">02 &nbsp;The payback</div><div class="tag">Text</div><div class="cap" id="c3_0"><span id="c3_0_0">A</span><span id="c3_0_1">small</span><span id="c3_0_2">villain</span><span id="c3_0_3">exists</span><span id="c3_0_4">to</span><span id="c3_0_5">be</span><span id="c3_0_6">paid</span><span id="c3_0_7">back</span><span id="c3_0_8">where</span></div>
+<div class="cap" id="c3_1"><span id="c3_1_0">other</span><span id="c3_1_1">people</span><span id="c3_1_2">can</span><span id="c3_1_3">see</span><span id="c3_1_4">it.</span></div></div>
+<div class="clip" id="s4" data-start="42.760" data-duration="9.761" data-track-index="0"><img class="still" id="s4_i" src="assets/V3a.png"><div class="label">03 &nbsp;What a villain is</div><div class="tag">Definition</div><div class="cap" id="c4_0"><span id="c4_0_0">So</span><span id="c4_0_1">what</span><span id="c4_0_2">makes</span><span id="c4_0_3">a</span><span id="c4_0_4">villain</span><span id="c4_0_5">work?</span><span id="c4_0_6">A</span><span id="c4_0_7">villain</span><span id="c4_0_8">is</span></div>
+<div class="cap" id="c4_1"><span id="c4_1_0">whoever</span><span id="c4_1_1">stands</span><span id="c4_1_2">between</span><span id="c4_1_3">your</span><span id="c4_1_4">lead</span><span id="c4_1_5">and</span><span id="c4_1_6">what</span><span id="c4_1_7">they</span><span id="c4_1_8">want,</span></div>
+<div class="cap" id="c4_2"><span id="c4_2_0">on</span><span id="c4_2_1">purpose.</span><span id="c4_2_2">A</span><span id="c4_2_3">rival</span><span id="c4_2_4">wants</span><span id="c4_2_5">the</span><span id="c4_2_6">same</span><span id="c4_2_7">thing</span><span id="c4_2_8">your</span></div>
+<div class="cap" id="c4_3"><span id="c4_3_0">lead</span><span id="c4_3_1">wants.</span></div></div>
+<div class="clip" id="s5" data-start="52.521" data-duration="10.799" data-track-index="0"><img class="still" id="s5_i" src="assets/V3b.png"><div class="label">03 &nbsp;What a villain is</div><div class="tag">Checklist</div><div class="cap" id="c5_0"><span id="c5_0_0">The</span><span id="c5_0_1">best</span><span id="c5_0_2">ones</span><span id="c5_0_3">share</span><span id="c5_0_4">three</span><span id="c5_0_5">traits.</span><span id="c5_0_6">You</span><span id="c5_0_7">can</span><span id="c5_0_8">say</span></div>
+<div class="cap" id="c5_1"><span id="c5_1_0">what</span><span id="c5_1_1">they</span><span id="c5_1_2">want</span><span id="c5_1_3">in</span><span id="c5_1_4">one</span><span id="c5_1_5">line.</span><span id="c5_1_6">You</span><span id="c5_1_7">see</span><span id="c5_1_8">through</span></div>
+<div class="cap" id="c5_2"><span id="c5_2_0">them,</span><span id="c5_2_1">and</span><span id="c5_2_2">the</span><span id="c5_2_3">other</span><span id="c5_2_4">characters</span><span id="c5_2_5">don&#x27;t.</span><span id="c5_2_6">And</span><span id="c5_2_7">you</span><span id="c5_2_8">trust</span></div>
+<div class="cap" id="c5_3"><span id="c5_3_0">that</span><span id="c5_3_1">payback</span><span id="c5_3_2">is</span><span id="c5_3_3">coming.</span></div></div>
+<div class="clip" id="s6" data-start="63.320" data-duration="11.465" data-track-index="0"><img class="still" id="s6_i" src="assets/V4a.png"><div class="label">04 &nbsp;Four questions</div><div class="tag">Questions</div><div class="cap" id="c6_0"><span id="c6_0_0">Before</span><span id="c6_0_1">you</span><span id="c6_0_2">write</span><span id="c6_0_3">a</span><span id="c6_0_4">villain,</span><span id="c6_0_5">answer</span><span id="c6_0_6">four</span><span id="c6_0_7">questions.</span><span id="c6_0_8">What</span></div>
+<div class="cap" id="c6_1"><span id="c6_1_0">do</span><span id="c6_1_1">they</span><span id="c6_1_2">want,</span><span id="c6_1_3">and</span><span id="c6_1_4">why?</span><span id="c6_1_5">What</span><span id="c6_1_6">does</span><span id="c6_1_7">losing</span><span id="c6_1_8">look</span></div>
+<div class="cap" id="c6_2"><span id="c6_2_0">like,</span><span id="c6_2_1">and</span><span id="c6_2_2">will</span><span id="c6_2_3">they</span><span id="c6_2_4">stop?</span><span id="c6_2_5">When</span><span id="c6_2_6">did</span><span id="c6_2_7">it</span><span id="c6_2_8">start?</span></div>
+<div class="cap" id="c6_3"><span id="c6_3_0">Why</span><span id="c6_3_1">do</span><span id="c6_3_2">they</span><span id="c6_3_3">keep</span><span id="c6_3_4">going?</span></div></div>
+<div class="clip" id="s7" data-start="74.785" data-duration="8.095" data-track-index="0"><img class="still" id="s7_i" src="assets/V4b.png"><div class="label">04 &nbsp;Four questions</div><div class="tag">Split</div><div class="cap" id="c7_0"><span id="c7_0_0">Then</span><span id="c7_0_1">tell</span><span id="c7_0_2">the</span><span id="c7_0_3">story</span><span id="c7_0_4">from</span><span id="c7_0_5">your</span><span id="c7_0_6">villain&#x27;s</span><span id="c7_0_7">side,</span><span id="c7_0_8">in</span></div>
+<div class="cap" id="c7_1"><span id="c7_1_0">two</span><span id="c7_1_1">or</span><span id="c7_1_2">three</span><span id="c7_1_3">sentences.</span><span id="c7_1_4">In</span><span id="c7_1_5">that</span><span id="c7_1_6">version,</span><span id="c7_1_7">they</span><span id="c7_1_8">should</span></div>
+<div class="cap" id="c7_2"><span id="c7_2_0">be</span><span id="c7_2_1">the</span><span id="c7_2_2">hero.</span></div></div>
+<div class="clip" id="s8" data-start="82.880" data-duration="16.838" data-track-index="0"><img class="still" id="s8_i" src="assets/V5a.png"><div class="label">05 &nbsp;Two kinds of villain</div><div class="tag">Split</div><div class="cap" id="c8_0"><span id="c8_0_0">But</span><span id="c8_0_1">villains</span><span id="c8_0_2">aren&#x27;t</span><span id="c8_0_3">built</span><span id="c8_0_4">the</span><span id="c8_0_5">same</span><span id="c8_0_6">everywhere.</span><span id="c8_0_7">Put</span><span id="c8_0_8">female-lead</span></div>
+<div class="cap" id="c8_1"><span id="c8_1_0">romances</span><span id="c8_1_1">next</span><span id="c8_1_2">to</span><span id="c8_1_3">male-lead</span><span id="c8_1_4">dramas</span><span id="c8_1_5">and</span><span id="c8_1_6">fantasies,</span><span id="c8_1_7">and</span><span id="c8_1_8">the</span></div>
+<div class="cap" id="c8_2"><span id="c8_2_0">villains</span><span id="c8_2_1">behave</span><span id="c8_2_2">differently.</span><span id="c8_2_3">In</span><span id="c8_2_4">female-lead</span><span id="c8_2_5">romance,</span><span id="c8_2_6">the</span><span id="c8_2_7">main</span><span id="c8_2_8">villain</span></div>
+<div class="cap" id="c8_3"><span id="c8_3_0">usually</span><span id="c8_3_1">lives</span><span id="c8_3_2">close:</span><span id="c8_3_3">a</span><span id="c8_3_4">sister,</span><span id="c8_3_5">a</span><span id="c8_3_6">stepmother,</span><span id="c8_3_7">an</span><span id="c8_3_8">ex,</span></div>
+<div class="cap" id="c8_4"><span id="c8_4_0">a</span><span id="c8_4_1">friend,</span><span id="c8_4_2">and</span><span id="c8_4_3">she</span><span id="c8_4_4">lasts.</span></div></div>
+<div class="clip" id="s9" data-start="99.718" data-duration="16.042" data-track-index="0"><img class="still" id="s9_i" src="assets/V5b.png"><div class="label">05 &nbsp;Two kinds of villain</div><div class="tag">Split</div><div class="cap" id="c9_0"><span id="c9_0_0">Caroline</span><span id="c9_0_1">turns</span><span id="c9_0_2">up</span><span id="c9_0_3">in</span><span id="c9_0_4">more</span><span id="c9_0_5">than</span><span id="c9_0_6">half</span><span id="c9_0_7">of</span><span id="c9_0_8">Signed</span></div>
+<div class="cap" id="c9_1"><span id="c9_1_0">Bound&#x27;s</span><span id="c9_1_1">first</span><span id="c9_1_2">200</span><span id="c9_1_3">episodes.</span><span id="c9_1_4">In</span><span id="c9_1_5">male-lead</span><span id="c9_1_6">drama</span><span id="c9_1_7">and</span><span id="c9_1_8">fantasy,</span></div>
+<div class="cap" id="c9_2"><span id="c9_2_0">villains</span><span id="c9_2_1">usually</span><span id="c9_2_2">come</span><span id="c9_2_3">in</span><span id="c9_2_4">a</span><span id="c9_2_5">ladder,</span><span id="c9_2_6">and</span><span id="c9_2_7">small</span><span id="c9_2_8">rivals</span></div>
+<div class="cap" id="c9_3"><span id="c9_3_0">fall</span><span id="c9_3_1">fast</span><span id="c9_3_2">so</span><span id="c9_3_3">the</span><span id="c9_3_4">listener</span><span id="c9_3_5">gets</span><span id="c9_3_6">a</span><span id="c9_3_7">win</span><span id="c9_3_8">every</span></div>
+<div class="cap" id="c9_4"><span id="c9_4_0">few</span><span id="c9_4_1">episodes.</span></div></div>
+<div class="clip" id="s10" data-start="115.760" data-duration="10.840" data-track-index="0"><img class="still" id="s10_i" src="assets/V6a.png"><div class="label">06 &nbsp;The smiling enemy</div><div class="tag">Bubble</div><div class="cap" id="c10_0"><span id="c10_0_0">Then</span><span id="c10_0_1">there&#x27;s</span><span id="c10_0_2">the</span><span id="c10_0_3">villain</span><span id="c10_0_4">who</span><span id="c10_0_5">smiles.</span><span id="c10_0_6">The</span><span id="c10_0_7">smiling</span><span id="c10_0_8">enemy</span></div>
+<div class="cap" id="c10_1"><span id="c10_1_0">attacks</span><span id="c10_1_1">by</span><span id="c10_1_2">defending.</span><span id="c10_1_3">Caroline</span><span id="c10_1_4">says,</span><span id="c10_1_5">&quot;Dad,</span><span id="c10_1_6">don&#x27;t</span><span id="c10_1_7">say</span><span id="c10_1_8">that.</span></div>
+<div class="cap" id="c10_2"><span id="c10_2_0">There</span><span id="c10_2_1">must</span><span id="c10_2_2">be</span><span id="c10_2_3">some</span><span id="c10_2_4">kind</span><span id="c10_2_5">of</span><span id="c10_2_6">misunderstanding.&quot;</span></div></div>
+<div class="clip" id="s11" data-start="126.600" data-duration="12.480" data-track-index="0"><img class="still" id="s11_i" src="assets/V6b.png"><div class="label">06 &nbsp;The smiling enemy</div><div class="tag">Text</div><div class="cap" id="c11_0"><span id="c11_0_0">That</span><span id="c11_0_1">line</span><span id="c11_0_2">reminds</span><span id="c11_0_3">everyone</span><span id="c11_0_4">there&#x27;s</span><span id="c11_0_5">something</span><span id="c11_0_6">to</span><span id="c11_0_7">misunderstand.</span><span id="c11_0_8">When</span></div>
+<div class="cap" id="c11_1"><span id="c11_1_0">Hazel</span><span id="c11_1_1">calls</span><span id="c11_1_2">her</span><span id="c11_1_3">out,</span><span id="c11_1_4">it&#x27;s</span><span id="c11_1_5">Hazel</span><span id="c11_1_6">who</span><span id="c11_1_7">looks</span><span id="c11_1_8">cruel.</span></div>
+<div class="cap" id="c11_2"><span id="c11_2_0">Every</span><span id="c11_2_1">kind</span><span id="c11_2_2">word</span><span id="c11_2_3">she</span><span id="c11_2_4">says</span><span id="c11_2_5">makes</span><span id="c11_2_6">the</span><span id="c11_2_7">lead</span><span id="c11_2_8">look</span></div>
+<div class="cap" id="c11_3"><span id="c11_3_0">worse.</span></div></div>
+<div class="clip" id="s12" data-start="139.080" data-duration="10.330" data-track-index="0"><img class="still" id="s12_i" src="assets/V7a.png"><div class="label">07 &nbsp;The villain who thinks she&#x27;s right</div><div class="tag">Dress</div><div class="cap" id="c12_0"><span id="c12_0_0">Then</span><span id="c12_0_1">there&#x27;s</span><span id="c12_0_2">the</span><span id="c12_0_3">villain</span><span id="c12_0_4">who</span><span id="c12_0_5">thinks</span><span id="c12_0_6">she&#x27;s</span><span id="c12_0_7">right.</span><span id="c12_0_8">Kate</span></div>
+<div class="cap" id="c12_1"><span id="c12_1_0">is</span><span id="c12_1_1">about</span><span id="c12_1_2">to</span><span id="c12_1_3">bury</span><span id="c12_1_4">the</span><span id="c12_1_5">wedding</span><span id="c12_1_6">dress</span><span id="c12_1_7">Alessandra</span><span id="c12_1_8">kept</span></div>
+<div class="cap" id="c12_2"><span id="c12_2_0">from</span><span id="c12_2_1">her</span><span id="c12_2_2">mother,</span><span id="c12_2_3">and</span><span id="c12_2_4">she</span><span id="c12_2_5">thinks</span><span id="c12_2_6">it&#x27;s</span><span id="c12_2_7">a</span><span id="c12_2_8">kindness.</span></div></div>
+<div class="clip" id="s13" data-start="149.410" data-duration="8.910" data-track-index="0"><img class="still" id="s13_i" src="assets/V7b.png"><div class="label">07 &nbsp;The villain who thinks she&#x27;s right</div><div class="tag">Text</div><div class="cap" id="c13_0"><span id="c13_0_0">A</span><span id="c13_0_1">villain</span><span id="c13_0_2">who&#x27;s</span><span id="c13_0_3">sure</span><span id="c13_0_4">she&#x27;s</span><span id="c13_0_5">right</span><span id="c13_0_6">is</span><span id="c13_0_7">more</span><span id="c13_0_8">frightening</span></div>
+<div class="cap" id="c13_1"><span id="c13_1_0">than</span><span id="c13_1_1">one</span><span id="c13_1_2">who</span><span id="c13_1_3">knows</span><span id="c13_1_4">she&#x27;s</span><span id="c13_1_5">cruel,</span><span id="c13_1_6">because</span><span id="c13_1_7">nothing</span><span id="c13_1_8">anyone</span></div>
+<div class="cap" id="c13_2"><span id="c13_2_0">says</span><span id="c13_2_1">will</span><span id="c13_2_2">stop</span><span id="c13_2_3">her.</span></div></div>
+<div class="clip" id="s14" data-start="158.320" data-duration="15.871" data-track-index="0"><img class="still" id="s14_i" src="assets/V8a.png"><div class="label">08 &nbsp;Mistakes to avoid</div><div class="tag">Strike cards</div><div class="cap" id="c14_0"><span id="c14_0_0">Most</span><span id="c14_0_1">weak</span><span id="c14_0_2">villains</span><span id="c14_0_3">fail</span><span id="c14_0_4">in</span><span id="c14_0_5">the</span><span id="c14_0_6">same</span><span id="c14_0_7">few</span><span id="c14_0_8">ways:</span></div>
+<div class="cap" id="c14_1"><span id="c14_1_0">evil</span><span id="c14_1_1">with</span><span id="c14_1_2">no</span><span id="c14_1_3">reason,</span><span id="c14_1_4">too</span><span id="c14_1_5">stupid</span><span id="c14_1_6">to</span><span id="c14_1_7">be</span><span id="c14_1_8">a</span></div>
+<div class="cap" id="c14_2"><span id="c14_2_0">threat,</span><span id="c14_2_1">the</span><span id="c14_2_2">same</span><span id="c14_2_3">trick</span><span id="c14_2_4">every</span><span id="c14_2_5">time,</span><span id="c14_2_6">the</span><span id="c14_2_7">disappearing</span><span id="c14_2_8">villain,</span></div>
+<div class="cap" id="c14_3"><span id="c14_3_0">payback</span><span id="c14_3_1">with</span><span id="c14_3_2">no</span><span id="c14_3_3">witnesses,</span><span id="c14_3_4">and</span><span id="c14_3_5">the</span><span id="c14_3_6">backstory</span><span id="c14_3_7">dump.</span></div></div>
+<div class="clip" id="s15" data-start="174.191" data-duration="6.609" data-track-index="0"><img class="still" id="s15_i" src="assets/V8b.png"><div class="label">08 &nbsp;Mistakes to avoid</div><div class="tag">Text</div><div class="cap" id="c15_0"><span id="c15_0_0">Evil</span><span id="c15_0_1">is</span><span id="c15_0_2">never</span><span id="c15_0_3">a</span><span id="c15_0_4">reason.</span><span id="c15_0_5">Give</span><span id="c15_0_6">every</span><span id="c15_0_7">villain</span><span id="c15_0_8">one</span></div>
+<div class="cap" id="c15_1"><span id="c15_1_0">the</span><span id="c15_1_1">listener</span><span id="c15_1_2">can</span><span id="c15_1_3">understand.</span></div></div>
+<div class="clip" id="s16" data-start="180.800" data-duration="5.600" data-track-index="0"><img class="still" id="s16_i" src="assets/V9a.png"><div class="label">09 &nbsp;Try it</div><div class="tag">Callback</div><div class="cap" id="c16_0"><span id="c16_0_0">Remember</span><span id="c16_0_1">Ms.</span><span id="c16_0_2">Gray?</span><span id="c16_0_3">She</span><span id="c16_0_4">was</span><span id="c16_0_5">there</span><span id="c16_0_6">to</span><span id="c16_0_7">be</span><span id="c16_0_8">paid</span></div>
+<div class="cap" id="c16_1"><span id="c16_1_0">back</span><span id="c16_1_1">where</span><span id="c16_1_2">everyone</span><span id="c16_1_3">could</span><span id="c16_1_4">see</span><span id="c16_1_5">it.</span></div></div>
+<div class="clip" id="s17" data-start="186.400" data-duration="9.400" data-track-index="0"><img class="still" id="s17_i" src="assets/V9b.png"><div class="label">09 &nbsp;Try it</div><div class="tag">Exercise</div><div class="cap" id="c17_0"><span id="c17_0_0">Now</span><span id="c17_0_1">try</span><span id="c17_0_2">it</span><span id="c17_0_3">on</span><span id="c17_0_4">your</span><span id="c17_0_5">next</span><span id="c17_0_6">villain.</span><span id="c17_0_7">Write</span><span id="c17_0_8">one</span></div>
+<div class="cap" id="c17_1"><span id="c17_1_0">line</span><span id="c17_1_1">that</span><span id="c17_1_2">says</span><span id="c17_1_3">what</span><span id="c17_1_4">they</span><span id="c17_1_5">want,</span><span id="c17_1_6">and</span><span id="c17_1_7">three</span><span id="c17_1_8">lines</span></div>
+<div class="cap" id="c17_2"><span id="c17_2_0">that</span><span id="c17_2_1">tell</span><span id="c17_2_2">the</span><span id="c17_2_3">story</span><span id="c17_2_4">from</span><span id="c17_2_5">their</span><span id="c17_2_6">side.</span></div></div>
+<div class="clip" data-start="0" data-duration="195.800" data-track-index="2"><div class="prog" id="prog"></div></div>
+
+</div><script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#s0_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:11.64,ease:"none"},0.000);
+tl.set("#c0_0",{opacity:1},0.500);tl.set("#c0_0",{opacity:0},3.734);
+tl.set("#c0_0_0",{color:"#f5b942"},0.500);tl.set("#c0_0_0",{color:"#e6e2f5"},0.859);
+tl.set("#c0_0_1",{color:"#f5b942"},0.859);tl.set("#c0_0_1",{color:"#e6e2f5"},1.219);
+tl.set("#c0_0_2",{color:"#f5b942"},1.219);tl.set("#c0_0_2",{color:"#e6e2f5"},1.578);
+tl.set("#c0_0_3",{color:"#f5b942"},1.578);tl.set("#c0_0_3",{color:"#e6e2f5"},1.938);
+tl.set("#c0_0_4",{color:"#f5b942"},1.938);tl.set("#c0_0_4",{color:"#e6e2f5"},2.297);
+tl.set("#c0_0_5",{color:"#f5b942"},2.297);tl.set("#c0_0_5",{color:"#e6e2f5"},2.656);
+tl.set("#c0_0_6",{color:"#f5b942"},2.656);tl.set("#c0_0_6",{color:"#e6e2f5"},3.016);
+tl.set("#c0_0_7",{color:"#f5b942"},3.016);tl.set("#c0_0_7",{color:"#e6e2f5"},3.375);
+tl.set("#c0_0_8",{color:"#f5b942"},3.375);tl.set("#c0_0_8",{color:"#e6e2f5"},3.734);
+tl.set("#c0_1",{opacity:1},3.734);tl.set("#c0_1",{opacity:0},6.969);
+tl.set("#c0_1_0",{color:"#f5b942"},3.734);tl.set("#c0_1_0",{color:"#e6e2f5"},4.094);
+tl.set("#c0_1_1",{color:"#f5b942"},4.094);tl.set("#c0_1_1",{color:"#e6e2f5"},4.453);
+tl.set("#c0_1_2",{color:"#f5b942"},4.453);tl.set("#c0_1_2",{color:"#e6e2f5"},4.812);
+tl.set("#c0_1_3",{color:"#f5b942"},4.812);tl.set("#c0_1_3",{color:"#e6e2f5"},5.172);
+tl.set("#c0_1_4",{color:"#f5b942"},5.172);tl.set("#c0_1_4",{color:"#e6e2f5"},5.531);
+tl.set("#c0_1_5",{color:"#f5b942"},5.531);tl.set("#c0_1_5",{color:"#e6e2f5"},5.891);
+tl.set("#c0_1_6",{color:"#f5b942"},5.891);tl.set("#c0_1_6",{color:"#e6e2f5"},6.250);
+tl.set("#c0_1_7",{color:"#f5b942"},6.250);tl.set("#c0_1_7",{color:"#e6e2f5"},6.609);
+tl.set("#c0_1_8",{color:"#f5b942"},6.609);tl.set("#c0_1_8",{color:"#e6e2f5"},6.969);
+tl.set("#c0_2",{opacity:1},6.969);tl.set("#c0_2",{opacity:0},10.203);
+tl.set("#c0_2_0",{color:"#f5b942"},6.969);tl.set("#c0_2_0",{color:"#e6e2f5"},7.328);
+tl.set("#c0_2_1",{color:"#f5b942"},7.328);tl.set("#c0_2_1",{color:"#e6e2f5"},7.688);
+tl.set("#c0_2_2",{color:"#f5b942"},7.688);tl.set("#c0_2_2",{color:"#e6e2f5"},8.047);
+tl.set("#c0_2_3",{color:"#f5b942"},8.047);tl.set("#c0_2_3",{color:"#e6e2f5"},8.406);
+tl.set("#c0_2_4",{color:"#f5b942"},8.406);tl.set("#c0_2_4",{color:"#e6e2f5"},8.766);
+tl.set("#c0_2_5",{color:"#f5b942"},8.766);tl.set("#c0_2_5",{color:"#e6e2f5"},9.125);
+tl.set("#c0_2_6",{color:"#f5b942"},9.125);tl.set("#c0_2_6",{color:"#e6e2f5"},9.484);
+tl.set("#c0_2_7",{color:"#f5b942"},9.484);tl.set("#c0_2_7",{color:"#e6e2f5"},9.844);
+tl.set("#c0_2_8",{color:"#f5b942"},9.844);tl.set("#c0_2_8",{color:"#e6e2f5"},10.203);
+tl.set("#c0_3",{opacity:1},10.203);tl.set("#c0_3",{opacity:0},11.641);
+tl.set("#c0_3_0",{color:"#f5b942"},10.203);tl.set("#c0_3_0",{color:"#e6e2f5"},10.562);
+tl.set("#c0_3_1",{color:"#f5b942"},10.562);tl.set("#c0_3_1",{color:"#e6e2f5"},10.922);
+tl.set("#c0_3_2",{color:"#f5b942"},10.922);tl.set("#c0_3_2",{color:"#e6e2f5"},11.281);
+tl.set("#c0_3_3",{color:"#f5b942"},11.281);tl.set("#c0_3_3",{color:"#e6e2f5"},11.641);
+tl.fromTo("#s1_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:12.76,ease:"none"},11.641);
+tl.set("#c1_0",{opacity:1},11.641);tl.set("#c1_0",{opacity:0},14.875);
+tl.set("#c1_0_0",{color:"#f5b942"},11.641);tl.set("#c1_0_0",{color:"#e6e2f5"},12.000);
+tl.set("#c1_0_1",{color:"#f5b942"},12.000);tl.set("#c1_0_1",{color:"#e6e2f5"},12.359);
+tl.set("#c1_0_2",{color:"#f5b942"},12.359);tl.set("#c1_0_2",{color:"#e6e2f5"},12.719);
+tl.set("#c1_0_3",{color:"#f5b942"},12.719);tl.set("#c1_0_3",{color:"#e6e2f5"},13.078);
+tl.set("#c1_0_4",{color:"#f5b942"},13.078);tl.set("#c1_0_4",{color:"#e6e2f5"},13.438);
+tl.set("#c1_0_5",{color:"#f5b942"},13.438);tl.set("#c1_0_5",{color:"#e6e2f5"},13.797);
+tl.set("#c1_0_6",{color:"#f5b942"},13.797);tl.set("#c1_0_6",{color:"#e6e2f5"},14.156);
+tl.set("#c1_0_7",{color:"#f5b942"},14.156);tl.set("#c1_0_7",{color:"#e6e2f5"},14.516);
+tl.set("#c1_0_8",{color:"#f5b942"},14.516);tl.set("#c1_0_8",{color:"#e6e2f5"},14.875);
+tl.set("#c1_1",{opacity:1},14.875);tl.set("#c1_1",{opacity:0},18.109);
+tl.set("#c1_1_0",{color:"#f5b942"},14.875);tl.set("#c1_1_0",{color:"#e6e2f5"},15.234);
+tl.set("#c1_1_1",{color:"#f5b942"},15.234);tl.set("#c1_1_1",{color:"#e6e2f5"},15.594);
+tl.set("#c1_1_2",{color:"#f5b942"},15.594);tl.set("#c1_1_2",{color:"#e6e2f5"},15.953);
+tl.set("#c1_1_3",{color:"#f5b942"},15.953);tl.set("#c1_1_3",{color:"#e6e2f5"},16.312);
+tl.set("#c1_1_4",{color:"#f5b942"},16.312);tl.set("#c1_1_4",{color:"#e6e2f5"},16.672);
+tl.set("#c1_1_5",{color:"#f5b942"},16.672);tl.set("#c1_1_5",{color:"#e6e2f5"},17.031);
+tl.set("#c1_1_6",{color:"#f5b942"},17.031);tl.set("#c1_1_6",{color:"#e6e2f5"},17.391);
+tl.set("#c1_1_7",{color:"#f5b942"},17.391);tl.set("#c1_1_7",{color:"#e6e2f5"},17.750);
+tl.set("#c1_1_8",{color:"#f5b942"},17.750);tl.set("#c1_1_8",{color:"#e6e2f5"},18.109);
+tl.set("#c1_2",{opacity:1},18.109);tl.set("#c1_2",{opacity:0},21.344);
+tl.set("#c1_2_0",{color:"#f5b942"},18.109);tl.set("#c1_2_0",{color:"#e6e2f5"},18.469);
+tl.set("#c1_2_1",{color:"#f5b942"},18.469);tl.set("#c1_2_1",{color:"#e6e2f5"},18.828);
+tl.set("#c1_2_2",{color:"#f5b942"},18.828);tl.set("#c1_2_2",{color:"#e6e2f5"},19.188);
+tl.set("#c1_2_3",{color:"#f5b942"},19.188);tl.set("#c1_2_3",{color:"#e6e2f5"},19.547);
+tl.set("#c1_2_4",{color:"#f5b942"},19.547);tl.set("#c1_2_4",{color:"#e6e2f5"},19.906);
+tl.set("#c1_2_5",{color:"#f5b942"},19.906);tl.set("#c1_2_5",{color:"#e6e2f5"},20.266);
+tl.set("#c1_2_6",{color:"#f5b942"},20.266);tl.set("#c1_2_6",{color:"#e6e2f5"},20.625);
+tl.set("#c1_2_7",{color:"#f5b942"},20.625);tl.set("#c1_2_7",{color:"#e6e2f5"},20.984);
+tl.set("#c1_2_8",{color:"#f5b942"},20.984);tl.set("#c1_2_8",{color:"#e6e2f5"},21.344);
+tl.set("#c1_3",{opacity:1},21.344);tl.set("#c1_3",{opacity:0},23.500);
+tl.set("#c1_3_0",{color:"#f5b942"},21.344);tl.set("#c1_3_0",{color:"#e6e2f5"},21.703);
+tl.set("#c1_3_1",{color:"#f5b942"},21.703);tl.set("#c1_3_1",{color:"#e6e2f5"},22.062);
+tl.set("#c1_3_2",{color:"#f5b942"},22.062);tl.set("#c1_3_2",{color:"#e6e2f5"},22.422);
+tl.set("#c1_3_3",{color:"#f5b942"},22.422);tl.set("#c1_3_3",{color:"#e6e2f5"},22.781);
+tl.set("#c1_3_4",{color:"#f5b942"},22.781);tl.set("#c1_3_4",{color:"#e6e2f5"},23.141);
+tl.set("#c1_3_5",{color:"#f5b942"},23.141);tl.set("#c1_3_5",{color:"#e6e2f5"},23.500);
+tl.fromTo("#s2_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:12.89,ease:"none"},24.400);
+tl.set("#c2_0",{opacity:1},24.900);tl.set("#c2_0",{opacity:0},27.835);
+tl.set("#c2_0_0",{color:"#f5b942"},24.900);tl.set("#c2_0_0",{color:"#e6e2f5"},25.226);
+tl.set("#c2_0_1",{color:"#f5b942"},25.226);tl.set("#c2_0_1",{color:"#e6e2f5"},25.552);
+tl.set("#c2_0_2",{color:"#f5b942"},25.552);tl.set("#c2_0_2",{color:"#e6e2f5"},25.878);
+tl.set("#c2_0_3",{color:"#f5b942"},25.878);tl.set("#c2_0_3",{color:"#e6e2f5"},26.205);
+tl.set("#c2_0_4",{color:"#f5b942"},26.205);tl.set("#c2_0_4",{color:"#e6e2f5"},26.531);
+tl.set("#c2_0_5",{color:"#f5b942"},26.531);tl.set("#c2_0_5",{color:"#e6e2f5"},26.857);
+tl.set("#c2_0_6",{color:"#f5b942"},26.857);tl.set("#c2_0_6",{color:"#e6e2f5"},27.183);
+tl.set("#c2_0_7",{color:"#f5b942"},27.183);tl.set("#c2_0_7",{color:"#e6e2f5"},27.509);
+tl.set("#c2_0_8",{color:"#f5b942"},27.509);tl.set("#c2_0_8",{color:"#e6e2f5"},27.835);
+tl.set("#c2_1",{opacity:1},27.835);tl.set("#c2_1",{opacity:0},30.771);
+tl.set("#c2_1_0",{color:"#f5b942"},27.835);tl.set("#c2_1_0",{color:"#e6e2f5"},28.162);
+tl.set("#c2_1_1",{color:"#f5b942"},28.162);tl.set("#c2_1_1",{color:"#e6e2f5"},28.488);
+tl.set("#c2_1_2",{color:"#f5b942"},28.488);tl.set("#c2_1_2",{color:"#e6e2f5"},28.814);
+tl.set("#c2_1_3",{color:"#f5b942"},28.814);tl.set("#c2_1_3",{color:"#e6e2f5"},29.140);
+tl.set("#c2_1_4",{color:"#f5b942"},29.140);tl.set("#c2_1_4",{color:"#e6e2f5"},29.466);
+tl.set("#c2_1_5",{color:"#f5b942"},29.466);tl.set("#c2_1_5",{color:"#e6e2f5"},29.792);
+tl.set("#c2_1_6",{color:"#f5b942"},29.792);tl.set("#c2_1_6",{color:"#e6e2f5"},30.118);
+tl.set("#c2_1_7",{color:"#f5b942"},30.118);tl.set("#c2_1_7",{color:"#e6e2f5"},30.445);
+tl.set("#c2_1_8",{color:"#f5b942"},30.445);tl.set("#c2_1_8",{color:"#e6e2f5"},30.771);
+tl.set("#c2_2",{opacity:1},30.771);tl.set("#c2_2",{opacity:0},33.706);
+tl.set("#c2_2_0",{color:"#f5b942"},30.771);tl.set("#c2_2_0",{color:"#e6e2f5"},31.097);
+tl.set("#c2_2_1",{color:"#f5b942"},31.097);tl.set("#c2_2_1",{color:"#e6e2f5"},31.423);
+tl.set("#c2_2_2",{color:"#f5b942"},31.423);tl.set("#c2_2_2",{color:"#e6e2f5"},31.749);
+tl.set("#c2_2_3",{color:"#f5b942"},31.749);tl.set("#c2_2_3",{color:"#e6e2f5"},32.075);
+tl.set("#c2_2_4",{color:"#f5b942"},32.075);tl.set("#c2_2_4",{color:"#e6e2f5"},32.402);
+tl.set("#c2_2_5",{color:"#f5b942"},32.402);tl.set("#c2_2_5",{color:"#e6e2f5"},32.728);
+tl.set("#c2_2_6",{color:"#f5b942"},32.728);tl.set("#c2_2_6",{color:"#e6e2f5"},33.054);
+tl.set("#c2_2_7",{color:"#f5b942"},33.054);tl.set("#c2_2_7",{color:"#e6e2f5"},33.380);
+tl.set("#c2_2_8",{color:"#f5b942"},33.380);tl.set("#c2_2_8",{color:"#e6e2f5"},33.706);
+tl.set("#c2_3",{opacity:1},33.706);tl.set("#c2_3",{opacity:0},36.642);
+tl.set("#c2_3_0",{color:"#f5b942"},33.706);tl.set("#c2_3_0",{color:"#e6e2f5"},34.032);
+tl.set("#c2_3_1",{color:"#f5b942"},34.032);tl.set("#c2_3_1",{color:"#e6e2f5"},34.358);
+tl.set("#c2_3_2",{color:"#f5b942"},34.358);tl.set("#c2_3_2",{color:"#e6e2f5"},34.685);
+tl.set("#c2_3_3",{color:"#f5b942"},34.685);tl.set("#c2_3_3",{color:"#e6e2f5"},35.011);
+tl.set("#c2_3_4",{color:"#f5b942"},35.011);tl.set("#c2_3_4",{color:"#e6e2f5"},35.337);
+tl.set("#c2_3_5",{color:"#f5b942"},35.337);tl.set("#c2_3_5",{color:"#e6e2f5"},35.663);
+tl.set("#c2_3_6",{color:"#f5b942"},35.663);tl.set("#c2_3_6",{color:"#e6e2f5"},35.989);
+tl.set("#c2_3_7",{color:"#f5b942"},35.989);tl.set("#c2_3_7",{color:"#e6e2f5"},36.315);
+tl.set("#c2_3_8",{color:"#f5b942"},36.315);tl.set("#c2_3_8",{color:"#e6e2f5"},36.642);
+tl.set("#c2_4",{opacity:1},36.642);tl.set("#c2_4",{opacity:0},37.294);
+tl.set("#c2_4_0",{color:"#f5b942"},36.642);tl.set("#c2_4_0",{color:"#e6e2f5"},36.968);
+tl.set("#c2_4_1",{color:"#f5b942"},36.968);tl.set("#c2_4_1",{color:"#e6e2f5"},37.294);
+tl.fromTo("#s3_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:5.47,ease:"none"},37.294);
+tl.set("#c3_0",{opacity:1},37.294);tl.set("#c3_0",{opacity:0},40.229);
+tl.set("#c3_0_0",{color:"#f5b942"},37.294);tl.set("#c3_0_0",{color:"#e6e2f5"},37.620);
+tl.set("#c3_0_1",{color:"#f5b942"},37.620);tl.set("#c3_0_1",{color:"#e6e2f5"},37.946);
+tl.set("#c3_0_2",{color:"#f5b942"},37.946);tl.set("#c3_0_2",{color:"#e6e2f5"},38.272);
+tl.set("#c3_0_3",{color:"#f5b942"},38.272);tl.set("#c3_0_3",{color:"#e6e2f5"},38.598);
+tl.set("#c3_0_4",{color:"#f5b942"},38.598);tl.set("#c3_0_4",{color:"#e6e2f5"},38.925);
+tl.set("#c3_0_5",{color:"#f5b942"},38.925);tl.set("#c3_0_5",{color:"#e6e2f5"},39.251);
+tl.set("#c3_0_6",{color:"#f5b942"},39.251);tl.set("#c3_0_6",{color:"#e6e2f5"},39.577);
+tl.set("#c3_0_7",{color:"#f5b942"},39.577);tl.set("#c3_0_7",{color:"#e6e2f5"},39.903);
+tl.set("#c3_0_8",{color:"#f5b942"},39.903);tl.set("#c3_0_8",{color:"#e6e2f5"},40.229);
+tl.set("#c3_1",{opacity:1},40.229);tl.set("#c3_1",{opacity:0},41.860);
+tl.set("#c3_1_0",{color:"#f5b942"},40.229);tl.set("#c3_1_0",{color:"#e6e2f5"},40.555);
+tl.set("#c3_1_1",{color:"#f5b942"},40.555);tl.set("#c3_1_1",{color:"#e6e2f5"},40.882);
+tl.set("#c3_1_2",{color:"#f5b942"},40.882);tl.set("#c3_1_2",{color:"#e6e2f5"},41.208);
+tl.set("#c3_1_3",{color:"#f5b942"},41.208);tl.set("#c3_1_3",{color:"#e6e2f5"},41.534);
+tl.set("#c3_1_4",{color:"#f5b942"},41.534);tl.set("#c3_1_4",{color:"#e6e2f5"},41.860);
+tl.fromTo("#s4_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:9.76,ease:"none"},42.760);
+tl.set("#c4_0",{opacity:1},43.260);tl.set("#c4_0",{opacity:0},46.134);
+tl.set("#c4_0_0",{color:"#f5b942"},43.260);tl.set("#c4_0_0",{color:"#e6e2f5"},43.579);
+tl.set("#c4_0_1",{color:"#f5b942"},43.579);tl.set("#c4_0_1",{color:"#e6e2f5"},43.899);
+tl.set("#c4_0_2",{color:"#f5b942"},43.899);tl.set("#c4_0_2",{color:"#e6e2f5"},44.218);
+tl.set("#c4_0_3",{color:"#f5b942"},44.218);tl.set("#c4_0_3",{color:"#e6e2f5"},44.537);
+tl.set("#c4_0_4",{color:"#f5b942"},44.537);tl.set("#c4_0_4",{color:"#e6e2f5"},44.857);
+tl.set("#c4_0_5",{color:"#f5b942"},44.857);tl.set("#c4_0_5",{color:"#e6e2f5"},45.176);
+tl.set("#c4_0_6",{color:"#f5b942"},45.176);tl.set("#c4_0_6",{color:"#e6e2f5"},45.495);
+tl.set("#c4_0_7",{color:"#f5b942"},45.495);tl.set("#c4_0_7",{color:"#e6e2f5"},45.815);
+tl.set("#c4_0_8",{color:"#f5b942"},45.815);tl.set("#c4_0_8",{color:"#e6e2f5"},46.134);
+tl.set("#c4_1",{opacity:1},46.134);tl.set("#c4_1",{opacity:0},49.008);
+tl.set("#c4_1_0",{color:"#f5b942"},46.134);tl.set("#c4_1_0",{color:"#e6e2f5"},46.453);
+tl.set("#c4_1_1",{color:"#f5b942"},46.453);tl.set("#c4_1_1",{color:"#e6e2f5"},46.773);
+tl.set("#c4_1_2",{color:"#f5b942"},46.773);tl.set("#c4_1_2",{color:"#e6e2f5"},47.092);
+tl.set("#c4_1_3",{color:"#f5b942"},47.092);tl.set("#c4_1_3",{color:"#e6e2f5"},47.411);
+tl.set("#c4_1_4",{color:"#f5b942"},47.411);tl.set("#c4_1_4",{color:"#e6e2f5"},47.731);
+tl.set("#c4_1_5",{color:"#f5b942"},47.731);tl.set("#c4_1_5",{color:"#e6e2f5"},48.050);
+tl.set("#c4_1_6",{color:"#f5b942"},48.050);tl.set("#c4_1_6",{color:"#e6e2f5"},48.369);
+tl.set("#c4_1_7",{color:"#f5b942"},48.369);tl.set("#c4_1_7",{color:"#e6e2f5"},48.689);
+tl.set("#c4_1_8",{color:"#f5b942"},48.689);tl.set("#c4_1_8",{color:"#e6e2f5"},49.008);
+tl.set("#c4_2",{opacity:1},49.008);tl.set("#c4_2",{opacity:0},51.882);
+tl.set("#c4_2_0",{color:"#f5b942"},49.008);tl.set("#c4_2_0",{color:"#e6e2f5"},49.327);
+tl.set("#c4_2_1",{color:"#f5b942"},49.327);tl.set("#c4_2_1",{color:"#e6e2f5"},49.647);
+tl.set("#c4_2_2",{color:"#f5b942"},49.647);tl.set("#c4_2_2",{color:"#e6e2f5"},49.966);
+tl.set("#c4_2_3",{color:"#f5b942"},49.966);tl.set("#c4_2_3",{color:"#e6e2f5"},50.285);
+tl.set("#c4_2_4",{color:"#f5b942"},50.285);tl.set("#c4_2_4",{color:"#e6e2f5"},50.605);
+tl.set("#c4_2_5",{color:"#f5b942"},50.605);tl.set("#c4_2_5",{color:"#e6e2f5"},50.924);
+tl.set("#c4_2_6",{color:"#f5b942"},50.924);tl.set("#c4_2_6",{color:"#e6e2f5"},51.243);
+tl.set("#c4_2_7",{color:"#f5b942"},51.243);tl.set("#c4_2_7",{color:"#e6e2f5"},51.563);
+tl.set("#c4_2_8",{color:"#f5b942"},51.563);tl.set("#c4_2_8",{color:"#e6e2f5"},51.882);
+tl.set("#c4_3",{opacity:1},51.882);tl.set("#c4_3",{opacity:0},52.521);
+tl.set("#c4_3_0",{color:"#f5b942"},51.882);tl.set("#c4_3_0",{color:"#e6e2f5"},52.201);
+tl.set("#c4_3_1",{color:"#f5b942"},52.201);tl.set("#c4_3_1",{color:"#e6e2f5"},52.521);
+tl.fromTo("#s5_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:10.80,ease:"none"},52.521);
+tl.set("#c5_0",{opacity:1},52.521);tl.set("#c5_0",{opacity:0},55.395);
+tl.set("#c5_0_0",{color:"#f5b942"},52.521);tl.set("#c5_0_0",{color:"#e6e2f5"},52.840);
+tl.set("#c5_0_1",{color:"#f5b942"},52.840);tl.set("#c5_0_1",{color:"#e6e2f5"},53.159);
+tl.set("#c5_0_2",{color:"#f5b942"},53.159);tl.set("#c5_0_2",{color:"#e6e2f5"},53.479);
+tl.set("#c5_0_3",{color:"#f5b942"},53.479);tl.set("#c5_0_3",{color:"#e6e2f5"},53.798);
+tl.set("#c5_0_4",{color:"#f5b942"},53.798);tl.set("#c5_0_4",{color:"#e6e2f5"},54.117);
+tl.set("#c5_0_5",{color:"#f5b942"},54.117);tl.set("#c5_0_5",{color:"#e6e2f5"},54.437);
+tl.set("#c5_0_6",{color:"#f5b942"},54.437);tl.set("#c5_0_6",{color:"#e6e2f5"},54.756);
+tl.set("#c5_0_7",{color:"#f5b942"},54.756);tl.set("#c5_0_7",{color:"#e6e2f5"},55.075);
+tl.set("#c5_0_8",{color:"#f5b942"},55.075);tl.set("#c5_0_8",{color:"#e6e2f5"},55.395);
+tl.set("#c5_1",{opacity:1},55.395);tl.set("#c5_1",{opacity:0},58.269);
+tl.set("#c5_1_0",{color:"#f5b942"},55.395);tl.set("#c5_1_0",{color:"#e6e2f5"},55.714);
+tl.set("#c5_1_1",{color:"#f5b942"},55.714);tl.set("#c5_1_1",{color:"#e6e2f5"},56.033);
+tl.set("#c5_1_2",{color:"#f5b942"},56.033);tl.set("#c5_1_2",{color:"#e6e2f5"},56.353);
+tl.set("#c5_1_3",{color:"#f5b942"},56.353);tl.set("#c5_1_3",{color:"#e6e2f5"},56.672);
+tl.set("#c5_1_4",{color:"#f5b942"},56.672);tl.set("#c5_1_4",{color:"#e6e2f5"},56.991);
+tl.set("#c5_1_5",{color:"#f5b942"},56.991);tl.set("#c5_1_5",{color:"#e6e2f5"},57.311);
+tl.set("#c5_1_6",{color:"#f5b942"},57.311);tl.set("#c5_1_6",{color:"#e6e2f5"},57.630);
+tl.set("#c5_1_7",{color:"#f5b942"},57.630);tl.set("#c5_1_7",{color:"#e6e2f5"},57.949);
+tl.set("#c5_1_8",{color:"#f5b942"},57.949);tl.set("#c5_1_8",{color:"#e6e2f5"},58.269);
+tl.set("#c5_2",{opacity:1},58.269);tl.set("#c5_2",{opacity:0},61.143);
+tl.set("#c5_2_0",{color:"#f5b942"},58.269);tl.set("#c5_2_0",{color:"#e6e2f5"},58.588);
+tl.set("#c5_2_1",{color:"#f5b942"},58.588);tl.set("#c5_2_1",{color:"#e6e2f5"},58.907);
+tl.set("#c5_2_2",{color:"#f5b942"},58.907);tl.set("#c5_2_2",{color:"#e6e2f5"},59.227);
+tl.set("#c5_2_3",{color:"#f5b942"},59.227);tl.set("#c5_2_3",{color:"#e6e2f5"},59.546);
+tl.set("#c5_2_4",{color:"#f5b942"},59.546);tl.set("#c5_2_4",{color:"#e6e2f5"},59.865);
+tl.set("#c5_2_5",{color:"#f5b942"},59.865);tl.set("#c5_2_5",{color:"#e6e2f5"},60.185);
+tl.set("#c5_2_6",{color:"#f5b942"},60.185);tl.set("#c5_2_6",{color:"#e6e2f5"},60.504);
+tl.set("#c5_2_7",{color:"#f5b942"},60.504);tl.set("#c5_2_7",{color:"#e6e2f5"},60.823);
+tl.set("#c5_2_8",{color:"#f5b942"},60.823);tl.set("#c5_2_8",{color:"#e6e2f5"},61.143);
+tl.set("#c5_3",{opacity:1},61.143);tl.set("#c5_3",{opacity:0},62.420);
+tl.set("#c5_3_0",{color:"#f5b942"},61.143);tl.set("#c5_3_0",{color:"#e6e2f5"},61.462);
+tl.set("#c5_3_1",{color:"#f5b942"},61.462);tl.set("#c5_3_1",{color:"#e6e2f5"},61.781);
+tl.set("#c5_3_2",{color:"#f5b942"},61.781);tl.set("#c5_3_2",{color:"#e6e2f5"},62.101);
+tl.set("#c5_3_3",{color:"#f5b942"},62.101);tl.set("#c5_3_3",{color:"#e6e2f5"},62.420);
+tl.fromTo("#s6_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:11.46,ease:"none"},63.320);
+tl.set("#c6_0",{opacity:1},63.820);tl.set("#c6_0",{opacity:0},66.904);
+tl.set("#c6_0_0",{color:"#f5b942"},63.820);tl.set("#c6_0_0",{color:"#e6e2f5"},64.163);
+tl.set("#c6_0_1",{color:"#f5b942"},64.163);tl.set("#c6_0_1",{color:"#e6e2f5"},64.505);
+tl.set("#c6_0_2",{color:"#f5b942"},64.505);tl.set("#c6_0_2",{color:"#e6e2f5"},64.848);
+tl.set("#c6_0_3",{color:"#f5b942"},64.848);tl.set("#c6_0_3",{color:"#e6e2f5"},65.191);
+tl.set("#c6_0_4",{color:"#f5b942"},65.191);tl.set("#c6_0_4",{color:"#e6e2f5"},65.533);
+tl.set("#c6_0_5",{color:"#f5b942"},65.533);tl.set("#c6_0_5",{color:"#e6e2f5"},65.876);
+tl.set("#c6_0_6",{color:"#f5b942"},65.876);tl.set("#c6_0_6",{color:"#e6e2f5"},66.218);
+tl.set("#c6_0_7",{color:"#f5b942"},66.218);tl.set("#c6_0_7",{color:"#e6e2f5"},66.561);
+tl.set("#c6_0_8",{color:"#f5b942"},66.561);tl.set("#c6_0_8",{color:"#e6e2f5"},66.904);
+tl.set("#c6_1",{opacity:1},66.904);tl.set("#c6_1",{opacity:0},69.988);
+tl.set("#c6_1_0",{color:"#f5b942"},66.904);tl.set("#c6_1_0",{color:"#e6e2f5"},67.246);
+tl.set("#c6_1_1",{color:"#f5b942"},67.246);tl.set("#c6_1_1",{color:"#e6e2f5"},67.589);
+tl.set("#c6_1_2",{color:"#f5b942"},67.589);tl.set("#c6_1_2",{color:"#e6e2f5"},67.932);
+tl.set("#c6_1_3",{color:"#f5b942"},67.932);tl.set("#c6_1_3",{color:"#e6e2f5"},68.274);
+tl.set("#c6_1_4",{color:"#f5b942"},68.274);tl.set("#c6_1_4",{color:"#e6e2f5"},68.617);
+tl.set("#c6_1_5",{color:"#f5b942"},68.617);tl.set("#c6_1_5",{color:"#e6e2f5"},68.960);
+tl.set("#c6_1_6",{color:"#f5b942"},68.960);tl.set("#c6_1_6",{color:"#e6e2f5"},69.302);
+tl.set("#c6_1_7",{color:"#f5b942"},69.302);tl.set("#c6_1_7",{color:"#e6e2f5"},69.645);
+tl.set("#c6_1_8",{color:"#f5b942"},69.645);tl.set("#c6_1_8",{color:"#e6e2f5"},69.988);
+tl.set("#c6_2",{opacity:1},69.988);tl.set("#c6_2",{opacity:0},73.071);
+tl.set("#c6_2_0",{color:"#f5b942"},69.988);tl.set("#c6_2_0",{color:"#e6e2f5"},70.330);
+tl.set("#c6_2_1",{color:"#f5b942"},70.330);tl.set("#c6_2_1",{color:"#e6e2f5"},70.673);
+tl.set("#c6_2_2",{color:"#f5b942"},70.673);tl.set("#c6_2_2",{color:"#e6e2f5"},71.015);
+tl.set("#c6_2_3",{color:"#f5b942"},71.015);tl.set("#c6_2_3",{color:"#e6e2f5"},71.358);
+tl.set("#c6_2_4",{color:"#f5b942"},71.358);tl.set("#c6_2_4",{color:"#e6e2f5"},71.701);
+tl.set("#c6_2_5",{color:"#f5b942"},71.701);tl.set("#c6_2_5",{color:"#e6e2f5"},72.043);
+tl.set("#c6_2_6",{color:"#f5b942"},72.043);tl.set("#c6_2_6",{color:"#e6e2f5"},72.386);
+tl.set("#c6_2_7",{color:"#f5b942"},72.386);tl.set("#c6_2_7",{color:"#e6e2f5"},72.729);
+tl.set("#c6_2_8",{color:"#f5b942"},72.729);tl.set("#c6_2_8",{color:"#e6e2f5"},73.071);
+tl.set("#c6_3",{opacity:1},73.071);tl.set("#c6_3",{opacity:0},74.785);
+tl.set("#c6_3_0",{color:"#f5b942"},73.071);tl.set("#c6_3_0",{color:"#e6e2f5"},73.414);
+tl.set("#c6_3_1",{color:"#f5b942"},73.414);tl.set("#c6_3_1",{color:"#e6e2f5"},73.757);
+tl.set("#c6_3_2",{color:"#f5b942"},73.757);tl.set("#c6_3_2",{color:"#e6e2f5"},74.099);
+tl.set("#c6_3_3",{color:"#f5b942"},74.099);tl.set("#c6_3_3",{color:"#e6e2f5"},74.442);
+tl.set("#c6_3_4",{color:"#f5b942"},74.442);tl.set("#c6_3_4",{color:"#e6e2f5"},74.785);
+tl.fromTo("#s7_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:8.10,ease:"none"},74.785);
+tl.set("#c7_0",{opacity:1},74.785);tl.set("#c7_0",{opacity:0},77.868);
+tl.set("#c7_0_0",{color:"#f5b942"},74.785);tl.set("#c7_0_0",{color:"#e6e2f5"},75.127);
+tl.set("#c7_0_1",{color:"#f5b942"},75.127);tl.set("#c7_0_1",{color:"#e6e2f5"},75.470);
+tl.set("#c7_0_2",{color:"#f5b942"},75.470);tl.set("#c7_0_2",{color:"#e6e2f5"},75.812);
+tl.set("#c7_0_3",{color:"#f5b942"},75.812);tl.set("#c7_0_3",{color:"#e6e2f5"},76.155);
+tl.set("#c7_0_4",{color:"#f5b942"},76.155);tl.set("#c7_0_4",{color:"#e6e2f5"},76.498);
+tl.set("#c7_0_5",{color:"#f5b942"},76.498);tl.set("#c7_0_5",{color:"#e6e2f5"},76.840);
+tl.set("#c7_0_6",{color:"#f5b942"},76.840);tl.set("#c7_0_6",{color:"#e6e2f5"},77.183);
+tl.set("#c7_0_7",{color:"#f5b942"},77.183);tl.set("#c7_0_7",{color:"#e6e2f5"},77.526);
+tl.set("#c7_0_8",{color:"#f5b942"},77.526);tl.set("#c7_0_8",{color:"#e6e2f5"},77.868);
+tl.set("#c7_1",{opacity:1},77.868);tl.set("#c7_1",{opacity:0},80.952);
+tl.set("#c7_1_0",{color:"#f5b942"},77.868);tl.set("#c7_1_0",{color:"#e6e2f5"},78.211);
+tl.set("#c7_1_1",{color:"#f5b942"},78.211);tl.set("#c7_1_1",{color:"#e6e2f5"},78.554);
+tl.set("#c7_1_2",{color:"#f5b942"},78.554);tl.set("#c7_1_2",{color:"#e6e2f5"},78.896);
+tl.set("#c7_1_3",{color:"#f5b942"},78.896);tl.set("#c7_1_3",{color:"#e6e2f5"},79.239);
+tl.set("#c7_1_4",{color:"#f5b942"},79.239);tl.set("#c7_1_4",{color:"#e6e2f5"},79.582);
+tl.set("#c7_1_5",{color:"#f5b942"},79.582);tl.set("#c7_1_5",{color:"#e6e2f5"},79.924);
+tl.set("#c7_1_6",{color:"#f5b942"},79.924);tl.set("#c7_1_6",{color:"#e6e2f5"},80.267);
+tl.set("#c7_1_7",{color:"#f5b942"},80.267);tl.set("#c7_1_7",{color:"#e6e2f5"},80.609);
+tl.set("#c7_1_8",{color:"#f5b942"},80.609);tl.set("#c7_1_8",{color:"#e6e2f5"},80.952);
+tl.set("#c7_2",{opacity:1},80.952);tl.set("#c7_2",{opacity:0},81.980);
+tl.set("#c7_2_0",{color:"#f5b942"},80.952);tl.set("#c7_2_0",{color:"#e6e2f5"},81.295);
+tl.set("#c7_2_1",{color:"#f5b942"},81.295);tl.set("#c7_2_1",{color:"#e6e2f5"},81.637);
+tl.set("#c7_2_2",{color:"#f5b942"},81.637);tl.set("#c7_2_2",{color:"#e6e2f5"},81.980);
+tl.fromTo("#s8_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:16.84,ease:"none"},82.880);
+tl.set("#c8_0",{opacity:1},83.380);tl.set("#c8_0",{opacity:0},86.966);
+tl.set("#c8_0_0",{color:"#f5b942"},83.380);tl.set("#c8_0_0",{color:"#e6e2f5"},83.778);
+tl.set("#c8_0_1",{color:"#f5b942"},83.778);tl.set("#c8_0_1",{color:"#e6e2f5"},84.177);
+tl.set("#c8_0_2",{color:"#f5b942"},84.177);tl.set("#c8_0_2",{color:"#e6e2f5"},84.575);
+tl.set("#c8_0_3",{color:"#f5b942"},84.575);tl.set("#c8_0_3",{color:"#e6e2f5"},84.974);
+tl.set("#c8_0_4",{color:"#f5b942"},84.974);tl.set("#c8_0_4",{color:"#e6e2f5"},85.372);
+tl.set("#c8_0_5",{color:"#f5b942"},85.372);tl.set("#c8_0_5",{color:"#e6e2f5"},85.771);
+tl.set("#c8_0_6",{color:"#f5b942"},85.771);tl.set("#c8_0_6",{color:"#e6e2f5"},86.169);
+tl.set("#c8_0_7",{color:"#f5b942"},86.169);tl.set("#c8_0_7",{color:"#e6e2f5"},86.568);
+tl.set("#c8_0_8",{color:"#f5b942"},86.568);tl.set("#c8_0_8",{color:"#e6e2f5"},86.966);
+tl.set("#c8_1",{opacity:1},86.966);tl.set("#c8_1",{opacity:0},90.553);
+tl.set("#c8_1_0",{color:"#f5b942"},86.966);tl.set("#c8_1_0",{color:"#e6e2f5"},87.365);
+tl.set("#c8_1_1",{color:"#f5b942"},87.365);tl.set("#c8_1_1",{color:"#e6e2f5"},87.763);
+tl.set("#c8_1_2",{color:"#f5b942"},87.763);tl.set("#c8_1_2",{color:"#e6e2f5"},88.162);
+tl.set("#c8_1_3",{color:"#f5b942"},88.162);tl.set("#c8_1_3",{color:"#e6e2f5"},88.560);
+tl.set("#c8_1_4",{color:"#f5b942"},88.560);tl.set("#c8_1_4",{color:"#e6e2f5"},88.959);
+tl.set("#c8_1_5",{color:"#f5b942"},88.959);tl.set("#c8_1_5",{color:"#e6e2f5"},89.357);
+tl.set("#c8_1_6",{color:"#f5b942"},89.357);tl.set("#c8_1_6",{color:"#e6e2f5"},89.756);
+tl.set("#c8_1_7",{color:"#f5b942"},89.756);tl.set("#c8_1_7",{color:"#e6e2f5"},90.154);
+tl.set("#c8_1_8",{color:"#f5b942"},90.154);tl.set("#c8_1_8",{color:"#e6e2f5"},90.553);
+tl.set("#c8_2",{opacity:1},90.553);tl.set("#c8_2",{opacity:0},94.139);
+tl.set("#c8_2_0",{color:"#f5b942"},90.553);tl.set("#c8_2_0",{color:"#e6e2f5"},90.951);
+tl.set("#c8_2_1",{color:"#f5b942"},90.951);tl.set("#c8_2_1",{color:"#e6e2f5"},91.350);
+tl.set("#c8_2_2",{color:"#f5b942"},91.350);tl.set("#c8_2_2",{color:"#e6e2f5"},91.748);
+tl.set("#c8_2_3",{color:"#f5b942"},91.748);tl.set("#c8_2_3",{color:"#e6e2f5"},92.147);
+tl.set("#c8_2_4",{color:"#f5b942"},92.147);tl.set("#c8_2_4",{color:"#e6e2f5"},92.545);
+tl.set("#c8_2_5",{color:"#f5b942"},92.545);tl.set("#c8_2_5",{color:"#e6e2f5"},92.944);
+tl.set("#c8_2_6",{color:"#f5b942"},92.944);tl.set("#c8_2_6",{color:"#e6e2f5"},93.342);
+tl.set("#c8_2_7",{color:"#f5b942"},93.342);tl.set("#c8_2_7",{color:"#e6e2f5"},93.741);
+tl.set("#c8_2_8",{color:"#f5b942"},93.741);tl.set("#c8_2_8",{color:"#e6e2f5"},94.139);
+tl.set("#c8_3",{opacity:1},94.139);tl.set("#c8_3",{opacity:0},97.725);
+tl.set("#c8_3_0",{color:"#f5b942"},94.139);tl.set("#c8_3_0",{color:"#e6e2f5"},94.537);
+tl.set("#c8_3_1",{color:"#f5b942"},94.537);tl.set("#c8_3_1",{color:"#e6e2f5"},94.936);
+tl.set("#c8_3_2",{color:"#f5b942"},94.936);tl.set("#c8_3_2",{color:"#e6e2f5"},95.334);
+tl.set("#c8_3_3",{color:"#f5b942"},95.334);tl.set("#c8_3_3",{color:"#e6e2f5"},95.733);
+tl.set("#c8_3_4",{color:"#f5b942"},95.733);tl.set("#c8_3_4",{color:"#e6e2f5"},96.131);
+tl.set("#c8_3_5",{color:"#f5b942"},96.131);tl.set("#c8_3_5",{color:"#e6e2f5"},96.530);
+tl.set("#c8_3_6",{color:"#f5b942"},96.530);tl.set("#c8_3_6",{color:"#e6e2f5"},96.928);
+tl.set("#c8_3_7",{color:"#f5b942"},96.928);tl.set("#c8_3_7",{color:"#e6e2f5"},97.327);
+tl.set("#c8_3_8",{color:"#f5b942"},97.327);tl.set("#c8_3_8",{color:"#e6e2f5"},97.725);
+tl.set("#c8_4",{opacity:1},97.725);tl.set("#c8_4",{opacity:0},99.718);
+tl.set("#c8_4_0",{color:"#f5b942"},97.725);tl.set("#c8_4_0",{color:"#e6e2f5"},98.124);
+tl.set("#c8_4_1",{color:"#f5b942"},98.124);tl.set("#c8_4_1",{color:"#e6e2f5"},98.522);
+tl.set("#c8_4_2",{color:"#f5b942"},98.522);tl.set("#c8_4_2",{color:"#e6e2f5"},98.921);
+tl.set("#c8_4_3",{color:"#f5b942"},98.921);tl.set("#c8_4_3",{color:"#e6e2f5"},99.319);
+tl.set("#c8_4_4",{color:"#f5b942"},99.319);tl.set("#c8_4_4",{color:"#e6e2f5"},99.718);
+tl.fromTo("#s9_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:16.04,ease:"none"},99.718);
+tl.set("#c9_0",{opacity:1},99.718);tl.set("#c9_0",{opacity:0},103.304);
+tl.set("#c9_0_0",{color:"#f5b942"},99.718);tl.set("#c9_0_0",{color:"#e6e2f5"},100.116);
+tl.set("#c9_0_1",{color:"#f5b942"},100.116);tl.set("#c9_0_1",{color:"#e6e2f5"},100.515);
+tl.set("#c9_0_2",{color:"#f5b942"},100.515);tl.set("#c9_0_2",{color:"#e6e2f5"},100.913);
+tl.set("#c9_0_3",{color:"#f5b942"},100.913);tl.set("#c9_0_3",{color:"#e6e2f5"},101.312);
+tl.set("#c9_0_4",{color:"#f5b942"},101.312);tl.set("#c9_0_4",{color:"#e6e2f5"},101.710);
+tl.set("#c9_0_5",{color:"#f5b942"},101.710);tl.set("#c9_0_5",{color:"#e6e2f5"},102.109);
+tl.set("#c9_0_6",{color:"#f5b942"},102.109);tl.set("#c9_0_6",{color:"#e6e2f5"},102.507);
+tl.set("#c9_0_7",{color:"#f5b942"},102.507);tl.set("#c9_0_7",{color:"#e6e2f5"},102.906);
+tl.set("#c9_0_8",{color:"#f5b942"},102.906);tl.set("#c9_0_8",{color:"#e6e2f5"},103.304);
+tl.set("#c9_1",{opacity:1},103.304);tl.set("#c9_1",{opacity:0},106.890);
+tl.set("#c9_1_0",{color:"#f5b942"},103.304);tl.set("#c9_1_0",{color:"#e6e2f5"},103.703);
+tl.set("#c9_1_1",{color:"#f5b942"},103.703);tl.set("#c9_1_1",{color:"#e6e2f5"},104.101);
+tl.set("#c9_1_2",{color:"#f5b942"},104.101);tl.set("#c9_1_2",{color:"#e6e2f5"},104.499);
+tl.set("#c9_1_3",{color:"#f5b942"},104.499);tl.set("#c9_1_3",{color:"#e6e2f5"},104.898);
+tl.set("#c9_1_4",{color:"#f5b942"},104.898);tl.set("#c9_1_4",{color:"#e6e2f5"},105.296);
+tl.set("#c9_1_5",{color:"#f5b942"},105.296);tl.set("#c9_1_5",{color:"#e6e2f5"},105.695);
+tl.set("#c9_1_6",{color:"#f5b942"},105.695);tl.set("#c9_1_6",{color:"#e6e2f5"},106.093);
+tl.set("#c9_1_7",{color:"#f5b942"},106.093);tl.set("#c9_1_7",{color:"#e6e2f5"},106.492);
+tl.set("#c9_1_8",{color:"#f5b942"},106.492);tl.set("#c9_1_8",{color:"#e6e2f5"},106.890);
+tl.set("#c9_2",{opacity:1},106.890);tl.set("#c9_2",{opacity:0},110.477);
+tl.set("#c9_2_0",{color:"#f5b942"},106.890);tl.set("#c9_2_0",{color:"#e6e2f5"},107.289);
+tl.set("#c9_2_1",{color:"#f5b942"},107.289);tl.set("#c9_2_1",{color:"#e6e2f5"},107.687);
+tl.set("#c9_2_2",{color:"#f5b942"},107.687);tl.set("#c9_2_2",{color:"#e6e2f5"},108.086);
+tl.set("#c9_2_3",{color:"#f5b942"},108.086);tl.set("#c9_2_3",{color:"#e6e2f5"},108.484);
+tl.set("#c9_2_4",{color:"#f5b942"},108.484);tl.set("#c9_2_4",{color:"#e6e2f5"},108.883);
+tl.set("#c9_2_5",{color:"#f5b942"},108.883);tl.set("#c9_2_5",{color:"#e6e2f5"},109.281);
+tl.set("#c9_2_6",{color:"#f5b942"},109.281);tl.set("#c9_2_6",{color:"#e6e2f5"},109.680);
+tl.set("#c9_2_7",{color:"#f5b942"},109.680);tl.set("#c9_2_7",{color:"#e6e2f5"},110.078);
+tl.set("#c9_2_8",{color:"#f5b942"},110.078);tl.set("#c9_2_8",{color:"#e6e2f5"},110.477);
+tl.set("#c9_3",{opacity:1},110.477);tl.set("#c9_3",{opacity:0},114.063);
+tl.set("#c9_3_0",{color:"#f5b942"},110.477);tl.set("#c9_3_0",{color:"#e6e2f5"},110.875);
+tl.set("#c9_3_1",{color:"#f5b942"},110.875);tl.set("#c9_3_1",{color:"#e6e2f5"},111.274);
+tl.set("#c9_3_2",{color:"#f5b942"},111.274);tl.set("#c9_3_2",{color:"#e6e2f5"},111.672);
+tl.set("#c9_3_3",{color:"#f5b942"},111.672);tl.set("#c9_3_3",{color:"#e6e2f5"},112.071);
+tl.set("#c9_3_4",{color:"#f5b942"},112.071);tl.set("#c9_3_4",{color:"#e6e2f5"},112.469);
+tl.set("#c9_3_5",{color:"#f5b942"},112.469);tl.set("#c9_3_5",{color:"#e6e2f5"},112.868);
+tl.set("#c9_3_6",{color:"#f5b942"},112.868);tl.set("#c9_3_6",{color:"#e6e2f5"},113.266);
+tl.set("#c9_3_7",{color:"#f5b942"},113.266);tl.set("#c9_3_7",{color:"#e6e2f5"},113.665);
+tl.set("#c9_3_8",{color:"#f5b942"},113.665);tl.set("#c9_3_8",{color:"#e6e2f5"},114.063);
+tl.set("#c9_4",{opacity:1},114.063);tl.set("#c9_4",{opacity:0},114.860);
+tl.set("#c9_4_0",{color:"#f5b942"},114.063);tl.set("#c9_4_0",{color:"#e6e2f5"},114.462);
+tl.set("#c9_4_1",{color:"#f5b942"},114.462);tl.set("#c9_4_1",{color:"#e6e2f5"},114.860);
+tl.fromTo("#s10_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:10.84,ease:"none"},115.760);
+tl.set("#c10_0",{opacity:1},116.260);tl.set("#c10_0",{opacity:0},119.982);
+tl.set("#c10_0_0",{color:"#f5b942"},116.260);tl.set("#c10_0_0",{color:"#e6e2f5"},116.674);
+tl.set("#c10_0_1",{color:"#f5b942"},116.674);tl.set("#c10_0_1",{color:"#e6e2f5"},117.087);
+tl.set("#c10_0_2",{color:"#f5b942"},117.087);tl.set("#c10_0_2",{color:"#e6e2f5"},117.501);
+tl.set("#c10_0_3",{color:"#f5b942"},117.501);tl.set("#c10_0_3",{color:"#e6e2f5"},117.914);
+tl.set("#c10_0_4",{color:"#f5b942"},117.914);tl.set("#c10_0_4",{color:"#e6e2f5"},118.328);
+tl.set("#c10_0_5",{color:"#f5b942"},118.328);tl.set("#c10_0_5",{color:"#e6e2f5"},118.742);
+tl.set("#c10_0_6",{color:"#f5b942"},118.742);tl.set("#c10_0_6",{color:"#e6e2f5"},119.155);
+tl.set("#c10_0_7",{color:"#f5b942"},119.155);tl.set("#c10_0_7",{color:"#e6e2f5"},119.569);
+tl.set("#c10_0_8",{color:"#f5b942"},119.569);tl.set("#c10_0_8",{color:"#e6e2f5"},119.982);
+tl.set("#c10_1",{opacity:1},119.982);tl.set("#c10_1",{opacity:0},123.705);
+tl.set("#c10_1_0",{color:"#f5b942"},119.982);tl.set("#c10_1_0",{color:"#e6e2f5"},120.396);
+tl.set("#c10_1_1",{color:"#f5b942"},120.396);tl.set("#c10_1_1",{color:"#e6e2f5"},120.809);
+tl.set("#c10_1_2",{color:"#f5b942"},120.809);tl.set("#c10_1_2",{color:"#e6e2f5"},121.223);
+tl.set("#c10_1_3",{color:"#f5b942"},121.223);tl.set("#c10_1_3",{color:"#e6e2f5"},121.637);
+tl.set("#c10_1_4",{color:"#f5b942"},121.637);tl.set("#c10_1_4",{color:"#e6e2f5"},122.050);
+tl.set("#c10_1_5",{color:"#f5b942"},122.050);tl.set("#c10_1_5",{color:"#e6e2f5"},122.464);
+tl.set("#c10_1_6",{color:"#f5b942"},122.464);tl.set("#c10_1_6",{color:"#e6e2f5"},122.877);
+tl.set("#c10_1_7",{color:"#f5b942"},122.877);tl.set("#c10_1_7",{color:"#e6e2f5"},123.291);
+tl.set("#c10_1_8",{color:"#f5b942"},123.291);tl.set("#c10_1_8",{color:"#e6e2f5"},123.705);
+tl.set("#c10_2",{opacity:1},123.705);tl.set("#c10_2",{opacity:0},126.600);
+tl.set("#c10_2_0",{color:"#f5b942"},123.705);tl.set("#c10_2_0",{color:"#e6e2f5"},124.118);
+tl.set("#c10_2_1",{color:"#f5b942"},124.118);tl.set("#c10_2_1",{color:"#e6e2f5"},124.532);
+tl.set("#c10_2_2",{color:"#f5b942"},124.532);tl.set("#c10_2_2",{color:"#e6e2f5"},124.945);
+tl.set("#c10_2_3",{color:"#f5b942"},124.945);tl.set("#c10_2_3",{color:"#e6e2f5"},125.359);
+tl.set("#c10_2_4",{color:"#f5b942"},125.359);tl.set("#c10_2_4",{color:"#e6e2f5"},125.772);
+tl.set("#c10_2_5",{color:"#f5b942"},125.772);tl.set("#c10_2_5",{color:"#e6e2f5"},126.186);
+tl.set("#c10_2_6",{color:"#f5b942"},126.186);tl.set("#c10_2_6",{color:"#e6e2f5"},126.600);
+tl.fromTo("#s11_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:12.48,ease:"none"},126.600);
+tl.set("#c11_0",{opacity:1},126.600);tl.set("#c11_0",{opacity:0},130.322);
+tl.set("#c11_0_0",{color:"#f5b942"},126.600);tl.set("#c11_0_0",{color:"#e6e2f5"},127.013);
+tl.set("#c11_0_1",{color:"#f5b942"},127.013);tl.set("#c11_0_1",{color:"#e6e2f5"},127.427);
+tl.set("#c11_0_2",{color:"#f5b942"},127.427);tl.set("#c11_0_2",{color:"#e6e2f5"},127.840);
+tl.set("#c11_0_3",{color:"#f5b942"},127.840);tl.set("#c11_0_3",{color:"#e6e2f5"},128.254);
+tl.set("#c11_0_4",{color:"#f5b942"},128.254);tl.set("#c11_0_4",{color:"#e6e2f5"},128.668);
+tl.set("#c11_0_5",{color:"#f5b942"},128.668);tl.set("#c11_0_5",{color:"#e6e2f5"},129.081);
+tl.set("#c11_0_6",{color:"#f5b942"},129.081);tl.set("#c11_0_6",{color:"#e6e2f5"},129.495);
+tl.set("#c11_0_7",{color:"#f5b942"},129.495);tl.set("#c11_0_7",{color:"#e6e2f5"},129.908);
+tl.set("#c11_0_8",{color:"#f5b942"},129.908);tl.set("#c11_0_8",{color:"#e6e2f5"},130.322);
+tl.set("#c11_1",{opacity:1},130.322);tl.set("#c11_1",{opacity:0},134.044);
+tl.set("#c11_1_0",{color:"#f5b942"},130.322);tl.set("#c11_1_0",{color:"#e6e2f5"},130.735);
+tl.set("#c11_1_1",{color:"#f5b942"},130.735);tl.set("#c11_1_1",{color:"#e6e2f5"},131.149);
+tl.set("#c11_1_2",{color:"#f5b942"},131.149);tl.set("#c11_1_2",{color:"#e6e2f5"},131.563);
+tl.set("#c11_1_3",{color:"#f5b942"},131.563);tl.set("#c11_1_3",{color:"#e6e2f5"},131.976);
+tl.set("#c11_1_4",{color:"#f5b942"},131.976);tl.set("#c11_1_4",{color:"#e6e2f5"},132.390);
+tl.set("#c11_1_5",{color:"#f5b942"},132.390);tl.set("#c11_1_5",{color:"#e6e2f5"},132.803);
+tl.set("#c11_1_6",{color:"#f5b942"},132.803);tl.set("#c11_1_6",{color:"#e6e2f5"},133.217);
+tl.set("#c11_1_7",{color:"#f5b942"},133.217);tl.set("#c11_1_7",{color:"#e6e2f5"},133.631);
+tl.set("#c11_1_8",{color:"#f5b942"},133.631);tl.set("#c11_1_8",{color:"#e6e2f5"},134.044);
+tl.set("#c11_2",{opacity:1},134.044);tl.set("#c11_2",{opacity:0},137.766);
+tl.set("#c11_2_0",{color:"#f5b942"},134.044);tl.set("#c11_2_0",{color:"#e6e2f5"},134.458);
+tl.set("#c11_2_1",{color:"#f5b942"},134.458);tl.set("#c11_2_1",{color:"#e6e2f5"},134.871);
+tl.set("#c11_2_2",{color:"#f5b942"},134.871);tl.set("#c11_2_2",{color:"#e6e2f5"},135.285);
+tl.set("#c11_2_3",{color:"#f5b942"},135.285);tl.set("#c11_2_3",{color:"#e6e2f5"},135.698);
+tl.set("#c11_2_4",{color:"#f5b942"},135.698);tl.set("#c11_2_4",{color:"#e6e2f5"},136.112);
+tl.set("#c11_2_5",{color:"#f5b942"},136.112);tl.set("#c11_2_5",{color:"#e6e2f5"},136.526);
+tl.set("#c11_2_6",{color:"#f5b942"},136.526);tl.set("#c11_2_6",{color:"#e6e2f5"},136.939);
+tl.set("#c11_2_7",{color:"#f5b942"},136.939);tl.set("#c11_2_7",{color:"#e6e2f5"},137.353);
+tl.set("#c11_2_8",{color:"#f5b942"},137.353);tl.set("#c11_2_8",{color:"#e6e2f5"},137.766);
+tl.set("#c11_3",{opacity:1},137.766);tl.set("#c11_3",{opacity:0},138.180);
+tl.set("#c11_3_0",{color:"#f5b942"},137.766);tl.set("#c11_3_0",{color:"#e6e2f5"},138.180);
+tl.fromTo("#s12_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:10.33,ease:"none"},139.080);
+tl.set("#c12_0",{opacity:1},139.580);tl.set("#c12_0",{opacity:0},142.857);
+tl.set("#c12_0_0",{color:"#f5b942"},139.580);tl.set("#c12_0_0",{color:"#e6e2f5"},139.944);
+tl.set("#c12_0_1",{color:"#f5b942"},139.944);tl.set("#c12_0_1",{color:"#e6e2f5"},140.308);
+tl.set("#c12_0_2",{color:"#f5b942"},140.308);tl.set("#c12_0_2",{color:"#e6e2f5"},140.672);
+tl.set("#c12_0_3",{color:"#f5b942"},140.672);tl.set("#c12_0_3",{color:"#e6e2f5"},141.036);
+tl.set("#c12_0_4",{color:"#f5b942"},141.036);tl.set("#c12_0_4",{color:"#e6e2f5"},141.400);
+tl.set("#c12_0_5",{color:"#f5b942"},141.400);tl.set("#c12_0_5",{color:"#e6e2f5"},141.764);
+tl.set("#c12_0_6",{color:"#f5b942"},141.764);tl.set("#c12_0_6",{color:"#e6e2f5"},142.129);
+tl.set("#c12_0_7",{color:"#f5b942"},142.129);tl.set("#c12_0_7",{color:"#e6e2f5"},142.493);
+tl.set("#c12_0_8",{color:"#f5b942"},142.493);tl.set("#c12_0_8",{color:"#e6e2f5"},142.857);
+tl.set("#c12_1",{opacity:1},142.857);tl.set("#c12_1",{opacity:0},146.133);
+tl.set("#c12_1_0",{color:"#f5b942"},142.857);tl.set("#c12_1_0",{color:"#e6e2f5"},143.221);
+tl.set("#c12_1_1",{color:"#f5b942"},143.221);tl.set("#c12_1_1",{color:"#e6e2f5"},143.585);
+tl.set("#c12_1_2",{color:"#f5b942"},143.585);tl.set("#c12_1_2",{color:"#e6e2f5"},143.949);
+tl.set("#c12_1_3",{color:"#f5b942"},143.949);tl.set("#c12_1_3",{color:"#e6e2f5"},144.313);
+tl.set("#c12_1_4",{color:"#f5b942"},144.313);tl.set("#c12_1_4",{color:"#e6e2f5"},144.677);
+tl.set("#c12_1_5",{color:"#f5b942"},144.677);tl.set("#c12_1_5",{color:"#e6e2f5"},145.041);
+tl.set("#c12_1_6",{color:"#f5b942"},145.041);tl.set("#c12_1_6",{color:"#e6e2f5"},145.405);
+tl.set("#c12_1_7",{color:"#f5b942"},145.405);tl.set("#c12_1_7",{color:"#e6e2f5"},145.769);
+tl.set("#c12_1_8",{color:"#f5b942"},145.769);tl.set("#c12_1_8",{color:"#e6e2f5"},146.133);
+tl.set("#c12_2",{opacity:1},146.133);tl.set("#c12_2",{opacity:0},149.410);
+tl.set("#c12_2_0",{color:"#f5b942"},146.133);tl.set("#c12_2_0",{color:"#e6e2f5"},146.498);
+tl.set("#c12_2_1",{color:"#f5b942"},146.498);tl.set("#c12_2_1",{color:"#e6e2f5"},146.862);
+tl.set("#c12_2_2",{color:"#f5b942"},146.862);tl.set("#c12_2_2",{color:"#e6e2f5"},147.226);
+tl.set("#c12_2_3",{color:"#f5b942"},147.226);tl.set("#c12_2_3",{color:"#e6e2f5"},147.590);
+tl.set("#c12_2_4",{color:"#f5b942"},147.590);tl.set("#c12_2_4",{color:"#e6e2f5"},147.954);
+tl.set("#c12_2_5",{color:"#f5b942"},147.954);tl.set("#c12_2_5",{color:"#e6e2f5"},148.318);
+tl.set("#c12_2_6",{color:"#f5b942"},148.318);tl.set("#c12_2_6",{color:"#e6e2f5"},148.682);
+tl.set("#c12_2_7",{color:"#f5b942"},148.682);tl.set("#c12_2_7",{color:"#e6e2f5"},149.046);
+tl.set("#c12_2_8",{color:"#f5b942"},149.046);tl.set("#c12_2_8",{color:"#e6e2f5"},149.410);
+tl.fromTo("#s13_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:8.91,ease:"none"},149.410);
+tl.set("#c13_0",{opacity:1},149.410);tl.set("#c13_0",{opacity:0},152.687);
+tl.set("#c13_0_0",{color:"#f5b942"},149.410);tl.set("#c13_0_0",{color:"#e6e2f5"},149.774);
+tl.set("#c13_0_1",{color:"#f5b942"},149.774);tl.set("#c13_0_1",{color:"#e6e2f5"},150.138);
+tl.set("#c13_0_2",{color:"#f5b942"},150.138);tl.set("#c13_0_2",{color:"#e6e2f5"},150.502);
+tl.set("#c13_0_3",{color:"#f5b942"},150.502);tl.set("#c13_0_3",{color:"#e6e2f5"},150.867);
+tl.set("#c13_0_4",{color:"#f5b942"},150.867);tl.set("#c13_0_4",{color:"#e6e2f5"},151.231);
+tl.set("#c13_0_5",{color:"#f5b942"},151.231);tl.set("#c13_0_5",{color:"#e6e2f5"},151.595);
+tl.set("#c13_0_6",{color:"#f5b942"},151.595);tl.set("#c13_0_6",{color:"#e6e2f5"},151.959);
+tl.set("#c13_0_7",{color:"#f5b942"},151.959);tl.set("#c13_0_7",{color:"#e6e2f5"},152.323);
+tl.set("#c13_0_8",{color:"#f5b942"},152.323);tl.set("#c13_0_8",{color:"#e6e2f5"},152.687);
+tl.set("#c13_1",{opacity:1},152.687);tl.set("#c13_1",{opacity:0},155.964);
+tl.set("#c13_1_0",{color:"#f5b942"},152.687);tl.set("#c13_1_0",{color:"#e6e2f5"},153.051);
+tl.set("#c13_1_1",{color:"#f5b942"},153.051);tl.set("#c13_1_1",{color:"#e6e2f5"},153.415);
+tl.set("#c13_1_2",{color:"#f5b942"},153.415);tl.set("#c13_1_2",{color:"#e6e2f5"},153.779);
+tl.set("#c13_1_3",{color:"#f5b942"},153.779);tl.set("#c13_1_3",{color:"#e6e2f5"},154.143);
+tl.set("#c13_1_4",{color:"#f5b942"},154.143);tl.set("#c13_1_4",{color:"#e6e2f5"},154.507);
+tl.set("#c13_1_5",{color:"#f5b942"},154.507);tl.set("#c13_1_5",{color:"#e6e2f5"},154.871);
+tl.set("#c13_1_6",{color:"#f5b942"},154.871);tl.set("#c13_1_6",{color:"#e6e2f5"},155.236);
+tl.set("#c13_1_7",{color:"#f5b942"},155.236);tl.set("#c13_1_7",{color:"#e6e2f5"},155.600);
+tl.set("#c13_1_8",{color:"#f5b942"},155.600);tl.set("#c13_1_8",{color:"#e6e2f5"},155.964);
+tl.set("#c13_2",{opacity:1},155.964);tl.set("#c13_2",{opacity:0},157.420);
+tl.set("#c13_2_0",{color:"#f5b942"},155.964);tl.set("#c13_2_0",{color:"#e6e2f5"},156.328);
+tl.set("#c13_2_1",{color:"#f5b942"},156.328);tl.set("#c13_2_1",{color:"#e6e2f5"},156.692);
+tl.set("#c13_2_2",{color:"#f5b942"},156.692);tl.set("#c13_2_2",{color:"#e6e2f5"},157.056);
+tl.set("#c13_2_3",{color:"#f5b942"},157.056);tl.set("#c13_2_3",{color:"#e6e2f5"},157.420);
+tl.fromTo("#s14_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:15.87,ease:"none"},158.320);
+tl.set("#c14_0",{opacity:1},158.820);tl.set("#c14_0",{opacity:0},162.773);
+tl.set("#c14_0_0",{color:"#f5b942"},158.820);tl.set("#c14_0_0",{color:"#e6e2f5"},159.259);
+tl.set("#c14_0_1",{color:"#f5b942"},159.259);tl.set("#c14_0_1",{color:"#e6e2f5"},159.698);
+tl.set("#c14_0_2",{color:"#f5b942"},159.698);tl.set("#c14_0_2",{color:"#e6e2f5"},160.138);
+tl.set("#c14_0_3",{color:"#f5b942"},160.138);tl.set("#c14_0_3",{color:"#e6e2f5"},160.577);
+tl.set("#c14_0_4",{color:"#f5b942"},160.577);tl.set("#c14_0_4",{color:"#e6e2f5"},161.016);
+tl.set("#c14_0_5",{color:"#f5b942"},161.016);tl.set("#c14_0_5",{color:"#e6e2f5"},161.455);
+tl.set("#c14_0_6",{color:"#f5b942"},161.455);tl.set("#c14_0_6",{color:"#e6e2f5"},161.894);
+tl.set("#c14_0_7",{color:"#f5b942"},161.894);tl.set("#c14_0_7",{color:"#e6e2f5"},162.333);
+tl.set("#c14_0_8",{color:"#f5b942"},162.333);tl.set("#c14_0_8",{color:"#e6e2f5"},162.773);
+tl.set("#c14_1",{opacity:1},162.773);tl.set("#c14_1",{opacity:0},166.725);
+tl.set("#c14_1_0",{color:"#f5b942"},162.773);tl.set("#c14_1_0",{color:"#e6e2f5"},163.212);
+tl.set("#c14_1_1",{color:"#f5b942"},163.212);tl.set("#c14_1_1",{color:"#e6e2f5"},163.651);
+tl.set("#c14_1_2",{color:"#f5b942"},163.651);tl.set("#c14_1_2",{color:"#e6e2f5"},164.090);
+tl.set("#c14_1_3",{color:"#f5b942"},164.090);tl.set("#c14_1_3",{color:"#e6e2f5"},164.529);
+tl.set("#c14_1_4",{color:"#f5b942"},164.529);tl.set("#c14_1_4",{color:"#e6e2f5"},164.968);
+tl.set("#c14_1_5",{color:"#f5b942"},164.968);tl.set("#c14_1_5",{color:"#e6e2f5"},165.408);
+tl.set("#c14_1_6",{color:"#f5b942"},165.408);tl.set("#c14_1_6",{color:"#e6e2f5"},165.847);
+tl.set("#c14_1_7",{color:"#f5b942"},165.847);tl.set("#c14_1_7",{color:"#e6e2f5"},166.286);
+tl.set("#c14_1_8",{color:"#f5b942"},166.286);tl.set("#c14_1_8",{color:"#e6e2f5"},166.725);
+tl.set("#c14_2",{opacity:1},166.725);tl.set("#c14_2",{opacity:0},170.678);
+tl.set("#c14_2_0",{color:"#f5b942"},166.725);tl.set("#c14_2_0",{color:"#e6e2f5"},167.164);
+tl.set("#c14_2_1",{color:"#f5b942"},167.164);tl.set("#c14_2_1",{color:"#e6e2f5"},167.603);
+tl.set("#c14_2_2",{color:"#f5b942"},167.603);tl.set("#c14_2_2",{color:"#e6e2f5"},168.043);
+tl.set("#c14_2_3",{color:"#f5b942"},168.043);tl.set("#c14_2_3",{color:"#e6e2f5"},168.482);
+tl.set("#c14_2_4",{color:"#f5b942"},168.482);tl.set("#c14_2_4",{color:"#e6e2f5"},168.921);
+tl.set("#c14_2_5",{color:"#f5b942"},168.921);tl.set("#c14_2_5",{color:"#e6e2f5"},169.360);
+tl.set("#c14_2_6",{color:"#f5b942"},169.360);tl.set("#c14_2_6",{color:"#e6e2f5"},169.799);
+tl.set("#c14_2_7",{color:"#f5b942"},169.799);tl.set("#c14_2_7",{color:"#e6e2f5"},170.238);
+tl.set("#c14_2_8",{color:"#f5b942"},170.238);tl.set("#c14_2_8",{color:"#e6e2f5"},170.678);
+tl.set("#c14_3",{opacity:1},170.678);tl.set("#c14_3",{opacity:0},174.191);
+tl.set("#c14_3_0",{color:"#f5b942"},170.678);tl.set("#c14_3_0",{color:"#e6e2f5"},171.117);
+tl.set("#c14_3_1",{color:"#f5b942"},171.117);tl.set("#c14_3_1",{color:"#e6e2f5"},171.556);
+tl.set("#c14_3_2",{color:"#f5b942"},171.556);tl.set("#c14_3_2",{color:"#e6e2f5"},171.995);
+tl.set("#c14_3_3",{color:"#f5b942"},171.995);tl.set("#c14_3_3",{color:"#e6e2f5"},172.434);
+tl.set("#c14_3_4",{color:"#f5b942"},172.434);tl.set("#c14_3_4",{color:"#e6e2f5"},172.873);
+tl.set("#c14_3_5",{color:"#f5b942"},172.873);tl.set("#c14_3_5",{color:"#e6e2f5"},173.313);
+tl.set("#c14_3_6",{color:"#f5b942"},173.313);tl.set("#c14_3_6",{color:"#e6e2f5"},173.752);
+tl.set("#c14_3_7",{color:"#f5b942"},173.752);tl.set("#c14_3_7",{color:"#e6e2f5"},174.191);
+tl.fromTo("#s15_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:6.61,ease:"none"},174.191);
+tl.set("#c15_0",{opacity:1},174.191);tl.set("#c15_0",{opacity:0},178.143);
+tl.set("#c15_0_0",{color:"#f5b942"},174.191);tl.set("#c15_0_0",{color:"#e6e2f5"},174.630);
+tl.set("#c15_0_1",{color:"#f5b942"},174.630);tl.set("#c15_0_1",{color:"#e6e2f5"},175.069);
+tl.set("#c15_0_2",{color:"#f5b942"},175.069);tl.set("#c15_0_2",{color:"#e6e2f5"},175.508);
+tl.set("#c15_0_3",{color:"#f5b942"},175.508);tl.set("#c15_0_3",{color:"#e6e2f5"},175.948);
+tl.set("#c15_0_4",{color:"#f5b942"},175.948);tl.set("#c15_0_4",{color:"#e6e2f5"},176.387);
+tl.set("#c15_0_5",{color:"#f5b942"},176.387);tl.set("#c15_0_5",{color:"#e6e2f5"},176.826);
+tl.set("#c15_0_6",{color:"#f5b942"},176.826);tl.set("#c15_0_6",{color:"#e6e2f5"},177.265);
+tl.set("#c15_0_7",{color:"#f5b942"},177.265);tl.set("#c15_0_7",{color:"#e6e2f5"},177.704);
+tl.set("#c15_0_8",{color:"#f5b942"},177.704);tl.set("#c15_0_8",{color:"#e6e2f5"},178.143);
+tl.set("#c15_1",{opacity:1},178.143);tl.set("#c15_1",{opacity:0},179.900);
+tl.set("#c15_1_0",{color:"#f5b942"},178.143);tl.set("#c15_1_0",{color:"#e6e2f5"},178.583);
+tl.set("#c15_1_1",{color:"#f5b942"},178.583);tl.set("#c15_1_1",{color:"#e6e2f5"},179.022);
+tl.set("#c15_1_2",{color:"#f5b942"},179.022);tl.set("#c15_1_2",{color:"#e6e2f5"},179.461);
+tl.set("#c15_1_3",{color:"#f5b942"},179.461);tl.set("#c15_1_3",{color:"#e6e2f5"},179.900);
+tl.fromTo("#s16_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:5.60,ease:"none"},180.800);
+tl.set("#c16_0",{opacity:1},181.300);tl.set("#c16_0",{opacity:0},184.360);
+tl.set("#c16_0_0",{color:"#f5b942"},181.300);tl.set("#c16_0_0",{color:"#e6e2f5"},181.640);
+tl.set("#c16_0_1",{color:"#f5b942"},181.640);tl.set("#c16_0_1",{color:"#e6e2f5"},181.980);
+tl.set("#c16_0_2",{color:"#f5b942"},181.980);tl.set("#c16_0_2",{color:"#e6e2f5"},182.320);
+tl.set("#c16_0_3",{color:"#f5b942"},182.320);tl.set("#c16_0_3",{color:"#e6e2f5"},182.660);
+tl.set("#c16_0_4",{color:"#f5b942"},182.660);tl.set("#c16_0_4",{color:"#e6e2f5"},183.000);
+tl.set("#c16_0_5",{color:"#f5b942"},183.000);tl.set("#c16_0_5",{color:"#e6e2f5"},183.340);
+tl.set("#c16_0_6",{color:"#f5b942"},183.340);tl.set("#c16_0_6",{color:"#e6e2f5"},183.680);
+tl.set("#c16_0_7",{color:"#f5b942"},183.680);tl.set("#c16_0_7",{color:"#e6e2f5"},184.020);
+tl.set("#c16_0_8",{color:"#f5b942"},184.020);tl.set("#c16_0_8",{color:"#e6e2f5"},184.360);
+tl.set("#c16_1",{opacity:1},184.360);tl.set("#c16_1",{opacity:0},186.400);
+tl.set("#c16_1_0",{color:"#f5b942"},184.360);tl.set("#c16_1_0",{color:"#e6e2f5"},184.700);
+tl.set("#c16_1_1",{color:"#f5b942"},184.700);tl.set("#c16_1_1",{color:"#e6e2f5"},185.040);
+tl.set("#c16_1_2",{color:"#f5b942"},185.040);tl.set("#c16_1_2",{color:"#e6e2f5"},185.380);
+tl.set("#c16_1_3",{color:"#f5b942"},185.380);tl.set("#c16_1_3",{color:"#e6e2f5"},185.720);
+tl.set("#c16_1_4",{color:"#f5b942"},185.720);tl.set("#c16_1_4",{color:"#e6e2f5"},186.060);
+tl.set("#c16_1_5",{color:"#f5b942"},186.060);tl.set("#c16_1_5",{color:"#e6e2f5"},186.400);
+tl.fromTo("#s17_i",{scale:1.0,opacity:0},{scale:1.04,opacity:1,duration:9.40,ease:"none"},186.400);
+tl.set("#c17_0",{opacity:1},186.400);tl.set("#c17_0",{opacity:0},189.460);
+tl.set("#c17_0_0",{color:"#f5b942"},186.400);tl.set("#c17_0_0",{color:"#e6e2f5"},186.740);
+tl.set("#c17_0_1",{color:"#f5b942"},186.740);tl.set("#c17_0_1",{color:"#e6e2f5"},187.080);
+tl.set("#c17_0_2",{color:"#f5b942"},187.080);tl.set("#c17_0_2",{color:"#e6e2f5"},187.420);
+tl.set("#c17_0_3",{color:"#f5b942"},187.420);tl.set("#c17_0_3",{color:"#e6e2f5"},187.760);
+tl.set("#c17_0_4",{color:"#f5b942"},187.760);tl.set("#c17_0_4",{color:"#e6e2f5"},188.100);
+tl.set("#c17_0_5",{color:"#f5b942"},188.100);tl.set("#c17_0_5",{color:"#e6e2f5"},188.440);
+tl.set("#c17_0_6",{color:"#f5b942"},188.440);tl.set("#c17_0_6",{color:"#e6e2f5"},188.780);
+tl.set("#c17_0_7",{color:"#f5b942"},188.780);tl.set("#c17_0_7",{color:"#e6e2f5"},189.120);
+tl.set("#c17_0_8",{color:"#f5b942"},189.120);tl.set("#c17_0_8",{color:"#e6e2f5"},189.460);
+tl.set("#c17_1",{opacity:1},189.460);tl.set("#c17_1",{opacity:0},192.520);
+tl.set("#c17_1_0",{color:"#f5b942"},189.460);tl.set("#c17_1_0",{color:"#e6e2f5"},189.800);
+tl.set("#c17_1_1",{color:"#f5b942"},189.800);tl.set("#c17_1_1",{color:"#e6e2f5"},190.140);
+tl.set("#c17_1_2",{color:"#f5b942"},190.140);tl.set("#c17_1_2",{color:"#e6e2f5"},190.480);
+tl.set("#c17_1_3",{color:"#f5b942"},190.480);tl.set("#c17_1_3",{color:"#e6e2f5"},190.820);
+tl.set("#c17_1_4",{color:"#f5b942"},190.820);tl.set("#c17_1_4",{color:"#e6e2f5"},191.160);
+tl.set("#c17_1_5",{color:"#f5b942"},191.160);tl.set("#c17_1_5",{color:"#e6e2f5"},191.500);
+tl.set("#c17_1_6",{color:"#f5b942"},191.500);tl.set("#c17_1_6",{color:"#e6e2f5"},191.840);
+tl.set("#c17_1_7",{color:"#f5b942"},191.840);tl.set("#c17_1_7",{color:"#e6e2f5"},192.180);
+tl.set("#c17_1_8",{color:"#f5b942"},192.180);tl.set("#c17_1_8",{color:"#e6e2f5"},192.520);
+tl.set("#c17_2",{opacity:1},192.520);tl.set("#c17_2",{opacity:0},194.900);
+tl.set("#c17_2_0",{color:"#f5b942"},192.520);tl.set("#c17_2_0",{color:"#e6e2f5"},192.860);
+tl.set("#c17_2_1",{color:"#f5b942"},192.860);tl.set("#c17_2_1",{color:"#e6e2f5"},193.200);
+tl.set("#c17_2_2",{color:"#f5b942"},193.200);tl.set("#c17_2_2",{color:"#e6e2f5"},193.540);
+tl.set("#c17_2_3",{color:"#f5b942"},193.540);tl.set("#c17_2_3",{color:"#e6e2f5"},193.880);
+tl.set("#c17_2_4",{color:"#f5b942"},193.880);tl.set("#c17_2_4",{color:"#e6e2f5"},194.220);
+tl.set("#c17_2_5",{color:"#f5b942"},194.220);tl.set("#c17_2_5",{color:"#e6e2f5"},194.560);
+tl.set("#c17_2_6",{color:"#f5b942"},194.560);tl.set("#c17_2_6",{color:"#e6e2f5"},194.900);
+tl.to("#prog",{width:"100%",duration:195.800,ease:"none"},0);
+window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>

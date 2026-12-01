@@ -99,11 +99,11 @@
   },
   {
    "shot": "G5a",
-   "kind": "code_drawn",
-   "file": "G5a.png",
-   "source": "sherpa2video art (this repo)",
-   "licence": "own work, no external assets",
-   "why": "default; no asset fit the shot"
+   "kind": "stock",
+   "file": "stoppuhr_hanhart.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Stoppuhr_hanhart.jpg",
+   "licence": "Public domain (per Commons file page); credit given anyway",
+   "why": "One-minute trailer; a stopwatch shows the minute"
   },
   {
    "shot": "G5b",

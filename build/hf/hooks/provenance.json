@@ -1,0 +1,261 @@
+{
+ "total_sec": 196.0,
+ "shots": [
+  {
+   "shot": "1a",
+   "kind": "code_drawn",
+   "file": "1a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "1b",
+   "kind": "code_drawn",
+   "file": "1b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "1c",
+   "kind": "code_drawn",
+   "file": "1c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "2a",
+   "kind": "code_drawn",
+   "file": "2a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "2b",
+   "kind": "code_drawn",
+   "file": "2b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "2c",
+   "kind": "stock",
+   "file": "stoppuhr_hanhart.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Stoppuhr_hanhart.jpg",
+   "licence": "Public domain (per Commons file page); credit given anyway",
+   "why": "The article's own instruction is to time 130 words; a stopwatch is the literal object"
+  },
+  {
+   "shot": "3a",
+   "kind": "code_drawn",
+   "file": "3a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "3b",
+   "kind": "code_drawn",
+   "file": "3b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "3c",
+   "kind": "code_drawn",
+   "file": "3c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "4a",
+   "kind": "code_drawn",
+   "file": "4a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "4b",
+   "kind": "code_drawn",
+   "file": "4b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "4c",
+   "kind": "code_drawn",
+   "file": "4c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "4d",
+   "kind": "code_drawn",
+   "file": "4d.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "5a",
+   "kind": "code_drawn",
+   "file": "5a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "5b",
+   "kind": "code_drawn",
+   "file": "5b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "6a",
+   "kind": "code_drawn",
+   "file": "6a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "6b",
+   "kind": "code_drawn",
+   "file": "6b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "6c",
+   "kind": "code_drawn",
+   "file": "6c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "7a",
+   "kind": "code_drawn",
+   "file": "7a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "7b",
+   "kind": "code_drawn",
+   "file": "7b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "7c",
+   "kind": "code_drawn",
+   "file": "7c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "8a",
+   "kind": "code_drawn",
+   "file": "8a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "8b",
+   "kind": "code_drawn",
+   "file": "8b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "8c",
+   "kind": "code_drawn",
+   "file": "8c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "9a",
+   "kind": "code_drawn",
+   "file": "9a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "9b",
+   "kind": "code_drawn",
+   "file": "9b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "9c",
+   "kind": "code_drawn",
+   "file": "9c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "10a",
+   "kind": "code_drawn",
+   "file": "10a.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "10b",
+   "kind": "code_drawn",
+   "file": "10b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "10c",
+   "kind": "code_drawn",
+   "file": "10c.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  },
+  {
+   "shot": "11a",
+   "kind": "stock",
+   "file": "stoppuhr_hanhart.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Stoppuhr_hanhart.jpg",
+   "licence": "Public domain (per Commons file page); credit given anyway",
+   "why": "Closing action is to time your first episode's opening"
+  },
+  {
+   "shot": "11b",
+   "kind": "code_drawn",
+   "file": "11b.png",
+   "source": "sherpa2video art (this repo)",
+   "licence": "own work, no external assets",
+   "why": "default; no asset fit the shot"
+  }
+ ]
+}

@@ -33,6 +33,7 @@ body{background:#0e1630;font-family:"Helvetica Neue",Arial,sans-serif}
 .browser .bar{height:38px;background:#222a47;display:flex;align-items:center;gap:8px;padding-left:16px}
 .browser .bar i{width:12px;height:12px;border-radius:50%%;background:#6b7499;display:block}
 .browser img{border-radius:0;height:calc(100%% - 38px)}
+.photo{padding:0;border-radius:26px;border:none;overflow:hidden}
 .cred{position:absolute;left:60px;bottom:150px;color:#aab3d6;font-size:20px;opacity:.75}
 .cap{position:absolute;left:0;right:0;bottom:62px;text-align:center;font-size:42px;color:#a9a5c6;padding:0 150px;line-height:1.3;opacity:0}
 .cap span{display:inline-block;margin:0 .14em}
@@ -109,7 +110,8 @@ def build(sample_dir, adir, out_dir, audio=True):
             if portrait:
                 fh = 820; fw = int(fh * im.width / im.height) + 32
                 pos = f"left:{1920 - fw - 150}px;top:120px;width:{fw}px;height:{fh + 32}px"
-                frame = f'<div class="frame" id="{cid}_f" style="{pos}"><img src="assets/{fn}"></div>'
+                cls = "frame photo" if a["kind"] == "stock" else "frame"
+                frame = f'<div class="{cls}" id="{cid}_f" style="{pos}"><img src="assets/{fn}" style="border-radius:0"></div>'
             else:
                 fw = 980; fh = int(fw * im.height / im.width) + 38
                 pos = f"left:{1920 - fw - 110}px;top:{max(150, (900 - fh) // 2)}px;width:{fw}px;height:{fh}px"

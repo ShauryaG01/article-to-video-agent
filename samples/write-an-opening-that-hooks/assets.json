@@ -1,0 +1,18 @@
+{
+ "2c": {
+  "file": "../../assets/stock/stoppuhr_hanhart.jpg",
+  "kind": "stock",
+  "credit": "Photo: Stefan (StefanPohl), Wikimedia Commons, public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Stoppuhr_hanhart.jpg",
+  "licence": "Public domain (per Commons file page); credit given anyway",
+  "why": "The article's own instruction is to time 130 words; a stopwatch is the literal object"
+ },
+ "11a": {
+  "file": "../../assets/stock/stoppuhr_hanhart.jpg",
+  "kind": "stock",
+  "credit": "Photo: Stefan (StefanPohl), Wikimedia Commons, public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Stoppuhr_hanhart.jpg",
+  "licence": "Public domain (per Commons file page); credit given anyway",
+  "why": "Closing action is to time your first episode's opening"
+ }
+}
