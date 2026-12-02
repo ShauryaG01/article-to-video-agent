@@ -640,7 +640,7 @@
         "n": 3,
         "start_sec": 57,
         "duration_sec": 28,
-        "voiceover": "You help decide the match before a listener presses play. Your genre should describe what your early episodes deliver. Your title should signal the genre. Your description should say who the story is about, what they want and what stands in the way. Your cover has to communicate genre at phone size. A larger genre is not necessarily a better fit.",
+        "voiceover": "You help decide the match before a listener presses play. Choose a genre your early episodes deliver. Your title should signal genre. Your description says who wants what and what stands in the way; the first cover is built from it. The cover communicates genre at phone size. A larger genre is not necessarily a better fit.",
         "refs": [
           "S3.L2",
           "S3.L3",
@@ -750,7 +750,7 @@
         "n": 6,
         "start_sec": 146,
         "duration_sec": 33,
-        "voiceover": "Keep publishing, too. Visibility depends on new episodes arriving as well as listening behavior. Your first chapter goes live. At 25,000 words, your series is reviewed against content guidelines; it stays visible only if it passes. At 50,000 words, the system has more story and listener evidence, and you can apply for Gold if eligible. A feature is never guaranteed.",
+        "voiceover": "Keep publishing: visibility depends on new episodes and listening behavior. Your first chapter goes live. At 25,000 words, the series is reviewed against content guidelines and stays visible only if it passes. At 50,000 words, the system has more story and listener evidence. You can apply for Gold if eligible. Features are not guaranteed or requestable.",
         "refs": [
           "S5.P1",
           "S5.L2",
@@ -778,7 +778,8 @@
             "kind": "reveal",
             "heading": "Keep publishing",
             "labels": [
-              "No guaranteed feature"
+              "No guaranteed feature",
+              "You cannot request a feature"
             ],
             "motion": "Calendar continues while audience stays conditional",
             "at_sec": 16.5
@@ -1018,7 +1019,7 @@
             "labels": [
               "Release Frequency",
               "Estimated length",
-              "Posted elsewhere?"
+              "Have you posted it on other platforms?"
             ],
             "motion": "Use S8.F3; highlight sequentially",
             "at_sec": 0
@@ -1113,7 +1114,8 @@
       }
     ],
     "flags": [
-      "Screenshots are source references, not embedded here; obtain/verify current UI before render. Field character limits omitted; article remains the detailed reference. Platinum progression omitted as not the immediate decision. Do not claim approval from eligibility."
+      "Screenshots are source references, not embedded here; obtain/verify current UI before render. Field character limits omitted; article remains the detailed reference. Platinum progression omitted as not the immediate decision. Do not claim approval from eligibility.",
+      "Article has exact character limits for the fields; use the linked article or the verified form for limits. The video does not replace field-by-field documentation."
     ],
     "assessment": {
       "question": "Can a completed 50,000-word story apply?",
@@ -1131,7 +1133,7 @@
         "n": 1,
         "start_sec": 0,
         "duration_sec": 25,
-        "voiceover": "You don't need a finished plot to start in Sherpa. Home opens with a box that says “Explore a story idea with Sherpa”. You can type an idea, speak it through voice chat, or upload notes or chapters you've already written. Choose the language you want to write in before creating a series. Start with one rough idea.",
+        "voiceover": "You don't need a finished plot to start in Sherpa. Home opens with a box that says “Explore a story idea with Sherpa”. You can type an idea, speak it through voice chat, or upload notes or chapters you've already written. Use the top-right language selector to choose your writing language before creating a series. Start with one rough idea.",
         "refs": [
           "S1.P1",
           "S1.P2",
@@ -1397,7 +1399,8 @@
       }
     ],
     "flags": [
-      "No real UI captured for this sample: every reconstruction is explicitly schematic and needs current product-team approval. Contest, trailer and detailed coin milestones omitted; article provides them. Do not claim UI fidelity."
+      "No real UI captured for this sample: every reconstruction is explicitly schematic and needs current product-team approval. Contest, trailer and detailed coin milestones omitted; article provides them. Do not claim UI fidelity.",
+      "The detailed Storyboard arc and episode sequences are not shown; consult the article for the full editor tour."
     ],
     "assessment": {
       "question": "What should you check before relying on Sherpa chat and feedback?",
