@@ -35,7 +35,7 @@ body{background:#0e1630;font-family:"Helvetica Neue",Arial,sans-serif}
 .browser img{border-radius:0;height:calc(100%% - 38px)}
 .photo{padding:0;border-radius:26px;border:none;overflow:hidden}
 .cred{position:absolute;left:60px;bottom:150px;color:#aab3d6;font-size:20px;opacity:.75}
-.cap{position:absolute;left:0;right:0;bottom:62px;text-align:center;font-size:42px;color:#a9a5c6;padding:0 150px;line-height:1.3;opacity:0}
+.cap{position:absolute;left:0;right:0;bottom:62px;text-align:center;font-size:44px;color:#e6e2f5;text-shadow:0 2px 10px rgba(0,0,0,.7);padding:0 150px;line-height:1.3;opacity:0}
 .cap span{display:inline-block;margin:0 .14em}
 .prog{position:absolute;left:0;bottom:0;height:14px;background:%(amber)s;width:0}
 .kcap{position:absolute;left:0;right:0;bottom:70px;text-align:center;font-size:92px;font-weight:900;color:#fff;line-height:1.1;opacity:0;text-transform:uppercase;letter-spacing:1px;-webkit-text-stroke:0;text-shadow:0 4px 0 #000,0 0 18px rgba(0,0,0,.85),3px 3px 0 #000,-3px 3px 0 #000}
@@ -67,27 +67,37 @@ def mix_audio(scenes, shots, adir, out_wav):
     fc = "".join(f"[{i}:a]" for i in range(n)) + f"concat=n={n}:v=0:a=1[a]"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *parts, "-filter_complex", fc, "-map", "[a]", f"{tmp}/narr.wav"], check=True)
     from . import sound
-    sound.mix(f"{tmp}/narr.wav", [x["t0"] for x in shots[1:]], [sc["start"] for sc in scenes[1:]], f"{tmp}/mix_raw.wav")
+    if ENGAGE:  # narration only: no transition sounds, no music bed
+        sound.mix(f"{tmp}/narr.wav", [], [], f"{tmp}/mix_raw.wav", music_gain=0.0, sfx_gain=0.0)
+    else:
+        sound.mix(f"{tmp}/narr.wav", [x["t0"] for x in shots[1:]], [sc["start"] for sc in scenes[1:]], f"{tmp}/mix_raw.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{tmp}/mix_raw.wav", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "24000", out_wav], check=True)
 
 
 def caption_js(shot, idx):
+    """Calm captions: sentence-case, soft grey, active word turns amber, whole line fades. Uses aligned word times when present."""
     ws = shot["words"]
     if not ws or shot["audio_t1"] <= shot["audio_t0"]:
         return "", ""
     a0, a1 = shot["audio_t0"], shot["audio_t1"]
-    per = (a1 - a0) / len(ws)
-    groups = [ws[i:i + 9] for i in range(0, len(ws), 9)]
+    if shot.get("wt") and len(shot["wt"]) == len(ws):
+        st = [x[0] for x in shot["wt"]]; en = [x[1] for x in shot["wt"]]
+    else:
+        per = (a1 - a0) / len(ws)
+        st = [a0 + per * i for i in range(len(ws))]; en = [a0 + per * (i + 1) for i in range(len(ws))]
+    groups = [ws[i:i + 8] for i in range(0, len(ws), 8)]
     divs, js, k = [], [], 0
     for gi, g in enumerate(groups):
         gid = f"c{idx}_{gi}"
         spans = "".join(f'<span id="{gid}_{j}">{esc(w)}</span>' for j, w in enumerate(g))
         divs.append(f'<div class="cap" id="{gid}">{spans}</div>')
-        gs, ge = a0 + per * k, a0 + per * (k + len(g))
-        js.append(f'tl.set("#{gid}",{{opacity:1}},{gs:.3f});tl.set("#{gid}",{{opacity:0}},{ge:.3f});')
+        gs = st[k]
+        ge = en[k + len(g) - 1] + 0.2
+        if k + len(g) < len(ws):
+            ge = min(ge, st[k + len(g)] - 0.02)
+        js.append(f'tl.fromTo("#{gid}",{{opacity:0}},{{opacity:1,duration:.2,immediateRender:false}},{gs:.3f});tl.set("#{gid}",{{opacity:0}},{ge:.3f});')
         for j in range(len(g)):
-            ws_, we = a0 + per * (k + j), a0 + per * (k + j + 1)
-            js.append(f'tl.set("#{gid}_{j}",{{color:"{AMBER}"}},{ws_:.3f});tl.set("#{gid}_{j}",{{color:"#e6e2f5"}},{we:.3f});')
+            js.append(f'tl.set("#{gid}_{j}",{{color:"{AMBER}"}},{st[k + j]:.3f});tl.set("#{gid}_{j}",{{color:"#e6e2f5"}},{en[k + j]:.3f});')
         k += len(g)
     return "\n".join(divs), "\n".join(js)
 
@@ -181,7 +191,7 @@ def build(sample_dir, adir, out_dir, audio=True):
             js.append(f'tl.fromTo("#{cid}_i",{{opacity:0}},{{opacity:1,duration:.35,ease:"power2.out"}},{t0:.3f});')
             js.append(beats_js(cid, t0, d, f"#{cid}_i") if ENGAGE else f'tl.fromTo("#{cid}_i",{{scale:1.0}},{{scale:1.04,duration:{d:.2f},ease:"none"}},{t0:.3f});')
             prov.append({"shot": sh["shot"], "kind": "code_drawn", "file": f"{sh['shot']}.png", "source": "sherpa2video art (this repo)", "licence": "own work, no external assets", "why": "default; no asset fit the shot"})
-        capdivs, capjs = (kinetic_js if ENGAGE else caption_js)(sh, i)
+        capdivs, capjs = (kinetic_js if (ENGAGE and STYLE != "C") else caption_js)(sh, i)
         js.append(capjs)
         if ENGAGE:
             capdivs += f'<div class="flash" id="{cid}_fl"></div>'
