@@ -135,8 +135,6 @@ def beats_js(cid, t0, d, still):
         bs = t0 + b * step
         org = ["40% 45%", "60% 50%", "50% 40%"][b % 3]
         js.append(f'tl.fromTo("{still}",{{scale:{1.0 + 0.02 * (b % 2)},transformOrigin:"{org}"}},{{scale:{1.06 + 0.02 * (b % 2)},duration:{step:.2f},ease:"power1.out"}},{bs:.3f});')
-        if b:
-            js.append(f'tl.fromTo("#{cid}_fl",{{opacity:.35}},{{opacity:0,duration:.18,immediateRender:false}},{bs:.3f});')
     return "\n".join(js)
 
 
@@ -188,24 +186,25 @@ def build(sample_dir, adir, out_dir, audio=True):
         else:
             render_still(sh, sh["scene_rec"]["n"], f"{out_dir}/assets/{sh['shot']}.png")
             body = f'<img class="still" id="{cid}_i" src="assets/{sh["shot"]}.png">{label}'
-            js.append(f'tl.fromTo("#{cid}_i",{{opacity:0}},{{opacity:1,duration:.35,ease:"power2.out"}},{t0:.3f});')
+            if not ENGAGE:
+                js.append(f'tl.fromTo("#{cid}_i",{{opacity:0}},{{opacity:1,duration:.35,ease:"power2.out"}},{t0:.3f});')
             js.append(beats_js(cid, t0, d, f"#{cid}_i") if ENGAGE else f'tl.fromTo("#{cid}_i",{{scale:1.0}},{{scale:1.04,duration:{d:.2f},ease:"none"}},{t0:.3f});')
             prov.append({"shot": sh["shot"], "kind": "code_drawn", "file": f"{sh['shot']}.png", "source": "sherpa2video art (this repo)", "licence": "own work, no external assets", "why": "default; no asset fit the shot"})
         capdivs, capjs = (kinetic_js if (ENGAGE and STYLE != "C") else caption_js)(sh, i)
         js.append(capjs)
         if ENGAGE:
-            capdivs += f'<div class="flash" id="{cid}_fl"></div>'
+            pass
             nxt = shots[i + 1]["scene_rec"] if i + 1 < len(shots) else None
             if nxt and nxt["n"] != sh["scene_rec"]["n"] and d > 2:
                 capdivs += f'<div class="teaser" id="{cid}_tz">Next: {esc(nxt["title"])}</div>'
                 js.append(f'tl.fromTo("#{cid}_tz",{{x:300,opacity:0}},{{x:0,opacity:1,duration:.35,ease:"power3.out"}},{t1 - 1.6:.3f});tl.set("#{cid}_tz",{{opacity:0}},{t1 - .05:.3f});')
             if i == len(shots) - 1 and OUTRO:
-                capdivs += f'<div class="hook" id="outro"><div>{OUTRO}</div></div>'
+                capdivs += f'<div class="hook" id="outro" style="background:#0b1124"><div>{OUTRO}</div></div>'
                 js.append(f'tl.fromTo("#outro",{{opacity:0,scale:.9}},{{opacity:1,scale:1,duration:.4,ease:"power3.out",immediateRender:false}},{t1 - 3.4:.3f});')
             if i == 0 and HOOK:
                 capdivs += f'<div class="hook" id="hook"><div>{HOOK}</div></div>'
                 js.append('tl.fromTo("#hook",{opacity:1,scale:1.25},{opacity:1,scale:1,duration:.35,ease:"power4.out"},0.0);tl.to("#hook",{opacity:0,duration:.3},2.7);')
-        clips.append(f'<div class="clip" id="{cid}" data-start="{t0:.3f}" data-duration="{d:.3f}" data-track-index="0">{body}{capdivs}</div>')
+        clips.append(f'<div class="clip" id="{cid}" data-start="{t0:.3f}" data-duration="{d + (0.05 if ENGAGE else 0):.3f}" data-track-index="0">{body}{capdivs}</div>')
     audio_tag = ""
     if audio:
         mix_audio(scenes, shots, adir, f"{out_dir}/assets/mix.wav")
