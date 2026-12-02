@@ -179,8 +179,8 @@ def build(sample_dir, adir, out_dir, audio=True):
                 frame = f'<div class="frame browser" id="{cid}_f" style="{pos}"><div class="bar"><i></i><i></i><i></i></div><img src="assets/{fn}"></div>'
             txt = sh["on_screen_text"].replace("\n", " ")
             body = f'<div class="bg" style="background:linear-gradient(180deg,#0e1630,#1c2850)"></div>{label}<div class="head" id="{cid}_h">{esc(txt)}</div>{frame}<div class="cred">{esc(a["credit"])}</div>'
-            js.append(f'tl.fromTo("#{cid}_f",{{x:240,opacity:0}},{{x:0,opacity:1,duration:.7,ease:"power3.out"}},{t0 + .1:.3f});'
-                      f'tl.fromTo("#{cid}_h",{{y:30,opacity:0}},{{y:0,opacity:1,duration:.6,ease:"power3.out"}},{t0 + .15:.3f});'
+            js.append(f'tl.fromTo("#{cid}_f",{{x:{60 if ENGAGE else 240},opacity:{1 if ENGAGE else 0}}},{{x:0,opacity:1,duration:{.3 if ENGAGE else .7},ease:"power3.out"}},{t0 + (0 if ENGAGE else .1):.3f});'
+                      f'tl.fromTo("#{cid}_h",{{y:{10 if ENGAGE else 30},opacity:{1 if ENGAGE else 0}}},{{y:0,opacity:1,duration:{.3 if ENGAGE else .6},ease:"power3.out"}},{t0 + (0 if ENGAGE else .15):.3f});'
                       f'tl.to("#{cid}_f",{{y:-14,duration:{max(d - .8, .5):.2f},ease:"none"}},{t0 + .8:.3f});')
             prov.append({"shot": sh["shot"], "kind": a["kind"], "file": fn, "source": a["source"], "licence": a["licence"], "why": a["why"]})
         else:

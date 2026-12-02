@@ -134,9 +134,9 @@
   },
   "renders": {
     "latest": {
-      "id": "d292b168-920b-4fb7-bee6-253a8230a71d",
-      "completedAt": 1796201549604,
-      "output": "/downloads/article-to-video-agent/build/hf/grow6/chunks/c08.mp4",
+      "id": "fb5db48d-2511-4f4c-b27f-99b5b3221dd4",
+      "completedAt": 1796201805473,
+      "output": "/downloads/article-to-video-agent/build/hf/grow6/chunks/c10.mp4",
       "status": "completed",
       "revision": null
     },
