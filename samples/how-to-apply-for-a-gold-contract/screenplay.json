@@ -1,516 +1,523 @@
 {
-  "title": "How do I apply for a Gold contract?",
-  "central_idea": "Once a story reaches 50,000 words the writer can apply for a Gold contract: fill seven fields in their own words, wait up to 15 days, and use the editor's note if they need to reapply.",
-  "audience": "Writers on Sherpa with a story near or past 50,000 words",
-  "key_points": [
+ "title": "How do I apply for a Gold contract?",
+ "central_idea": "Once a story reaches 50,000 words the writer can apply for a Gold contract: fill seven fields in their own words, wait up to 15 days, and use the editor's note if they need to reapply.",
+ "audience": "Writers on Sherpa with a story near or past 50,000 words",
+ "key_points": [
+  {
+   "text": "Eligibility: ongoing, 50,000 words, not signed elsewhere",
+   "refs": [
+    "S5.L2",
+    "S5.L3",
+    "S5.L4"
+   ]
+  },
+  {
+   "text": "What editors look for",
+   "refs": [
+    "IS3",
+    "S6.L2",
+    "S6.L7"
+   ]
+  },
+  {
+   "text": "Seven required fields, written by the writer",
+   "refs": [
+    "IS2",
+    "S18.P1"
+   ]
+  },
+  {
+   "text": "15-day reply, keep publishing, three attempts",
+   "refs": [
+    "IS4",
+    "S23.P3"
+   ]
+  }
+ ],
+ "examples_used": [
+  {
+   "text": "The trailer analogy for the application",
+   "refs": [
+    "S7.P10"
+   ]
+  }
+ ],
+ "target_runtime_sec": 194,
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The test",
+   "start_sec": 0,
+   "duration_sec": 28,
+   "voiceover": "Here is a line worth keeping in mind before you apply. \"If we have to read your whole show to understand your application, the application isn't doing its job.\" Fifty thousand words. That's a lot of late nights, a lot of cliffhangers, and probably a lot of coffee. Once your story has reached that milestone, you're ready to apply for a Gold contract.",
+   "bgm": "Warm, understated acoustic loop that lifts on the badge",
+   "sfx": [
+    "Typewriter keys",
+    "Counter whirr",
+    "Coin-chime on the badge"
+   ],
+   "visual": {
+    "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). Black frame. The quoted line types on in large gold type, then a word counter spins up to 50,000 over a desk lamp and coffee cups and flips into a gold badge.",
+    "on_screen_text": "If we have to read your whole show to understand your application, the application isn't doing its job.",
+    "layout": "Quote card, then counter and badge"
+   },
+   "transition_out": "Zoom into the badge",
+   "source_refs": [
+    "S7.E9",
+    "S1.P1",
+    "S1.P2",
+    "IS1"
+   ],
+   "claims": [
     {
-      "text": "Eligibility: ongoing, 50,000 words, not signed elsewhere",
-      "refs": [
-        "S5.L2",
-        "S5.L3",
-        "S5.L4"
-      ]
+     "text": "If we have to read your whole show to understand your application, the application isn't doing its job.",
+     "refs": [
+      "S7.E9"
+     ],
+     "support": "verbatim"
     },
     {
-      "text": "What editors look for",
-      "refs": [
-        "IS3",
-        "S6.L2",
-        "S6.L7"
-      ]
+     "text": "Fifty thousand words.",
+     "refs": [
+      "S1.P1"
+     ],
+     "support": "verbatim"
     },
     {
-      "text": "Seven required fields, written by the writer",
-      "refs": [
-        "IS2",
-        "S18.P1"
-      ]
+     "text": "That's a lot of late nights, a lot of cliffhangers, and probably a lot of coffee.",
+     "refs": [
+      "S1.P1"
+     ],
+     "support": "verbatim"
     },
     {
-      "text": "15-day reply, keep publishing, three attempts",
-      "refs": [
-        "IS4",
-        "S23.P3"
-      ]
+     "text": "you're ready to apply for a Gold contract.",
+     "refs": [
+      "S1.P2"
+     ],
+     "support": "verbatim"
     }
-  ],
-  "examples_used": [
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The three-step path",
+   "start_sec": 28,
+   "duration_sec": 22,
+   "voiceover": "The path has three steps. Step one: apply for Gold. Publish 50K words, and our editors will review your audio series and reply within 15 days. Step two: sign a Gold contract. Apply up to 3 times and get editorial feedback. Step three: get invited to Platinum.",
+   "bgm": "Loop continues, a steady pulse",
+   "sfx": [
+    "Soft click as each node lights"
+   ],
+   "visual": {
+    "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A horizontal path with three milestone markers lights up in turn: APPLY FOR GOLD, SIGN A GOLD CONTRACT, GET INVITED TO PLATINUM. Sublabels: '50K words, reply within 15 days' and 'up to 3 attempts'.",
+    "on_screen_text": "1 Apply for Gold | 2 Sign a Gold contract | 3 Get invited to Platinum",
+    "layout": "Three-node timeline, left to right"
+   },
+   "transition_out": "Pan right along the path, settle on node 1",
+   "source_refs": [
+    "S2.P1",
+    "S3.P1",
+    "S4.P1"
+   ],
+   "claims": [
     {
-      "text": "The trailer analogy for the application",
-      "refs": [
-        "S7.P10"
-      ]
+     "text": "Publish 50K words, and our editors will review your audio series and reply within 15 days.",
+     "refs": [
+      "S2.P1"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Apply up to 3 times and get editorial feedback.",
+     "refs": [
+      "S3.P1"
+     ],
+     "support": "verbatim"
     }
-  ],
-  "target_runtime_sec": 194,
-  "scenes": [
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Can I apply?",
+   "start_sec": 50,
+   "duration_sec": 20,
+   "voiceover": "Can you apply? Yes, if your story is approved and still ongoing on Pocket FM, has at least 50,000 words, and isn't signed with another platform. Completed stories can't apply. Each story gets three application attempts, so it pays to get the first one right.",
+   "bgm": "Pulse continues",
+   "sfx": [
+    "Tick per box",
+    "Soft buzz on the red cross"
+   ],
+   "visual": {
+    "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). Three check-boxes tick one by one: ONGOING ON POCKET FM, AT LEAST 50,000 WORDS, NOT SIGNED ELSEWHERE. A red cross card: 'Completed stories can't apply'. Three attempt dots appear, the first pulsing.",
+    "on_screen_text": "Ongoing | 50,000+ words | Not signed elsewhere | 3 attempts",
+    "layout": "Checklist left, attempt dots right"
+   },
+   "transition_out": "Wipe up",
+   "source_refs": [
+    "S5.P1",
+    "S5.L2",
+    "S5.L3",
+    "S5.L4",
+    "S5.P5"
+   ],
+   "claims": [
     {
-      "n": 1,
-      "title": "The test",
-      "start_sec": 0,
-      "duration_sec": 28,
-      "voiceover": "Here is a line worth keeping in mind before you apply. \"If we have to read your whole show to understand your application, the application isn't doing its job.\" Fifty thousand words. That's a lot of late nights, a lot of cliffhangers, and probably a lot of coffee. Once your story has reached that milestone, you're ready to apply for a Gold contract.",
-      "bgm": "Warm, understated acoustic loop that lifts on the badge",
-      "sfx": [
-        "Typewriter keys",
-        "Counter whirr",
-        "Coin-chime on the badge"
-      ],
-      "visual": {
-        "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). Black frame. The quoted line types on in large gold type, then a word counter spins up to 50,000 over a desk lamp and coffee cups and flips into a gold badge.",
-        "on_screen_text": "If we have to read your whole show to understand your application, the application isn't doing its job.",
-        "layout": "Quote card, then counter and badge"
-      },
-      "transition_out": "Zoom into the badge",
-      "source_refs": [
-        "S7.E9",
-        "S1.P1",
-        "S1.P2",
-        "IS1"
-      ],
-      "claims": [
-        {
-          "text": "If we have to read your whole show to understand your application, the application isn't doing its job.",
-          "refs": [
-            "S7.E9"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Fifty thousand words.",
-          "refs": [
-            "S1.P1"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "That's a lot of late nights, a lot of cliffhangers, and probably a lot of coffee.",
-          "refs": [
-            "S1.P1"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "you're ready to apply for a Gold contract.",
-          "refs": [
-            "S1.P2"
-          ],
-          "support": "verbatim"
-        }
-      ]
+     "text": "Is approved and still ongoing on Pocket FM (completed stories can't apply)",
+     "refs": [
+      "S5.L2"
+     ],
+     "support": "verbatim"
     },
     {
-      "n": 2,
-      "title": "The three-step path",
-      "start_sec": 28,
-      "duration_sec": 22,
-      "voiceover": "The path has three steps. Step one: apply for Gold. Publish 50K words, and our editors will review your audio series and reply within 15 days. Step two: sign a Gold contract. Apply up to 3 times and get editorial feedback. Step three: get invited to Platinum.",
-      "bgm": "Loop continues, a steady pulse",
-      "sfx": [
-        "Soft click as each node lights"
-      ],
-      "visual": {
-        "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A horizontal path with three milestone markers lights up in turn: APPLY FOR GOLD, SIGN A GOLD CONTRACT, GET INVITED TO PLATINUM. Sublabels: '50K words, reply within 15 days' and 'up to 3 attempts'.",
-        "on_screen_text": "1 Apply for Gold | 2 Sign a Gold contract | 3 Get invited to Platinum",
-        "layout": "Three-node timeline, left to right"
-      },
-      "transition_out": "Pan right along the path, settle on node 1",
-      "source_refs": [
-        "S2.P1",
-        "S3.P1",
-        "S4.P1"
-      ],
-      "claims": [
-        {
-          "text": "Publish 50K words, and our editors will review your audio series and reply within 15 days.",
-          "refs": [
-            "S2.P1"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Apply up to 3 times and get editorial feedback.",
-          "refs": [
-            "S3.P1"
-          ],
-          "support": "verbatim"
-        }
-      ]
+     "text": "Has at least 50,000 words",
+     "refs": [
+      "S5.L3"
+     ],
+     "support": "verbatim"
     },
     {
-      "n": 3,
-      "title": "Can I apply?",
-      "start_sec": 50,
-      "duration_sec": 20,
-      "voiceover": "Can you apply? Yes, if your story is approved and still ongoing on Pocket FM, has at least 50,000 words, and isn't signed with another platform. Completed stories can't apply. Each story gets three application attempts, so it pays to get the first one right.",
-      "bgm": "Pulse continues",
-      "sfx": [
-        "Tick per box",
-        "Soft buzz on the red cross"
-      ],
-      "visual": {
-        "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). Three check-boxes tick one by one: ONGOING ON POCKET FM, AT LEAST 50,000 WORDS, NOT SIGNED ELSEWHERE. A red cross card: 'Completed stories can't apply'. Three attempt dots appear, the first pulsing.",
-        "on_screen_text": "Ongoing | 50,000+ words | Not signed elsewhere | 3 attempts",
-        "layout": "Checklist left, attempt dots right"
-      },
-      "transition_out": "Wipe up",
-      "source_refs": [
-        "S5.P1",
-        "S5.L2",
-        "S5.L3",
-        "S5.L4",
-        "S5.P5"
-      ],
-      "claims": [
-        {
-          "text": "Is approved and still ongoing on Pocket FM (completed stories can't apply)",
-          "refs": [
-            "S5.L2"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Has at least 50,000 words",
-          "refs": [
-            "S5.L3"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Isn't signed with another platform",
-          "refs": [
-            "S5.L4"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Each story gets three application attempts, so it pays to get the first one right.",
-          "refs": [
-            "S5.P5"
-          ],
-          "support": "verbatim"
-        }
-      ]
+     "text": "Isn't signed with another platform",
+     "refs": [
+      "S5.L4"
+     ],
+     "support": "verbatim"
     },
     {
-      "n": 4,
-      "title": "What editors look for",
-      "start_sec": 70,
-      "duration_sec": 24,
-      "voiceover": "Here are the standards our editorial team uses for Gold today. They may change over time. A strong premise in a genre Pocket FM listeners enjoy. Listeners who keep coming back. A consistent posting cadence. Episodes that generally run 8 to 12 minutes. A story that's yours to sign.",
-      "bgm": "Slightly more serious, light drums",
-      "sfx": [
-        "Stamp thud per item"
-      ],
-      "visual": {
-        "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). An editor's clipboard with five items stamped one by one: PREMISE, RETENTION, CONSISTENT POSTING, 8 TO 12 MINUTE EPISODES, YOURS TO SIGN. A footnote stays on screen: 'Standards may change over time.'",
-        "on_screen_text": "Premise | Listeners come back | Consistent posting | 8 to 12 min episodes | Yours to sign",
-        "layout": "Clipboard centered, footnote bottom"
-      },
-      "transition_out": "Page turn",
-      "source_refs": [
-        "S6.P1",
-        "S6.L3",
-        "S6.L4",
-        "S6.L5",
-        "S6.L6",
-        "S6.L7",
-        "IS3"
-      ],
-      "claims": [
-        {
-          "text": "Here are the standards our editorial team uses for Gold today. They may change over time.",
-          "refs": [
-            "S6.P1"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "A strong premise in a genre Pocket FM listeners enjoy",
-          "refs": [
-            "S6.L4"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "A consistent posting cadence",
-          "refs": [
-            "S6.L5"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Episodes that generally run 8 to 12 minutes",
-          "refs": [
-            "S6.L6"
-          ],
-          "support": "verbatim"
-        }
-      ]
-    },
-    {
-      "n": 5,
-      "title": "Your application is a trailer",
-      "start_sec": 94,
-      "duration_sec": 24,
-      "voiceover": "Think of your application as a trailer. In one minute, a busy editor should know why listeners will love your story. And write it yourself. The form carries a reminder: Complete this application yourself. Avoid AI-generated content. Editors want to hear you, not a tool.",
-      "bgm": "Music thins to a single instrument",
-      "sfx": [
-        "Clapperboard clack",
-        "Banner slide"
-      ],
-      "visual": {
-        "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A film-trailer clapperboard and a one-minute timer over a stack of editor's papers. Then a banner slides in at the top of a phone-shaped form with the reminder text.",
-        "on_screen_text": "Complete this application yourself. Editors want to hear you, not a tool.",
-        "layout": "Clapperboard, then phone mock-up"
-      },
-      "transition_out": "Cut to the form, zoomed out",
-      "source_refs": [
-        "S7.P8",
-        "S7.P10"
-      ],
-      "claims": [
-        {
-          "text": "Think of your application as a trailer.",
-          "refs": [
-            "S7.P10"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "In one minute, a busy editor should know why listeners will love your story.",
-          "refs": [
-            "S7.P10"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Complete this application yourself. Avoid AI-generated content. Editors want to hear you, not a tool.",
-          "refs": [
-            "S7.P8"
-          ],
-          "support": "verbatim"
-        }
-      ]
-    },
-    {
-      "n": 6,
-      "title": "Three fields that sell the story",
-      "start_sec": 118,
-      "duration_sec": 30,
-      "voiceover": "The form has seven required fields. Three of them ask you to write about the story itself. In the story outline: who wants what, what stands in the way, and what's at stake? For your main character: why will listeners follow them episode after episode? And the wow factor: what makes someone tap next episode? Short, specific answers work best.",
-      "bgm": "Pulse returns",
-      "sfx": [
-        "Soft tap per field"
-      ],
-      "visual": {
-        "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). The application form re-drawn as a vector mock-up. Three of the seven fields glow in turn: STORY OUTLINE, MAIN CHARACTER, BOOK'S WOW FACTOR, each with its question from the article beside it in a speech bubble.",
-        "on_screen_text": "Who wants what? What stands in the way? What's at stake?",
-        "layout": "Form mock-up center, question bubbles right"
-      },
-      "transition_out": "Push-in to the Submit button",
-      "source_refs": [
-        "IS2",
-        "S18.P1",
-        "S18.T3",
-        "S18.T4",
-        "S18.T5",
-        "S18.P9"
-      ],
-      "claims": [
-        {
-          "text": "All seven fields are required",
-          "refs": [
-            "S18.P1"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Who wants what, what stands in the way, and what's at stake?",
-          "refs": [
-            "S18.T3"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Short, specific answers work best.",
-          "refs": [
-            "S18.P9"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Three of the seven fields ask for a long written answer about the story (at least 100 characters each).",
-          "refs": [
-            "S18.T3",
-            "S18.T4",
-            "S18.T5"
-          ],
-          "support": "inference"
-        }
-      ]
-    },
-    {
-      "n": 7,
-      "title": "After you submit",
-      "start_sec": 148,
-      "duration_sec": 20,
-      "voiceover": "Select Submit, and you'll see Application submitted. Reviews can take up to 15 days, and every decision comes with a note, yes or no. Keep publishing while you wait.",
-      "bgm": "Calm, hopeful loop",
-      "sfx": [
-        "Button press click",
-        "Calendar page flips"
-      ],
-      "visual": {
-        "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A Submit button is pressed, a green Application submitted card appears, a calendar flips toward 15. A pen-and-note icon marks the editor's note.",
-        "on_screen_text": "Application submitted | Up to 15 days | Keep publishing",
-        "layout": "Confirmation card center, calendar right"
-      },
-      "transition_out": "Dissolve",
-      "source_refs": [
-        "S19.P1",
-        "S20.P1",
-        "S21.P1",
-        "S21.L2",
-        "S21.L4",
-        "IS4"
-      ],
-      "claims": [
-        {
-          "text": "You'll see Application submitted .",
-          "refs": [
-            "S20.P1"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Reviews can take up to 15 days.",
-          "refs": [
-            "S21.P1"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Yes or no, your editor tells you why",
-          "refs": [
-            "S21.L4"
-          ],
-          "support": "verbatim"
-        }
-      ]
-    },
-    {
-      "n": 8,
-      "title": "If it's not a yes yet",
-      "start_sec": 168,
-      "duration_sec": 26,
-      "voiceover": "If it's not a yes yet, read your editor's note, then Reapply when you've made changes. You have three attempts per story. Reaching 50,000 words means you can apply. It doesn't guarantee a contract. A great application is what gets you there. So make yours do its job.",
-      "bgm": "Music lifts into a resolved, confident close",
-      "sfx": [
-        "Page-open whoosh",
-        "Final chime"
-      ],
-      "visual": {
-        "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A decline card with Review feedback and Reapply buttons; the editor's note opens; three attempt dots show one used. The opening quote returns on a gold gradient and the words 'doing its job' glow.",
-        "on_screen_text": "A great application is what gets you there.",
-        "layout": "Card center, attempt dots below, quote callback"
-      },
-      "transition_out": "Fade to black",
-      "source_refs": [
-        "S23.P1",
-        "S23.P3",
-        "S23.P4",
-        "S7.E9"
-      ],
-      "claims": [
-        {
-          "text": "Select Review feedback to read your editor's note, then Reapply when you've made changes.",
-          "refs": [
-            "S23.P1"
-          ],
-          "support": "paraphrase"
-        },
-        {
-          "text": "You have three attempts per story.",
-          "refs": [
-            "S23.P3"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "reaching 50,000 words means you can apply. It doesn't guarantee a contract. A great application is what gets you there.",
-          "refs": [
-            "S23.P4"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "make yours do its job",
-          "refs": [
-            "S7.E9"
-          ],
-          "support": "inference"
-        }
-      ]
+     "text": "Each story gets three application attempts, so it pays to get the first one right.",
+     "refs": [
+      "S5.P5"
+     ],
+     "support": "verbatim"
     }
-  ],
-  "flags": [
+   ]
+  },
+  {
+   "n": 4,
+   "title": "What editors look for",
+   "start_sec": 70,
+   "duration_sec": 24,
+   "voiceover": "Here are the standards our editorial team uses for Gold today. They may change over time. A strong premise in a genre Pocket FM listeners enjoy. Listeners who keep coming back. A consistent posting cadence. Episodes that generally run 8 to 12 minutes. A story that's yours to sign.",
+   "bgm": "Slightly more serious, light drums",
+   "sfx": [
+    "Stamp thud per item"
+   ],
+   "visual": {
+    "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). An editor's clipboard with five items stamped one by one: PREMISE, RETENTION, CONSISTENT POSTING, 8 TO 12 MINUTE EPISODES, YOURS TO SIGN. A footnote stays on screen: 'Standards may change over time.'",
+    "on_screen_text": "Premise | Listeners come back | Consistent posting | 8 to 12 min episodes | Yours to sign",
+    "layout": "Clipboard centered, footnote bottom"
+   },
+   "transition_out": "Page turn",
+   "source_refs": [
+    "S6.P1",
+    "S6.L3",
+    "S6.L4",
+    "S6.L5",
+    "S6.L6",
+    "S6.L7",
+    "IS3"
+   ],
+   "claims": [
     {
-      "type": "uncertain",
-      "note": "The article says editors check against internal retention benchmarks but gives no numbers. The video states none.",
-      "refs": [
-        "S6.L3"
-      ]
+     "text": "Here are the standards our editorial team uses for Gold today. They may change over time.",
+     "refs": [
+      "S6.P1"
+     ],
+     "support": "verbatim"
     },
     {
-      "type": "uncertain",
-      "note": "The article notes standards 'may change over time'. The video carries this caveat on screen in scene 4; a published video would date-stamp the standards.",
-      "refs": [
-        "S6.P1"
-      ]
+     "text": "A strong premise in a genre Pocket FM listeners enjoy",
+     "refs": [
+      "S6.L4"
+     ],
+     "support": "verbatim"
     },
     {
-      "type": "omitted",
-      "note": "The 'Platinum' step is named but its criteria (strongest listener retention) are not covered in detail; the 100,000-word reminder and links to other FAQ articles are omitted.",
-      "refs": [
-        "S4.P1",
-        "S16.P1"
-      ]
+     "text": "A consistent posting cadence",
+     "refs": [
+      "S6.L5"
+     ],
+     "support": "verbatim"
     },
     {
-      "type": "omitted",
-      "note": "The seven-field table has character limits (at least 100 and up to 3,500 characters for the three text fields) that the video does not state, to protect pacing. The Email, Release Frequency, Estimated length and other-platforms fields are not walked through.",
-      "refs": [
-        "S18.T2",
-        "S18.T3",
-        "S18.T6",
-        "S18.T7",
-        "S18.T8"
-      ]
-    },
-    {
-      "type": "uncertain",
-      "note": "Scene 6 says three of the seven fields ask for long written answers. That count is the agent's reading of the table (three rows carry the 100 to 3,500 character limit), not a sentence in the article. The closing line 'make yours do its job' is a callback to the article's own quote, not a new claim.",
-      "refs": [
-        "S18.T3",
-        "S18.T4",
-        "S18.T5",
-        "S7.E9"
-      ]
-    },
-    {
-      "type": "ambiguous",
-      "note": "The page contains a screenshot carousel and a repeated step-by-step section, so the extractor sees most steps twice. The screenplay cites the prose version (S16 onward) rather than the carousel captions.",
-      "refs": [
-        "S8.F1"
-      ]
-    },
-    {
-      "type": "visual_license",
-      "note": "Visuals are vector re-draws of the form. Real Sherpa screenshots belong to Pocket FM and should be used only with the team's say-so.",
-      "refs": [
-        "S9.F1"
-      ]
+     "text": "Episodes that generally run 8 to 12 minutes",
+     "refs": [
+      "S6.L6"
+     ],
+     "support": "verbatim"
     }
-  ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Your application is a trailer",
+   "start_sec": 94,
+   "duration_sec": 24,
+   "voiceover": "Think of your application as a trailer. In one minute, a busy editor should know why listeners will love your story. And write it yourself. The form carries a reminder: Complete this application yourself. Avoid AI-generated content. Editors want to hear you, not a tool.",
+   "bgm": "Music thins to a single instrument",
+   "sfx": [
+    "Clapperboard clack",
+    "Banner slide"
+   ],
+   "visual": {
+    "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A film-trailer clapperboard and a one-minute timer over a stack of editor's papers. Then a banner slides in at the top of a phone-shaped form with the reminder text.",
+    "on_screen_text": "Complete this application yourself. Editors want to hear you, not a tool.",
+    "layout": "Clapperboard, then phone mock-up"
+   },
+   "transition_out": "Cut to the form, zoomed out",
+   "source_refs": [
+    "S7.P8",
+    "S7.P10"
+   ],
+   "claims": [
+    {
+     "text": "Think of your application as a trailer.",
+     "refs": [
+      "S7.P10"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "In one minute, a busy editor should know why listeners will love your story.",
+     "refs": [
+      "S7.P10"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Complete this application yourself. Avoid AI-generated content. Editors want to hear you, not a tool.",
+     "refs": [
+      "S7.P8"
+     ],
+     "support": "verbatim"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Three fields that sell the story",
+   "start_sec": 118,
+   "duration_sec": 30,
+   "voiceover": "The form has seven required fields. Three of them ask you to write about the story itself. In the story outline: who wants what, what stands in the way, and what's at stake? For your main character: why will listeners follow them episode after episode? And the wow factor: what makes someone tap next episode? Short, specific answers work best.",
+   "bgm": "Pulse returns",
+   "sfx": [
+    "Soft tap per field"
+   ],
+   "visual": {
+    "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). The application form re-drawn as a vector mock-up. Three of the seven fields glow in turn: STORY OUTLINE, MAIN CHARACTER, BOOK'S WOW FACTOR, each with its question from the article beside it in a speech bubble.",
+    "on_screen_text": "Who wants what? What stands in the way? What's at stake?",
+    "layout": "Form mock-up center, question bubbles right"
+   },
+   "transition_out": "Push-in to the Submit button",
+   "source_refs": [
+    "IS2",
+    "S18.P1",
+    "S18.T3",
+    "S18.T4",
+    "S18.T5",
+    "S18.P9"
+   ],
+   "claims": [
+    {
+     "text": "All seven fields are required",
+     "refs": [
+      "S18.P1"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Who wants what, what stands in the way, and what's at stake?",
+     "refs": [
+      "S18.T3"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Short, specific answers work best.",
+     "refs": [
+      "S18.P9"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Three of the seven fields ask for a long written answer about the story (at least 100 characters each).",
+     "refs": [
+      "S18.T3",
+      "S18.T4",
+      "S18.T5"
+     ],
+     "support": "inference"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "After you submit",
+   "start_sec": 148,
+   "duration_sec": 20,
+   "voiceover": "Select Submit, and you'll see Application submitted. Reviews can take up to 15 days, and every decision comes with a note, yes or no. Keep publishing while you wait.",
+   "bgm": "Calm, hopeful loop",
+   "sfx": [
+    "Button press click",
+    "Calendar page flips"
+   ],
+   "visual": {
+    "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A Submit button is pressed, a green Application submitted card appears, a calendar flips toward 15. A pen-and-note icon marks the editor's note.",
+    "on_screen_text": "Application submitted | Up to 15 days | Keep publishing",
+    "layout": "Confirmation card center, calendar right"
+   },
+   "transition_out": "Dissolve",
+   "source_refs": [
+    "S19.P1",
+    "S20.P1",
+    "S21.P1",
+    "S21.L2",
+    "S21.L4",
+    "IS4"
+   ],
+   "claims": [
+    {
+     "text": "You'll see Application submitted .",
+     "refs": [
+      "S20.P1"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Reviews can take up to 15 days.",
+     "refs": [
+      "S21.P1"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Yes or no, your editor tells you why",
+     "refs": [
+      "S21.L4"
+     ],
+     "support": "verbatim"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "If it's not a yes yet",
+   "start_sec": 168,
+   "duration_sec": 26,
+   "voiceover": "If it's not a yes yet, read your editor's note, then Reapply when you've made changes. You have three attempts per story. Reaching 50,000 words means you can apply. It doesn't guarantee a contract. A great application is what gets you there. So make yours do its job.",
+   "bgm": "Music lifts into a resolved, confident close",
+   "sfx": [
+    "Page-open whoosh",
+    "Final chime"
+   ],
+   "visual": {
+    "description": "Dark navy background, white sans-serif type, gold accent (Gold-contract motif). A decline card with Review feedback and Reapply buttons; the editor's note opens; three attempt dots show one used. The opening quote returns on a gold gradient and the words 'doing its job' glow.",
+    "on_screen_text": "A great application is what gets you there.",
+    "layout": "Card center, attempt dots below, quote callback"
+   },
+   "transition_out": "Fade to black",
+   "source_refs": [
+    "S23.P1",
+    "S23.P3",
+    "S23.P4",
+    "S7.E9"
+   ],
+   "claims": [
+    {
+     "text": "Select Review feedback to read your editor's note, then Reapply when you've made changes.",
+     "refs": [
+      "S23.P1"
+     ],
+     "support": "paraphrase"
+    },
+    {
+     "text": "You have three attempts per story.",
+     "refs": [
+      "S23.P3"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "reaching 50,000 words means you can apply. It doesn't guarantee a contract. A great application is what gets you there.",
+     "refs": [
+      "S23.P4"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "make yours do its job",
+     "refs": [
+      "S7.E9"
+     ],
+     "support": "inference"
+    }
+   ]
+  }
+ ],
+ "flags": [
+  {
+   "type": "uncertain",
+   "note": "The article says editors check against internal retention benchmarks but gives no numbers. The video states none.",
+   "refs": [
+    "S6.L3"
+   ]
+  },
+  {
+   "type": "uncertain",
+   "note": "The article notes standards 'may change over time'. The video carries this caveat on screen in scene 4; a published video would date-stamp the standards.",
+   "refs": [
+    "S6.P1"
+   ]
+  },
+  {
+   "type": "omitted",
+   "note": "The 'Platinum' step is named but its criteria (strongest listener retention) are not covered in detail; the 100,000-word reminder and links to other FAQ articles are omitted.",
+   "refs": [
+    "S4.P1",
+    "S16.P1"
+   ]
+  },
+  {
+   "type": "omitted",
+   "note": "The seven-field table has character limits (at least 100 and up to 3,500 characters for the three text fields) that the video does not state, to protect pacing. The Email, Release Frequency, Estimated length and other-platforms fields are not walked through.",
+   "refs": [
+    "S18.T2",
+    "S18.T3",
+    "S18.T6",
+    "S18.T7",
+    "S18.T8"
+   ]
+  },
+  {
+   "type": "uncertain",
+   "note": "Scene 6 says three of the seven fields ask for long written answers. That count is the agent's reading of the table (three rows carry the 100 to 3,500 character limit), not a sentence in the article. The closing line 'make yours do its job' is a callback to the article's own quote, not a new claim.",
+   "refs": [
+    "S18.T3",
+    "S18.T4",
+    "S18.T5",
+    "S7.E9"
+   ]
+  },
+  {
+   "type": "ambiguous",
+   "note": "The page contains a screenshot carousel and a repeated step-by-step section, so the extractor sees most steps twice. The screenplay cites the prose version (S16 onward) rather than the carousel captions.",
+   "refs": [
+    "S8.F1"
+   ]
+  },
+  {
+   "type": "visual_license",
+   "note": "Visuals are vector re-draws of the form. Real Sherpa screenshots belong to Pocket FM and should be used only with the team's say-so.",
+   "refs": [
+    "S9.F1"
+   ]
+  },
+  {
+   "type": "omitted",
+   "note": "Scene 4 reads six of the article's eight 'what editors look for' items and calls them 'the standards'. It does not read 'A clean author track record' (the article lists it), and the 50,000-word item is covered in scenes 1 and 3. A reviewer should decide whether the omission of the author-track-record item matters for this video.",
+   "refs": [
+    "S3.L1"
+   ]
+  }
+ ]
 }

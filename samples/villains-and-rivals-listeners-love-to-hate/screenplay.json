@@ -1,569 +1,576 @@
 {
-  "title": "Villains and rivals listeners love to hate",
-  "central_idea": "Listeners love to hate a villain when they can name what the villain wants and see through them while other characters can't; give them payback in front of witnesses and a reason the listener can understand.",
-  "audience": "Writers working on antagonists in romance, drama and fantasy series",
-  "key_points": [
+ "title": "Villains and rivals listeners love to hate",
+ "central_idea": "Listeners love to hate a villain when they can name what the villain wants and see through them while other characters can't; give them payback in front of witnesses and a reason the listener can understand.",
+ "audience": "Writers working on antagonists in romance, drama and fantasy series",
+ "key_points": [
+  {
+   "text": "A villain is defined by a one-line want, being seen through, and promised payback",
+   "refs": [
+    "IS1",
+    "S2.L2",
+    "S2.L3",
+    "S2.L4"
+   ]
+  },
+  {
+   "text": "Payback lands where other people can see it",
+   "refs": [
+    "IS2",
+    "S1.P4"
+   ]
+  },
+  {
+   "text": "Female-lead romances keep one villain close; male-lead dramas climb a ladder",
+   "refs": [
+    "IS3",
+    "S4.P4"
+   ]
+  },
+  {
+   "text": "Four questions before you write a villain",
+   "refs": [
+    "IS4",
+    "S3.L1",
+    "S3.L2",
+    "S3.L3",
+    "S3.L4"
+   ]
+  },
+  {
+   "text": "Evil is never a reason",
+   "refs": [
+    "IS5"
+   ]
+  }
+ ],
+ "examples_used": [
+  {
+   "text": "Ms. Gray, Insta Empire",
+   "refs": [
+    "S1.E2"
+   ]
+  },
+  {
+   "text": "Caroline, Signed & Bound",
+   "refs": [
+    "S6.E2"
+   ]
+  },
+  {
+   "text": "Kate, The Duke's Masked Bride",
+   "refs": [
+    "S7.P1"
+   ]
+  }
+ ],
+ "target_runtime_sec": 226,
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Kevin and Ms. Gray",
+   "start_sec": 0,
+   "duration_sec": 30,
+   "voiceover": "Kevin is secretly the richest man in Chicago, but he still dresses like the guy who washes his in-laws' dishes. He walks into his bank and heads for the VIP windows. A clerk named Ms. Gray steps into his path. \"Judging by Kevin's clothes, the woman immediately determined that he was just an ordinary customer and wasn't qualified to go to the VIP section.\"",
+   "bgm": "Light comic-noir bass and brushed drums",
+   "sfx": [
+    "Bank lobby murmur",
+    "Footsteps stop"
+   ],
+   "visual": {
+    "description": "Near-black background, crimson and cream type, comic-panel framing. Flat vector scene: a bank lobby with a velvet-rope VIP window on the right, Kevin in scruffy clothes as a simple silhouette, Ms. Gray as a clerk with a nametag stepping into his path. The quoted sentence appears as a caption box.",
+    "on_screen_text": "Insta Empire, Episode 53",
+    "layout": "Wide establishing panel, caption box bottom"
+   },
+   "transition_out": "Smash cut to close-up of the black card",
+   "source_refs": [
+    "S1.P1",
+    "S1.E2"
+   ],
+   "claims": [
     {
-      "text": "A villain is defined by a one-line want, being seen through, and promised payback",
-      "refs": [
-        "IS1",
-        "S2.L2",
-        "S2.L3",
-        "S2.L4"
-      ]
+     "text": "Kevin is secretly the richest man in Chicago, but he still dresses like the guy who washes his in-laws' dishes.",
+     "refs": [
+      "S1.P1"
+     ],
+     "support": "verbatim"
     },
     {
-      "text": "Payback lands where other people can see it",
-      "refs": [
-        "IS2",
-        "S1.P4"
-      ]
+     "text": "A clerk named Ms. Gray steps into his path.",
+     "refs": [
+      "S1.P1"
+     ],
+     "support": "verbatim"
     },
     {
-      "text": "Female-lead romances keep one villain close; male-lead dramas climb a ladder",
-      "refs": [
-        "IS3",
-        "S4.P4"
-      ]
-    },
-    {
-      "text": "Four questions before you write a villain",
-      "refs": [
-        "IS4",
-        "S3.L1",
-        "S3.L2",
-        "S3.L3",
-        "S3.L4"
-      ]
-    },
-    {
-      "text": "Evil is never a reason",
-      "refs": [
-        "IS5"
-      ]
+     "text": "Judging by Kevin's clothes, the woman immediately determined that he was just an ordinary customer and wasn't qualified to go to the VIP section.",
+     "refs": [
+      "S1.E2"
+     ],
+     "support": "verbatim"
     }
-  ],
-  "examples_used": [
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The payback",
+   "start_sec": 30,
+   "duration_sec": 24,
+   "voiceover": "Kevin slaps down a bank card and asks for two million dollars in cash. The branch manager sees it and nearly loses the use of his legs. It's a black card, and there isn't another one in Chicago. A small villain exists to be paid back where other people can see it.",
+   "bgm": "Bass hits, brass sting",
+   "sfx": [
+    "Card slap",
+    "Cartoon knee-wobble",
+    "Crowd gasp"
+   ],
+   "visual": {
+    "description": "Near-black background, crimson and cream type, comic-panel framing. Close-up of a black card hitting a counter. The manager silhouette's knees wobble comically. Behind Ms. Gray, a row of VIP customers watch. The last line appears as a stamp across the panel.",
+    "on_screen_text": "Paid back where other people can see it",
+    "layout": "Close-up, then wide with witnesses"
+   },
+   "transition_out": "Wipe to the definition card",
+   "source_refs": [
+    "S1.P3",
+    "S1.P4",
+    "IS2"
+   ],
+   "claims": [
     {
-      "text": "Ms. Gray, Insta Empire",
-      "refs": [
-        "S1.E2"
-      ]
+     "text": "It's a black card, and there isn't another one in Chicago.",
+     "refs": [
+      "S1.P3"
+     ],
+     "support": "verbatim"
     },
     {
-      "text": "Caroline, Signed & Bound",
-      "refs": [
-        "S6.E2"
-      ]
-    },
-    {
-      "text": "Kate, The Duke's Masked Bride",
-      "refs": [
-        "S7.P1"
-      ]
+     "text": "A small villain exists to be paid back where other people can see it.",
+     "refs": [
+      "S1.P4"
+     ],
+     "support": "verbatim"
     }
-  ],
-  "target_runtime_sec": 226,
-  "scenes": [
+   ]
+  },
+  {
+   "n": 3,
+   "title": "What a villain is",
+   "start_sec": 54,
+   "duration_sec": 26,
+   "voiceover": "So what makes a villain work? A villain is whoever stands between your lead and what they want, on purpose. A rival wants the same thing your lead wants. The best ones share three traits. You can say what they want in one line. You see through them, and the other characters don't. And you trust that payback is coming.",
+   "bgm": "Groove settles",
+   "sfx": [
+    "Card flip"
+   ],
+   "visual": {
+    "description": "Near-black background, crimson and cream type, comic-panel framing. Three numbered cards on a split frame: ONE LINE (Kate wants the duke), YOU SEE THROUGH THEM, PAYBACK IS COMING (a clock icon). The article's own examples fill the first card.",
+    "on_screen_text": "1 Say what they want in one line | 2 You see through them | 3 Payback is coming",
+    "layout": "Three cards"
+   },
+   "transition_out": "Cards slide away",
+   "source_refs": [
+    "S2.P1",
+    "S2.L2",
+    "S2.L3",
+    "S2.L4",
+    "IS1"
+   ],
+   "claims": [
     {
-      "n": 1,
-      "title": "Kevin and Ms. Gray",
-      "start_sec": 0,
-      "duration_sec": 30,
-      "voiceover": "Kevin is secretly the richest man in Chicago, but he still dresses like the guy who washes his in-laws' dishes. He walks into his bank and heads for the VIP windows. A clerk named Ms. Gray steps into his path. \"Judging by Kevin's clothes, the woman immediately determined that he was just an ordinary customer and wasn't qualified to go to the VIP section.\"",
-      "bgm": "Light comic-noir bass and brushed drums",
-      "sfx": [
-        "Bank lobby murmur",
-        "Footsteps stop"
-      ],
-      "visual": {
-        "description": "Near-black background, crimson and cream type, comic-panel framing. Flat vector scene: a bank lobby with a velvet-rope VIP window on the right, Kevin in scruffy clothes as a simple silhouette, Ms. Gray as a clerk with a nametag stepping into his path. The quoted sentence appears as a caption box.",
-        "on_screen_text": "Insta Empire, Episode 53",
-        "layout": "Wide establishing panel, caption box bottom"
-      },
-      "transition_out": "Smash cut to close-up of the black card",
-      "source_refs": [
-        "S1.P1",
-        "S1.E2"
-      ],
-      "claims": [
-        {
-          "text": "Kevin is secretly the richest man in Chicago, but he still dresses like the guy who washes his in-laws' dishes.",
-          "refs": [
-            "S1.P1"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "A clerk named Ms. Gray steps into his path.",
-          "refs": [
-            "S1.P1"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Judging by Kevin's clothes, the woman immediately determined that he was just an ordinary customer and wasn't qualified to go to the VIP section.",
-          "refs": [
-            "S1.E2"
-          ],
-          "support": "verbatim"
-        }
-      ]
+     "text": "A villain is whoever stands between your lead and what they want, on purpose.",
+     "refs": [
+      "S2.P1"
+     ],
+     "support": "verbatim"
     },
     {
-      "n": 2,
-      "title": "The payback",
-      "start_sec": 30,
-      "duration_sec": 24,
-      "voiceover": "Kevin slaps down a bank card and asks for two million dollars in cash. The branch manager sees it and nearly loses the use of his legs. It's a black card, and there isn't another one in Chicago. A small villain exists to be paid back where other people can see it.",
-      "bgm": "Bass hits, brass sting",
-      "sfx": [
-        "Card slap",
-        "Cartoon knee-wobble",
-        "Crowd gasp"
-      ],
-      "visual": {
-        "description": "Near-black background, crimson and cream type, comic-panel framing. Close-up of a black card hitting a counter. The manager silhouette's knees wobble comically. Behind Ms. Gray, a row of VIP customers watch. The last line appears as a stamp across the panel.",
-        "on_screen_text": "Paid back where other people can see it",
-        "layout": "Close-up, then wide with witnesses"
-      },
-      "transition_out": "Wipe to the definition card",
-      "source_refs": [
-        "S1.P3",
-        "S1.P4",
-        "IS2"
-      ],
-      "claims": [
-        {
-          "text": "It's a black card, and there isn't another one in Chicago.",
-          "refs": [
-            "S1.P3"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "A small villain exists to be paid back where other people can see it.",
-          "refs": [
-            "S1.P4"
-          ],
-          "support": "verbatim"
-        }
-      ]
+     "text": "You can say what they want in one line.",
+     "refs": [
+      "S2.L2"
+     ],
+     "support": "verbatim"
     },
     {
-      "n": 3,
-      "title": "What a villain is",
-      "start_sec": 54,
-      "duration_sec": 26,
-      "voiceover": "So what makes a villain work? A villain is whoever stands between your lead and what they want, on purpose. A rival wants the same thing your lead wants. The best ones share three traits. You can say what they want in one line. You see through them, and the other characters don't. And you trust that payback is coming.",
-      "bgm": "Groove settles",
-      "sfx": [
-        "Card flip"
-      ],
-      "visual": {
-        "description": "Near-black background, crimson and cream type, comic-panel framing. Three numbered cards on a split frame: ONE LINE (Kate wants the duke), YOU SEE THROUGH THEM, PAYBACK IS COMING (a clock icon). The article's own examples fill the first card.",
-        "on_screen_text": "1 Say what they want in one line | 2 You see through them | 3 Payback is coming",
-        "layout": "Three cards"
-      },
-      "transition_out": "Cards slide away",
-      "source_refs": [
-        "S2.P1",
-        "S2.L2",
-        "S2.L3",
-        "S2.L4",
-        "IS1"
-      ],
-      "claims": [
-        {
-          "text": "A villain is whoever stands between your lead and what they want, on purpose.",
-          "refs": [
-            "S2.P1"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "You can say what they want in one line.",
-          "refs": [
-            "S2.L2"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "You see through them, and the other characters don't.",
-          "refs": [
-            "S2.L3"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "You trust that payback is coming.",
-          "refs": [
-            "S2.L4"
-          ],
-          "support": "verbatim"
-        }
-      ]
+     "text": "You see through them, and the other characters don't.",
+     "refs": [
+      "S2.L3"
+     ],
+     "support": "verbatim"
     },
     {
-      "n": 4,
-      "title": "Four questions",
-      "start_sec": 80,
-      "duration_sec": 26,
-      "voiceover": "Before you write a villain, answer four questions. What do they want, and why? What does losing look like, and will they stop? When did it start? Why do they keep going? Then tell the story from your villain's side, in two or three sentences. In that version, they should be the hero.",
-      "bgm": "Groove with a little menace",
-      "sfx": [
-        "Card pop"
-      ],
-      "visual": {
-        "description": "Near-black background, crimson and cream type, comic-panel framing. Four numbered question cards pop in one by one. A fifth card flips the poster: the villain portrait turns around and gets a hero spotlight.",
-        "on_screen_text": "Want | Losing | When did it start | Why keep going",
-        "layout": "Four-card grid, then a spotlight"
-      },
-      "transition_out": "Spotlight cut",
-      "source_refs": [
-        "S3.L1",
-        "S3.L2",
-        "S3.L3",
-        "S3.L4",
-        "S3.P5",
-        "IS4"
-      ],
-      "claims": [
-        {
-          "text": "What do they want, and why?",
-          "refs": [
-            "S3.L1"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "When did it start?",
-          "refs": [
-            "S3.L3"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Why do they keep going?",
-          "refs": [
-            "S3.L4"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Tell the story from your villain's side, in two or three sentences.",
-          "refs": [
-            "S3.P5"
-          ],
-          "support": "verbatim"
-        }
-      ]
-    },
-    {
-      "n": 5,
-      "title": "Two kinds of villain",
-      "start_sec": 106,
-      "duration_sec": 32,
-      "voiceover": "But villains aren't built the same everywhere. Put female-lead romances next to male-lead dramas and fantasies, and the villains behave differently. In female-lead romance, the main villain usually lives close: a sister, a stepmother, an ex, a friend, and she lasts. Caroline turns up in more than half of Signed & Bound's first 200 episodes. In male-lead drama and fantasy, villains usually come in a ladder, and small rivals fall fast so the listener gets a win every few episodes.",
-      "bgm": "Two musical motifs, one per side",
-      "sfx": [
-        "Timeline tick",
-        "Rung clank"
-      ],
-      "visual": {
-        "description": "Near-black background, crimson and cream type, comic-panel framing. Split screen. Left: a single villain figure staying beside the lead across a long timeline bar. Right: a ladder with rungs, small rivals falling off the lower rungs while a big shadow waits on top.",
-        "on_screen_text": "Female-lead: stays close | Male-lead: a ladder",
-        "layout": "Split screen 50/50"
-      },
-      "transition_out": "Wipe up",
-      "source_refs": [
-        "S4.P1",
-        "S4.P2",
-        "S4.P3",
-        "S4.P4",
-        "IS3"
-      ],
-      "claims": [
-        {
-          "text": "In female-lead romance, the main villain usually lives close: a sister, a stepmother, an ex, a friend.",
-          "refs": [
-            "S4.P2"
-          ],
-          "support": "paraphrase"
-        },
-        {
-          "text": "Caroline turns up in more than half of Signed & Bound's first 200 episodes",
-          "refs": [
-            "S4.P2"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Small rivals fall fast so the listener gets a win every few episodes",
-          "refs": [
-            "S4.P3"
-          ],
-          "support": "verbatim"
-        }
-      ]
-    },
-    {
-      "n": 6,
-      "title": "The smiling enemy",
-      "start_sec": 138,
-      "duration_sec": 28,
-      "voiceover": "Then there's the villain who smiles. The smiling enemy attacks by defending. Caroline says, \"Dad, don't say that. There must be some kind of misunderstanding.\" That line reminds everyone there's something to misunderstand. When Hazel calls her out, it's Hazel who looks cruel. Every kind word she says makes the lead look worse.",
-      "bgm": "Sweet melody over a sour bass note",
-      "sfx": [
-        "Wedding-hall murmur",
-        "Quick flicker sting"
-      ],
-      "visual": {
-        "description": "Near-black background, crimson and cream type, comic-panel framing. A wedding hall panel: Caroline in the foreground with a soft smile, a one-frame flicker to a cold expression, then back. Guests gasp. Hazel in the background with a red outline.",
-        "on_screen_text": "Signed & Bound, Episode 1",
-        "layout": "Foreground / background staging"
-      },
-      "transition_out": "Match cut to a closed door",
-      "source_refs": [
-        "S6.P1",
-        "S6.E2",
-        "S6.P3"
-      ],
-      "claims": [
-        {
-          "text": "Dad, don't say that. There must be some kind of misunderstanding.",
-          "refs": [
-            "S6.E2"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "The smiling enemy attacks by defending.",
-          "refs": [
-            "S6.P3"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "every kind word she says makes the lead look worse",
-          "refs": [
-            "S6.P3"
-          ],
-          "support": "verbatim"
-        }
-      ]
-    },
-    {
-      "n": 7,
-      "title": "The villain who thinks she's right",
-      "start_sec": 166,
-      "duration_sec": 24,
-      "voiceover": "Then there's the villain who thinks she's right. Kate is about to bury the wedding dress Alessandra kept from her mother, and she thinks it's a kindness. A villain who's sure she's right is more frightening than one who knows she's cruel, because nothing anyone says will stop her.",
-      "bgm": "Calm music with a slightly wrong chord",
-      "sfx": [
-        "Shovel in soil",
-        "Wind"
-      ],
-      "visual": {
-        "description": "Near-black background, crimson and cream type, comic-panel framing. A garden at dusk: a figure with a shovel, a folded wedding dress, a thought bubble reading 'doing her a favor'. The bubble's edges turn jagged.",
-        "on_screen_text": "The Duke's Masked Bride, Episode 18",
-        "layout": "Single wide panel with thought bubble"
-      },
-      "transition_out": "Fade through black",
-      "source_refs": [
-        "S7.P1",
-        "S7.E2",
-        "S7.P3"
-      ],
-      "claims": [
-        {
-          "text": "A villain who's sure she's right is more frightening than one who knows she's cruel, because nothing anyone says will stop her.",
-          "refs": [
-            "S7.P3"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "She's about to bury the wedding dress Alessandra kept from her mother, and she thinks it's a kindness.",
-          "refs": [
-            "S7.P3"
-          ],
-          "support": "paraphrase"
-        }
-      ]
-    },
-    {
-      "n": 8,
-      "title": "Mistakes to avoid",
-      "start_sec": 190,
-      "duration_sec": 20,
-      "voiceover": "Most weak villains fail in the same few ways: evil with no reason, too stupid to be a threat, the same trick every time, the disappearing villain, payback with no witnesses, and the backstory dump. Evil is never a reason. Give every villain one the listener can understand.",
-      "bgm": "Groove quickens",
-      "sfx": [
-        "Stamp per card"
-      ],
-      "visual": {
-        "description": "Near-black background, crimson and cream type, comic-panel framing. Six crossed-out cards in a quick rhythm; the last frame has the word EVIL in a red circle with a strike-through and the words 'give them a reason'.",
-        "on_screen_text": "Evil with no reason | Too stupid | Same trick | Disappearing | No witnesses | Backstory dump",
-        "layout": "Card stack"
-      },
-      "transition_out": "Cards sweep off",
-      "source_refs": [
-        "S11.L1",
-        "S11.L2",
-        "S11.L3",
-        "S11.L4",
-        "S11.L5",
-        "S11.L6",
-        "IS5"
-      ],
-      "claims": [
-        {
-          "text": "Evil with no reason.",
-          "refs": [
-            "S11.L1"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Too stupid to be a threat.",
-          "refs": [
-            "S11.L2"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "The same trick every time.",
-          "refs": [
-            "S11.L3"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "The disappearing villain.",
-          "refs": [
-            "S11.L4"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Payback with no witnesses.",
-          "refs": [
-            "S11.L5"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "The backstory dump.",
-          "refs": [
-            "S11.L6"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Evil is never a reason. Give every villain one the listener can understand.",
-          "refs": [
-            "IS5"
-          ],
-          "support": "paraphrase"
-        }
-      ]
-    },
-    {
-      "n": 9,
-      "title": "Try it",
-      "start_sec": 210,
-      "duration_sec": 16,
-      "voiceover": "Remember Ms. Gray? She was there to be paid back where everyone could see it. Now try it on your next villain. Write one line that says what they want, and three lines that tell the story from their side.",
-      "bgm": "Music resolves",
-      "sfx": [
-        "Typewriter keys",
-        "Final chime"
-      ],
-      "visual": {
-        "description": "Near-black background, crimson and cream type, comic-panel framing. A blank notepad. One line types in, then three more under it. The last line reads in cream type.",
-        "on_screen_text": "One line: what they want. Three lines: their side.",
-        "layout": "Notepad center"
-      },
-      "transition_out": "Fade to black",
-      "source_refs": [
-        "S11.P7"
-      ],
-      "claims": [
-        {
-          "text": "Try it on your next villain.",
-          "refs": [
-            "S11.P7"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Write one line that says what they want, and three lines that tell the story from their side.",
-          "refs": [
-            "S11.P7"
-          ],
-          "support": "verbatim"
-        },
-        {
-          "text": "Remember Ms. Gray? She was there to be paid back where everyone could see it.",
-          "refs": [
-            "S1.P4",
-            "IS2"
-          ],
-          "support": "inference"
-        }
-      ]
+     "text": "You trust that payback is coming.",
+     "refs": [
+      "S2.L4"
+     ],
+     "support": "verbatim"
     }
-  ],
-  "flags": [
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Four questions",
+   "start_sec": 80,
+   "duration_sec": 26,
+   "voiceover": "Before you write a villain, answer four questions. What do they want, and why? What does losing look like, and will they stop? When did it start? Why do they keep going? Then tell the story from your villain's side, in two or three sentences. In that version, they should be the hero.",
+   "bgm": "Groove with a little menace",
+   "sfx": [
+    "Card pop"
+   ],
+   "visual": {
+    "description": "Near-black background, crimson and cream type, comic-panel framing. Four numbered question cards pop in one by one. A fifth card flips the poster: the villain portrait turns around and gets a hero spotlight.",
+    "on_screen_text": "Want | Losing | When did it start | Why keep going",
+    "layout": "Four-card grid, then a spotlight"
+   },
+   "transition_out": "Spotlight cut",
+   "source_refs": [
+    "S3.L1",
+    "S3.L2",
+    "S3.L3",
+    "S3.L4",
+    "S3.P5",
+    "IS4"
+   ],
+   "claims": [
     {
-      "type": "omitted",
-      "note": "Four of the six villain types in the article (the bully with a bully, the world that says no, the ex with excuses, and the snob as its own type) are not covered. The snob appears through the opening example.",
-      "refs": [
-        "S5.P1",
-        "S8.P1",
-        "S9.P1",
-        "S10.P1"
-      ]
+     "text": "What do they want, and why?",
+     "refs": [
+      "S3.L1"
+     ],
+     "support": "verbatim"
     },
     {
-      "type": "omitted",
-      "note": "Detail of the ladder examples (Rise of the Beastmaster, Jasper, Lydia, Niall, Albie) and the episode counts for Kate and Sophia were left out for time.",
-      "refs": [
-        "S4.P2",
-        "S4.P3"
-      ]
+     "text": "When did it start?",
+     "refs": [
+      "S3.L3"
+     ],
+     "support": "verbatim"
     },
     {
-      "type": "omitted",
-      "note": "The Duke's Masked Bride example (S7.E2) contains a dead kitten. The video leaves it out and uses only the wedding-dress detail. A human may want to decide whether to show this at all.",
-      "refs": [
-        "S7.P1",
-        "S7.E2"
-      ]
+     "text": "Why do they keep going?",
+     "refs": [
+      "S3.L4"
+     ],
+     "support": "verbatim"
     },
     {
-      "type": "uncertain",
-      "note": "The article calls the Kevin example 'Insta Empire, Episode 53' while the same section says Ms. Gray is in the story for one episode. The video does not state which episode numbers Bradley or Ms. Gray appear in.",
-      "refs": [
-        "S1.E2",
-        "S4.P3"
-      ]
-    },
-    {
-      "type": "visual_license",
-      "note": "Characters are drawn as simple generic silhouettes. No official artwork or covers from the named shows are used.",
-      "refs": [
-        "S1.P1"
-      ]
-    },
-    {
-      "type": "uncertain",
-      "note": "The closing callback to Ms. Gray applies the article's 'small villain exists to be paid back' line to her. The article does not name her as that example in so many words.",
-      "refs": [
-        "S1.P4",
-        "IS2"
-      ]
+     "text": "Tell the story from your villain's side, in two or three sentences.",
+     "refs": [
+      "S3.P5"
+     ],
+     "support": "verbatim"
     }
-  ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Two kinds of villain",
+   "start_sec": 106,
+   "duration_sec": 32,
+   "voiceover": "But villains aren't built the same everywhere. Put female-lead romances next to male-lead dramas and fantasies, and the villains behave differently. In female-lead romance, the main villain usually lives close: a sister, a stepmother, an ex, a friend, and she lasts. Caroline turns up in more than half of Signed & Bound's first 200 episodes. In male-lead drama and fantasy, villains usually come in a ladder, and small rivals fall fast so the listener gets a win every few episodes.",
+   "bgm": "Two musical motifs, one per side",
+   "sfx": [
+    "Timeline tick",
+    "Rung clank"
+   ],
+   "visual": {
+    "description": "Near-black background, crimson and cream type, comic-panel framing. Split screen. Left: a single villain figure staying beside the lead across a long timeline bar. Right: a ladder with rungs, small rivals falling off the lower rungs while a big shadow waits on top.",
+    "on_screen_text": "Female-lead: stays close | Male-lead: a ladder",
+    "layout": "Split screen 50/50"
+   },
+   "transition_out": "Wipe up",
+   "source_refs": [
+    "S4.P1",
+    "S4.P2",
+    "S4.P3",
+    "S4.P4",
+    "IS3"
+   ],
+   "claims": [
+    {
+     "text": "In female-lead romance, the main villain usually lives close: a sister, a stepmother, an ex, a friend.",
+     "refs": [
+      "S4.P2"
+     ],
+     "support": "paraphrase"
+    },
+    {
+     "text": "Caroline turns up in more than half of Signed & Bound's first 200 episodes",
+     "refs": [
+      "S4.P2"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Small rivals fall fast so the listener gets a win every few episodes",
+     "refs": [
+      "S4.P3"
+     ],
+     "support": "verbatim"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The smiling enemy",
+   "start_sec": 138,
+   "duration_sec": 28,
+   "voiceover": "Then there's the villain who smiles. The smiling enemy attacks by defending. Caroline says, \"Dad, don't say that. There must be some kind of misunderstanding.\" That line reminds everyone there's something to misunderstand. When Hazel calls her out, it's Hazel who looks cruel. Every kind word she says makes the lead look worse.",
+   "bgm": "Sweet melody over a sour bass note",
+   "sfx": [
+    "Wedding-hall murmur",
+    "Quick flicker sting"
+   ],
+   "visual": {
+    "description": "Near-black background, crimson and cream type, comic-panel framing. A wedding hall panel: Caroline in the foreground with a soft smile, a one-frame flicker to a cold expression, then back. Guests gasp. Hazel in the background with a red outline.",
+    "on_screen_text": "Signed & Bound, Episode 1",
+    "layout": "Foreground / background staging"
+   },
+   "transition_out": "Match cut to a closed door",
+   "source_refs": [
+    "S6.P1",
+    "S6.E2",
+    "S6.P3"
+   ],
+   "claims": [
+    {
+     "text": "Dad, don't say that. There must be some kind of misunderstanding.",
+     "refs": [
+      "S6.E2"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "The smiling enemy attacks by defending.",
+     "refs": [
+      "S6.P3"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "every kind word she says makes the lead look worse",
+     "refs": [
+      "S6.P3"
+     ],
+     "support": "verbatim"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "The villain who thinks she's right",
+   "start_sec": 166,
+   "duration_sec": 24,
+   "voiceover": "Then there's the villain who thinks she's right. Kate is about to bury the wedding dress Alessandra kept from her mother, and she thinks it's a kindness. A villain who's sure she's right is more frightening than one who knows she's cruel, because nothing anyone says will stop her.",
+   "bgm": "Calm music with a slightly wrong chord",
+   "sfx": [
+    "Shovel in soil",
+    "Wind"
+   ],
+   "visual": {
+    "description": "Near-black background, crimson and cream type, comic-panel framing. A garden at dusk: a figure with a shovel, a folded wedding dress, a thought bubble reading 'doing her a favor'. The bubble's edges turn jagged.",
+    "on_screen_text": "The Duke's Masked Bride, Episode 18",
+    "layout": "Single wide panel with thought bubble"
+   },
+   "transition_out": "Fade through black",
+   "source_refs": [
+    "S7.P1",
+    "S7.E2",
+    "S7.P3"
+   ],
+   "claims": [
+    {
+     "text": "A villain who's sure she's right is more frightening than one who knows she's cruel, because nothing anyone says will stop her.",
+     "refs": [
+      "S7.P3"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "She's about to bury the wedding dress Alessandra kept from her mother, and she thinks it's a kindness.",
+     "refs": [
+      "S7.P3"
+     ],
+     "support": "paraphrase"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Mistakes to avoid",
+   "start_sec": 190,
+   "duration_sec": 20,
+   "voiceover": "Most weak villains fail in the same few ways: evil with no reason, too stupid to be a threat, the same trick every time, the disappearing villain, payback with no witnesses, and the backstory dump. Evil is never a reason. Give every villain one the listener can understand.",
+   "bgm": "Groove quickens",
+   "sfx": [
+    "Stamp per card"
+   ],
+   "visual": {
+    "description": "Near-black background, crimson and cream type, comic-panel framing. Six crossed-out cards in a quick rhythm; the last frame has the word EVIL in a red circle with a strike-through and the words 'give them a reason'.",
+    "on_screen_text": "Evil with no reason | Too stupid | Same trick | Disappearing | No witnesses | Backstory dump",
+    "layout": "Card stack"
+   },
+   "transition_out": "Cards sweep off",
+   "source_refs": [
+    "S11.L1",
+    "S11.L2",
+    "S11.L3",
+    "S11.L4",
+    "S11.L5",
+    "S11.L6",
+    "IS5"
+   ],
+   "claims": [
+    {
+     "text": "Evil with no reason.",
+     "refs": [
+      "S11.L1"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Too stupid to be a threat.",
+     "refs": [
+      "S11.L2"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "The same trick every time.",
+     "refs": [
+      "S11.L3"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "The disappearing villain.",
+     "refs": [
+      "S11.L4"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Payback with no witnesses.",
+     "refs": [
+      "S11.L5"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "The backstory dump.",
+     "refs": [
+      "S11.L6"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Evil is never a reason. Give every villain one the listener can understand.",
+     "refs": [
+      "IS5"
+     ],
+     "support": "paraphrase"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Try it",
+   "start_sec": 210,
+   "duration_sec": 16,
+   "voiceover": "Remember Ms. Gray? She was there to be paid back where everyone could see it. Now try it on your next villain. Write one line that says what they want, and three lines that tell the story from their side.",
+   "bgm": "Music resolves",
+   "sfx": [
+    "Typewriter keys",
+    "Final chime"
+   ],
+   "visual": {
+    "description": "Near-black background, crimson and cream type, comic-panel framing. A blank notepad. One line types in, then three more under it. The last line reads in cream type.",
+    "on_screen_text": "One line: what they want. Three lines: their side.",
+    "layout": "Notepad center"
+   },
+   "transition_out": "Fade to black",
+   "source_refs": [
+    "S11.P7"
+   ],
+   "claims": [
+    {
+     "text": "Try it on your next villain.",
+     "refs": [
+      "S11.P7"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Write one line that says what they want, and three lines that tell the story from their side.",
+     "refs": [
+      "S11.P7"
+     ],
+     "support": "verbatim"
+    },
+    {
+     "text": "Remember Ms. Gray? She was there to be paid back where everyone could see it.",
+     "refs": [
+      "S1.P4",
+      "IS2"
+     ],
+     "support": "inference"
+    }
+   ]
+  }
+ ],
+ "flags": [
+  {
+   "type": "omitted",
+   "note": "Four of the six villain types in the article (the bully with a bully, the world that says no, the ex with excuses, and the snob as its own type) are not covered. The snob appears through the opening example.",
+   "refs": [
+    "S5.P1",
+    "S8.P1",
+    "S9.P1",
+    "S10.P1"
+   ]
+  },
+  {
+   "type": "omitted",
+   "note": "Detail of the ladder examples (Rise of the Beastmaster, Jasper, Lydia, Niall, Albie) and the episode counts for Kate and Sophia were left out for time.",
+   "refs": [
+    "S4.P2",
+    "S4.P3"
+   ]
+  },
+  {
+   "type": "omitted",
+   "note": "The Duke's Masked Bride example (S7.E2) contains a dead kitten. The video leaves it out and uses only the wedding-dress detail. A human may want to decide whether to show this at all.",
+   "refs": [
+    "S7.P1",
+    "S7.E2"
+   ]
+  },
+  {
+   "type": "uncertain",
+   "note": "The article calls the Kevin example 'Insta Empire, Episode 53' while the same section says Ms. Gray is in the story for one episode. The video does not state which episode numbers Bradley or Ms. Gray appear in.",
+   "refs": [
+    "S1.E2",
+    "S4.P3"
+   ]
+  },
+  {
+   "type": "visual_license",
+   "note": "Characters are drawn as simple generic silhouettes. No official artwork or covers from the named shows are used.",
+   "refs": [
+    "S1.P1"
+   ]
+  },
+  {
+   "type": "uncertain",
+   "note": "The closing callback to Ms. Gray applies the article's 'small villain exists to be paid back' line to her. The article does not name her as that example in so many words.",
+   "refs": [
+    "S1.P4",
+    "IS2"
+   ]
+  },
+  {
+   "type": "uncertain",
+   "note": "Scene 8 says 'Most weak villains fail in the same few ways'. The article lists these six as 'Mistakes to avoid' and says nothing about how common they are, so 'most' is the script's wording, not the article's. The recorded narration already says it; a re-record would change 'Most weak villains fail in' to 'Avoid six mistakes'.",
+   "refs": [
+    "S8"
+   ]
+  }
+ ]
 }

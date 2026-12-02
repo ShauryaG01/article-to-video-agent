@@ -53,6 +53,7 @@ Extract (code) → growth brief (model, code-checked) → screenplay (model) →
 | Automatic checks on 5 screenplays | 0 errors and 0 warnings on all 5 (checks.json). The repair round was not exercised, because these were authored in-session and fixed by hand against the checker. Rejects numbers and quotes not in the article, unknown citations, unflagged inference, runtime outside 180 to 240 s, voiceover too long for its scene at 150 wpm, uncovered "In short" bullets |
 | Grounding score per spoken sentence (`docs/EVAL.md`) | Mean 0.90 to 0.99; every claim at least 0.8 on all 5. Sentences under 0.6 are transitions and callbacks, surfaced for a reviewer. A negative test shows a drifted sentence is flagged |
 | Narration against script (new): TTS audio transcribed with Whisper and matched word by word | Gold 91 to 100% by scene, Hooks 92 to 100%, Villains 95 to 100%, Grow 95 to 100%, Sherpa5 90 to 100% |
+| Independent re-read of every sentence (new, `docs/REVIEW.md`) | 0 wrong numbers, 0 fake quotes, 0 meaning flips; 2 soft wording issues and 1 chart label found and flagged or fixed |
 | Cut flicker (new) | Frame-by-frame brightness over the full Grow video. The earlier cut had a spike or dip at every cut; the current cut has none |
 | Frames inspected | Contact strips per deck in the delivery; frames around cuts viewed directly |
 
@@ -60,7 +61,7 @@ On the narration row: the unmatched words I listed for the lowest scenes are mos
 
 ## 6. Where this breaks (so you do not have to find it)
 
-- **Subtle paraphrase.** Checks catch invented numbers, fake quotes and bad citations. Grounding is word overlap, so a fluent sentence that flips the meaning can pass. The claim table in each screenplay lets a reviewer check fast, but a human still has to. Next step: a second model verifies each claim against its cited block.
+- **Subtle paraphrase.** Checks catch invented numbers, fake quotes and bad citations. Grounding is word overlap, so a fluent sentence that flips the meaning can pass. To test that, I re-read every spoken sentence in all five scripts against the article, looking for flipped meaning, added or dropped quantifiers, and unflagged inference (`docs/REVIEW.md`). Result: 0 wrong numbers, 0 fake quotes, 0 meaning flips. It found 2 wording issues that said more or less than the article (a "most" with no source in the Villains script, and a Gold list of editor standards that dropped one item while calling it "the standards"), plus a chart bar labelled "Ep 10+" where the article says "at least 97". All three are now flagged or fixed in the repo. That pass was by the same assistant that wrote the scripts, with the opposite brief, so a different model or a human is still the stronger check.
 - **No live model run.** There was no API key. The five screenplays and storyboards were written by Claude in-session through the same prompts and schema, then run through the repo's checks. The live path, including repair, is covered by a stubbed test only. Error rates against a real provider are unmeasured.
 - **Reference style is half measured.** YouTube's bot check blocked yt-dlp, so cut rate is not measured. Four TED-Ed transcripts were measured (about 143 wpm, 16-word sentences, 3.2 questions per video). Shot length is a design default.
 - **Images.** Only the Gold article has images, so only Gold has real screenshots (7 shots); they are Pocket FM's own, fine for this application, not for public redistribution. One public-domain Wikimedia photo (stopwatch) is used on three shots. The rest is code-drawn. Pexels needs a key.
@@ -82,7 +83,7 @@ On the narration row: the unmatched words I listed for the lowest scenes are mos
 ## 8. Not done, in order of value
 
 1. Run the agent against a live model on all Sherpa modules and compare error rates.
-2. Add a semantic faithfulness check (second model verifies each claim against its cited block).
+2. Add an automated semantic faithfulness check (a second model verifies each claim against its cited block), so the re-read I did by hand runs on every article.
 3. Measure real retention on two hook variants of one video.
 4. Listen to every narration clip; pull brand font, palette and logo.
 
