@@ -1,0 +1,27 @@
+name: Reference video measurement
+on:
+  workflow_dispatch:
+  push:
+    branches: [creative-v2]
+    paths:
+      - '.github/workflows/reference-analysis.yml'
+      - 'reference/frame_analysis_v2.py'
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install yt-dlp
+      - run: python reference/frame_analysis_v2.py --output reference-results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reference-metrics
+          path: reference-results

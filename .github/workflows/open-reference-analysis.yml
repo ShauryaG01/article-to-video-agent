@@ -1,0 +1,26 @@
+name: Open reference audiovisual study
+on:
+  workflow_dispatch:
+  push:
+    branches: [creative-v2]
+    paths:
+      - '.github/workflows/open-reference-analysis.yml'
+      - 'reference/open_reference_study.py'
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+          python -m pip install Pillow
+      - run: python reference/open_reference_study.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: open-reference-metrics
+          path: reference-results-open

@@ -1,0 +1,28 @@
+name: Sherpa V2 verification
+on:
+  push:
+    branches: [creative-v2]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python -m sherpa2video.creative_v2 --samples v2/samples.json --out v2/generated
+      - name: Prepare review materials
+        run: |
+          mkdir -p v2/generated/_review
+          cp v2/CREATIVE_PLAYBOOK.md v2/external_source_review.json v2/holdout_repaired.json v2/holdout_review.md v2/generated/_review/
+          cp -r samples/how-to-apply-for-a-gold-contract/assets v2/generated/_review/gold-source-screenshots
+          cp v2/holdout_live_service_output.md v2/generated/_review/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v2-generated
+          path: v2/generated

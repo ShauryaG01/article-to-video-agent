@@ -1,0 +1,1412 @@
+{
+  "write-an-opening-that-hooks": {
+    "title": "Make them need the next line",
+    "format": "audio_demonstration",
+    "outcome": "Time the first 130 words; identify the unresolved question and revise if nothing changes.",
+    "scenes": [
+      {
+        "n": 1,
+        "start_sec": 0,
+        "duration_sec": 22,
+        "voiceover": "Sophia has been married to Victor for three years, and he has never touched her. Tomorrow she'll let him go back to the woman he really loves. Tonight, she asks for one thing. Stop there. What do you want to know next?",
+        "refs": [
+          "S1.P1",
+          "S1.P3"
+        ],
+        "bgm": "Intimate sustained pad; cut to silence at stop",
+        "sfx": "Soft clock tick, then silence",
+        "visuals": [
+          {
+            "kind": "quote",
+            "heading": "Her Secret Twins · Episode 1",
+            "labels": [
+              "Tomorrow she'll let him go",
+              "Tonight, she asks for one thing."
+            ],
+            "motion": "Reveal the two clauses separately; hold the final question",
+            "at_sec": 0
+          },
+          {
+            "kind": "reveal",
+            "heading": "What happens tonight?",
+            "labels": [
+              "A deadline",
+              "An unanswered question"
+            ],
+            "motion": "Dim everything except the unresolved question",
+            "at_sec": 11
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "start_sec": 22,
+        "duration_sec": 27,
+        "voiceover": "You already know who Sophia is, what she wants and what is in her way. Her marriage ends tomorrow. Notice how the title, Her Secret Twins, makes that moment a promise rather than just a sad conversation. An audio listener cannot flip ahead. Your opening has to do the work of a cover and blurb.",
+        "refs": [
+          "S1.P3",
+          "S2.P2"
+        ],
+        "bgm": "Coach voice, no music under analysis",
+        "sfx": "Light marker strokes",
+        "visuals": [
+          {
+            "kind": "annotate",
+            "heading": "Why it works",
+            "labels": [
+              "Sophia → lead",
+              "Marriage ends tomorrow → change",
+              "One night → question"
+            ],
+            "motion": "Underline one detail at a time",
+            "at_sec": 0
+          },
+          {
+            "kind": "compare",
+            "heading": "A book versus audio",
+            "labels": [
+              "Book: cover and blurb",
+              "Audio: opening lines"
+            ],
+            "motion": "Fold the book into a play button",
+            "at_sec": 13.5
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "start_sec": 49,
+        "duration_sec": 30,
+        "voiceover": "Your first minute is roughly your first 130 words. That is your opening test. Start where something changes, or just before it. Put your lead in the first lines so the listener has a voice to follow. Make a promise that matches the title. Leave one specific question unresolved. Then read it aloud with a timer.",
+        "refs": [
+          "S2.P1",
+          "S3.L1",
+          "S3.L2",
+          "S3.L3",
+          "S3.L4",
+          "S3.L5"
+        ],
+        "bgm": "Quiet rhythmic pulse",
+        "sfx": "Single tick at each signal",
+        "visuals": [
+          {
+            "kind": "timer",
+            "heading": "The first minute",
+            "labels": [
+              "130 words",
+              "1:00"
+            ],
+            "motion": "Sweep the timer as a script scrolls",
+            "at_sec": 0
+          },
+          {
+            "kind": "sequence",
+            "heading": "Build the opening",
+            "labels": [
+              "Change",
+              "Lead",
+              "Promise",
+              "Question",
+              "Read aloud"
+            ],
+            "motion": "Light each beat in sequence",
+            "at_sec": 15
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "start_sec": 79,
+        "duration_sec": 29,
+        "voiceover": "Listen to another opening: “They said the Dragon King burned his brides alive. I never thought I'd become one of them.” Two sentences put a person in the path of a danger. The first tells us the threat; the second makes it personal. The question is whether she can survive it. Notice the difference between describing danger and placing your lead inside it.",
+        "refs": [
+          "S7.E2",
+          "S7.P1",
+          "S7.P3",
+          "S7.P4"
+        ],
+        "bgm": "Low dramatic tone for quotation; dry coach after",
+        "sfx": "Subtle lock sound, then silence",
+        "visuals": [
+          {
+            "kind": "quote",
+            "heading": "Danger becomes personal",
+            "labels": [
+              "They said the Dragon King burned his brides alive.",
+              "I never thought I'd become one of them."
+            ],
+            "motion": "Reveal first line, then illuminate second",
+            "at_sec": 0
+          },
+          {
+            "kind": "annotate",
+            "heading": "Two jobs",
+            "labels": [
+              "Threat → personal stakes",
+              "Open question → can she survive?"
+            ],
+            "motion": "Connect the lines into a single unresolved thread",
+            "at_sec": 14.5
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "start_sec": 108,
+        "duration_sec": 29,
+        "voiceover": "Not every opening needs the same kind of danger. A goodbye can create a deadline. A ceremony can set the rules of a world while the clock runs. A joke can carry the premise. The lead's lowest moment can show the exact wound the story will heal. Choose the opening that makes your particular title and story promise believable.",
+        "refs": [
+          "S4.P1",
+          "S5.P1",
+          "S8.P1",
+          "S9.P1",
+          "S3.L3"
+        ],
+        "bgm": "Light restrained rhythm",
+        "sfx": "Small tonal changes between approaches",
+        "visuals": [
+          {
+            "kind": "sequence",
+            "heading": "Different doors into a story",
+            "labels": [
+              "Goodbye",
+              "Decisive day",
+              "Joke",
+              "Lowest moment"
+            ],
+            "motion": "Open one door at a time",
+            "at_sec": 0
+          },
+          {
+            "kind": "reveal",
+            "heading": "The same job",
+            "labels": [
+              "A promise that fits the title"
+            ],
+            "motion": "Converge paths on the same question",
+            "at_sec": 14.5
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "start_sec": 137,
+        "duration_sec": 30,
+        "voiceover": "Now look at your own opening. Does it begin with someone waking up? With weather? With family history before anyone speaks? These are warning signs when they delay the moment the listener should care. Introduce fewer names. Let the listener follow your lead, then add context when it matters. If your title promises a secret billionaire, the first minute should give a taste of that promise.",
+        "refs": [
+          "S10.L1",
+          "S10.L2",
+          "S10.L3",
+          "S10.L4",
+          "S10.L5"
+        ],
+        "bgm": "Dry coaching voice, light bed",
+        "sfx": "Paper edit, pencil strike",
+        "visuals": [
+          {
+            "kind": "compare",
+            "heading": "What to move later",
+            "labels": [
+              "Weather • backstory • waking up",
+              "Lead • change • promise"
+            ],
+            "motion": "Move context below the opening rather than deleting it",
+            "at_sec": 0
+          },
+          {
+            "kind": "checklist",
+            "heading": "Opening diagnostic",
+            "labels": [
+              "One person to follow",
+              "Title promise",
+              "Something changes"
+            ],
+            "motion": "Check only the criteria, not a fabricated script",
+            "at_sec": 15
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "start_sec": 167,
+        "duration_sec": 25,
+        "voiceover": "Your turn. Open your first episode. Read the first 130 words aloud and time them on your phone. When the minute ends, write down the question a listener would want answered. If nothing has happened yet, try starting later in the timeline. Read again. Does your opening now make you want the next line?",
+        "refs": [
+          "S3.L5",
+          "S10.P6",
+          "IS5"
+        ],
+        "bgm": "Resolve gently; leave room for action",
+        "sfx": "Timer bell, silence for exercise",
+        "visuals": [
+          {
+            "kind": "timer",
+            "heading": "Try it now",
+            "labels": [
+              "Read 130 words aloud",
+              "Stop at one minute"
+            ],
+            "motion": "Countdown motif; do not simulate a full minute",
+            "at_sec": 0
+          },
+          {
+            "kind": "reveal",
+            "heading": "What does the listener want to know?",
+            "labels": [
+              "Write the question",
+              "Revise and read again"
+            ],
+            "motion": "Hold final exercise without extra motion",
+            "at_sec": 12.5
+          }
+        ]
+      }
+    ],
+    "flags": [
+      "Opening is the article author's synopsis, not a verbatim performance of the original show; do not label it as a show recording.",
+      "Creative prompts and visual symbols are illustrative; no licensed show footage. Omit detailed danger-first and other full examples; the linked article remains available."
+    ],
+    "assessment": {
+      "question": "What should the listener know or want after the first minute?",
+      "answer": "A lead, a change, a promise matching the title and one unresolved question.",
+      "transfer": "Read and time the first 130 words of your own episode."
+    },
+    "provenance": "Editorially authored V2 reference samples; not outputs from a live API run."
+  },
+  "villains-and-rivals-listeners-love-to-hate": {
+    "title": "Make the listener wait for payback",
+    "format": "character_case",
+    "outcome": "Write one line for a villain's motive and three lines from their point of view.",
+    "scenes": [
+      {
+        "n": 1,
+        "start_sec": 0,
+        "duration_sec": 25,
+        "voiceover": "Kevin walks into his bank, dressed like an ordinary man. Ms. Gray blocks his path to the VIP windows because of his clothes. But there is something she doesn't know. Kevin is secretly the richest man in Chicago. You know it. She doesn't. What are you waiting to see?",
+        "refs": [
+          "S1.P1",
+          "S1.E2",
+          "S1.P4"
+        ],
+        "bgm": "Tense minimal drama",
+        "sfx": "Footsteps, pause",
+        "visuals": [
+          {
+            "kind": "reveal",
+            "heading": "The bank",
+            "labels": [
+              "Kevin",
+              "Ms. Gray",
+              "VIP windows"
+            ],
+            "motion": "Place the characters on opposite sides of a barrier",
+            "at_sec": 0
+          },
+          {
+            "kind": "compare",
+            "heading": "The knowledge gap",
+            "labels": [
+              "Listener: knows Kevin's status",
+              "Ms. Gray: judges his clothes"
+            ],
+            "motion": "Reveal status only in listener lane",
+            "at_sec": 12.5
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "start_sec": 25,
+        "duration_sec": 28,
+        "voiceover": "Kevin's black card changes everything. The branch manager recognizes it, and Ms. Gray ends up carrying two million dollars in cash. The insult and the payoff land in the same episode. The bank customers were watching. That is what makes the small villain work: the listener can see what she wants, see through her judgment and anticipate payback.",
+        "refs": [
+          "S1.P3",
+          "S1.P4",
+          "S2.L2",
+          "S2.L3",
+          "S2.L4"
+        ],
+        "bgm": "Release tension on reveal",
+        "sfx": "Card tap, soft reveal",
+        "visuals": [
+          {
+            "kind": "sequence",
+            "heading": "Insult → reveal → payback",
+            "labels": [
+              "Blocked",
+              "Black card",
+              "Public reversal"
+            ],
+            "motion": "Move the barrier away only after reveal",
+            "at_sec": 0
+          },
+          {
+            "kind": "annotate",
+            "heading": "Why we stay",
+            "labels": [
+              "Motive",
+              "Knowledge gap",
+              "Payback"
+            ],
+            "motion": "Connect each label to the corresponding event",
+            "at_sec": 14
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "start_sec": 53,
+        "duration_sec": 29,
+        "voiceover": "A villain stands between your lead and what they want, on purpose. A rival wants the same thing as your lead. Before writing either, ask what they want and why. What does losing look like, and will they stop? When did it start? Why do they keep going when the lead ruins their plan? The answers should connect.",
+        "refs": [
+          "S2.P1",
+          "S3.L1",
+          "S3.L2",
+          "S3.L3",
+          "S3.L4"
+        ],
+        "bgm": "Coach, low neutral bed",
+        "sfx": "Pencil marks",
+        "visuals": [
+          {
+            "kind": "diagram",
+            "heading": "Conflict",
+            "labels": [
+              "Lead → goal",
+              "Villain → obstruction",
+              "Rival → same goal"
+            ],
+            "motion": "Move competing paths toward the goal",
+            "at_sec": 0
+          },
+          {
+            "kind": "checklist",
+            "heading": "Four questions",
+            "labels": [
+              "Want and why?",
+              "Will they stop?",
+              "When did it start?",
+              "Why keep going?"
+            ],
+            "motion": "Reveal prompts as a worksheet",
+            "at_sec": 14.5
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "start_sec": 82,
+        "duration_sec": 29,
+        "voiceover": "Now listen to Caroline: “Dad, don't say that. There must be some kind of misunderstanding.” She sounds helpful. But the line reminds everyone there is something to misunderstand. Hazel sees through her; the listener sees through her. Others may not. The smiling enemy is interesting because the surface meaning and the actual effect point in opposite directions.",
+        "refs": [
+          "S6.E2",
+          "S6.P3"
+        ],
+        "bgm": "Soft polite delivery then dry explanation",
+        "sfx": "Brief room ambience",
+        "visuals": [
+          {
+            "kind": "quote",
+            "heading": "What Caroline says",
+            "labels": [
+              "Dad, don't say that.",
+              "There must be some kind of misunderstanding."
+            ],
+            "motion": "Show line in speech bubble",
+            "at_sec": 0
+          },
+          {
+            "kind": "compare",
+            "heading": "What her words do",
+            "labels": [
+              "Sounds like defense",
+              "Keeps the accusation alive"
+            ],
+            "motion": "Flip the bubble to reveal subtext",
+            "at_sec": 14.5
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "start_sec": 111,
+        "duration_sec": 30,
+        "voiceover": "Kate believes Alessandra is taking what belongs to her. She thinks burying the wedding dress is doing her a favor. Her own explanation is part of what makes her threatening. Try telling your story from your villain's side. In that version, they should see themselves as the hero. Evil is not a motive; give the listener a reason they can understand.",
+        "refs": [
+          "S7.P1",
+          "S7.P3",
+          "S3.P5",
+          "S11.L1"
+        ],
+        "bgm": "Uneasy reflective tone",
+        "sfx": "Soft page turn",
+        "visuals": [
+          {
+            "kind": "compare",
+            "heading": "One event, two perspectives",
+            "labels": [
+              "Kate: thinks she is right",
+              "Alessandra: her dress is threatened"
+            ],
+            "motion": "Rotate perspective, retain same object",
+            "at_sec": 0
+          },
+          {
+            "kind": "reveal",
+            "heading": "Motive is not approval",
+            "labels": [
+              "Understand the reason"
+            ],
+            "motion": "Isolate reason without endorsing harm",
+            "at_sec": 15
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "start_sec": 141,
+        "duration_sec": 29,
+        "voiceover": "The article describes different patterns, not rules. Female-lead romances often keep one villain close, fighting with reputation and family. Male-lead dramas and fantasies often build a ladder of opponents. Pick the pattern deliberately. Avoid repeating the same trick, making the villain too weak, disappearing for long stretches or hiding the payback from the people who should see it.",
+        "refs": [
+          "S4.P2",
+          "S4.P3",
+          "S4.P4",
+          "S11.L2",
+          "S11.L3",
+          "S11.L4",
+          "S11.L5"
+        ],
+        "bgm": "Light analytical bed",
+        "sfx": "Minimal transition",
+        "visuals": [
+          {
+            "kind": "compare",
+            "heading": "Two patterns, not rules",
+            "labels": [
+              "Close, recurring antagonist",
+              "Ladder of opponents"
+            ],
+            "motion": "Contrast circular orbit and ascending steps",
+            "at_sec": 0
+          },
+          {
+            "kind": "checklist",
+            "heading": "Keep conflict credible",
+            "labels": [
+              "Escalate",
+              "Stay present",
+              "Deliver public payback"
+            ],
+            "motion": "Reveal one reminder at a time",
+            "at_sec": 14.5
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "start_sec": 170,
+        "duration_sec": 26,
+        "voiceover": "Return to the bank. Ms. Gray made a judgment in public, and the story paid it back. Now open your own villain notes. Write one line saying what the villain wants. Then write three lines telling the story from their side. Can you explain why they keep going, even when your lead wins? Keep that answer beside your next scene.",
+        "refs": [
+          "S1.P4",
+          "S11.P7",
+          "S3.L4"
+        ],
+        "bgm": "Warm resolution",
+        "sfx": "Pen on paper",
+        "visuals": [
+          {
+            "kind": "reveal",
+            "heading": "Back to the bank",
+            "labels": [
+              "Insult",
+              "Reveal",
+              "Payback"
+            ],
+            "motion": "Replay the three visual beats quickly",
+            "at_sec": 0
+          },
+          {
+            "kind": "checklist",
+            "heading": "Write your villain",
+            "labels": [
+              "One line: what they want",
+              "Three lines: their side"
+            ],
+            "motion": "Hold worksheet",
+            "at_sec": 13
+          }
+        ]
+      }
+    ],
+    "flags": [
+      "Omit full bully, institutional villain and ex examples; link to the article. Character illustrations are original schematic recreations, not show footage."
+    ],
+    "assessment": {
+      "question": "Why is Caroline's apparent defense effective?",
+      "answer": "It hides her intent from others while the listener sees through it.",
+      "transfer": "Write motive and perspective for your own villain."
+    },
+    "provenance": "Editorially authored V2 reference samples; not outputs from a live API run."
+  },
+  "how-listeners-find-your-story": {
+    "title": "How your story earns its next audience",
+    "format": "system_simulation",
+    "outcome": "Check whether title, cover, description and genre promise what the first episodes deliver.",
+    "scenes": [
+      {
+        "n": 1,
+        "start_sec": 0,
+        "duration_sec": 25,
+        "voiceover": "Imagine you've published a romance. Pocket FM doesn't show it to everyone at once. It first chooses listeners likely to enjoy it and watches what they do. Now imagine that a fantasy fan sees the same contract-marriage story. They may leave because it is not the story they expected. The problem can be the match, not the story.",
+        "refs": [
+          "S1.P2",
+          "S2.L2",
+          "S2.L3",
+          "S2.L4",
+          "S3.P6"
+        ],
+        "bgm": "Curious pulse",
+        "sfx": "Play sound, then stop",
+        "visuals": [
+          {
+            "kind": "compare",
+            "heading": "Same story, different listeners",
+            "labels": [
+              "Romance audience",
+              "Fantasy audience"
+            ],
+            "motion": "Send the same story card into two lanes; no numerical results",
+            "at_sec": 0
+          },
+          {
+            "kind": "diagram",
+            "heading": "Why matching matters",
+            "labels": [
+              "Expectation",
+              "Listening behavior",
+              "Next audience"
+            ],
+            "motion": "Connect behavior to discovery",
+            "at_sec": 12.5
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "start_sec": 25,
+        "duration_sec": 32,
+        "voiceover": "Here's the loop. The system reads the information you've provided and the story itself, identifies likely listeners and shows the series to a small group. Once at least 30 to 40 people have started listening, it watches whether they continue. If they keep going, the circle can widen: 100, then 300, then 1,000, and so on. The process repeats.",
+        "refs": [
+          "S2.P1",
+          "S2.L2",
+          "S2.L3",
+          "S2.L4",
+          "S2.L5",
+          "S2.L6",
+          "S2.L7",
+          "S2.P8"
+        ],
+        "bgm": "Steady kinetic pulse",
+        "sfx": "Soft tone at each widening",
+        "visuals": [
+          {
+            "kind": "diagram",
+            "heading": "The discovery loop",
+            "labels": [
+              "Identify",
+              "Match",
+              "Observe",
+              "Widen if listeners continue"
+            ],
+            "motion": "Animate an arrow through the loop",
+            "at_sec": 0
+          },
+          {
+            "kind": "sequence",
+            "heading": "Illustrative expansion from article",
+            "labels": [
+              "30–40",
+              "100",
+              "300",
+              "1,000"
+            ],
+            "motion": "Expand concentric audience rings; label conditional not guaranteed",
+            "at_sec": 16
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "start_sec": 57,
+        "duration_sec": 28,
+        "voiceover": "You help decide the match before a listener presses play. Choose a genre your early episodes deliver. Your title should signal genre. Your description says who wants what and what stands in the way; the first cover is built from it. The cover communicates genre at phone size. A larger genre is not necessarily a better fit.",
+        "refs": [
+          "S3.L2",
+          "S3.L3",
+          "S3.L4",
+          "S3.L5",
+          "S3.P6"
+        ],
+        "bgm": "Quiet coach",
+        "sfx": "Soft card clicks",
+        "visuals": [
+          {
+            "kind": "checklist",
+            "heading": "Four matching signals",
+            "labels": [
+              "Genre",
+              "Title",
+              "Description",
+              "Cover"
+            ],
+            "motion": "Assemble metadata around the story",
+            "at_sec": 0
+          },
+          {
+            "kind": "compare",
+            "heading": "Right fit versus bigger category",
+            "labels": [
+              "Promise matches opening",
+              "Promise mismatches opening"
+            ],
+            "motion": "Show alignment and misalignment without invented metrics",
+            "at_sec": 14
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "start_sec": 85,
+        "duration_sec": 33,
+        "voiceover": "The next question is whether listeners press play on Episode 2. In the article's examples of shows earning more than a million dollars, about 45 to 80 of every 100 Episode 1 listeners continue to Episode 2. Past Episode 10, most episodes retain at least 97 of every 100 listeners. These are reported examples, not guaranteed targets. Early episodes matter disproportionately.",
+        "refs": [
+          "S4.P1",
+          "S4.P2"
+        ],
+        "bgm": "Bed recedes for numbers",
+        "sfx": "Quiet ticks",
+        "visuals": [
+          {
+            "kind": "chart",
+            "heading": "Episode 1 → Episode 2",
+            "labels": [
+              "100 start",
+              "About 45–80 continue"
+            ],
+            "motion": "Show range band, not a single fabricated result",
+            "at_sec": 0
+          },
+          {
+            "kind": "chart",
+            "heading": "Past Episode 10",
+            "labels": [
+              "Most episodes: at least 97 of 100"
+            ],
+            "motion": "Show separate per-episode transition; do not connect as cumulative retention",
+            "at_sec": 16.5
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "start_sec": 118,
+        "duration_sec": 28,
+        "voiceover": "What can you change? End Episode 1 with something a listener needs to resolve: a question, a threat, a choice or a reveal. Deliver the story's promise quickly. If the story is revenge, the betrayal belongs in the opening episodes rather than Episode 15. Keep those first ten episodes tight. Give the people who arrived a reason to continue.",
+        "refs": [
+          "S4.L4",
+          "S4.L5",
+          "S4.L6",
+          "S7.L5"
+        ],
+        "bgm": "Forward-moving but restrained",
+        "sfx": "Page turn",
+        "visuals": [
+          {
+            "kind": "sequence",
+            "heading": "Make Episode 2 worth pressing",
+            "labels": [
+              "Question",
+              "Threat",
+              "Choice",
+              "Reveal"
+            ],
+            "motion": "Reveal cliffhanger options",
+            "at_sec": 0
+          },
+          {
+            "kind": "compare",
+            "heading": "Revenge story",
+            "labels": [
+              "Betrayal in opening episodes",
+              "Not delayed to Episode 15"
+            ],
+            "motion": "Move the event earlier on a schematic timeline",
+            "at_sec": 14
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "start_sec": 146,
+        "duration_sec": 33,
+        "voiceover": "Keep publishing: visibility depends on new episodes and listening behavior. Your first chapter goes live. At 25,000 words, the series is reviewed against content guidelines and stays visible only if it passes. At 50,000 words, the system has more story and listener evidence. You can apply for Gold if eligible. Features are not guaranteed or requestable.",
+        "refs": [
+          "S5.P1",
+          "S5.L2",
+          "S5.L3",
+          "S5.P4",
+          "S6.L1",
+          "S6.L2",
+          "S6.L3"
+        ],
+        "bgm": "Neutral explanatory bed",
+        "sfx": "Calendar click",
+        "visuals": [
+          {
+            "kind": "sequence",
+            "heading": "Visibility milestones",
+            "labels": [
+              "First chapter live",
+              "25,000: content review; pass to stay visible",
+              "50,000: audience evidence; Gold application milestone"
+            ],
+            "motion": "Show gates rather than promised outcomes",
+            "at_sec": 0
+          },
+          {
+            "kind": "reveal",
+            "heading": "Keep publishing",
+            "labels": [
+              "No guaranteed feature",
+              "You cannot request a feature"
+            ],
+            "motion": "Calendar continues while audience stays conditional",
+            "at_sec": 16.5
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "start_sec": 179,
+        "duration_sec": 25,
+        "voiceover": "Before you publish, look at your title, cover and description as a stranger would. Check your genre against the first episodes. Do all of them promise the same story? Then read the ending of Episode 1 and ask whether it makes a listener want Episode 2. Don't keep changing the title to chase a larger audience. Start with a clear promise.",
+        "refs": [
+          "S7.P6",
+          "S7.L1",
+          "S7.L2",
+          "S4.L4"
+        ],
+        "bgm": "Resolution",
+        "sfx": "Single play cue",
+        "visuals": [
+          {
+            "kind": "checklist",
+            "heading": "Your pre-publish check",
+            "labels": [
+              "Genre",
+              "Title",
+              "Cover",
+              "Description",
+              "Episode 1 ending"
+            ],
+            "motion": "Highlight alignment across the five items",
+            "at_sec": 0
+          },
+          {
+            "kind": "reveal",
+            "heading": "Same promise, right audience",
+            "labels": [
+              "Give listeners a reason to continue"
+            ],
+            "motion": "Hold final action",
+            "at_sec": 12.5
+          }
+        ]
+      }
+    ],
+    "flags": [
+      "Audience dots and conditional widening are illustrative; no invented conversion rates. Reported 45–80 and 97+ are separate transitions, not a cumulative cohort curve. Gold eligibility is detailed in the contract guide."
+    ],
+    "assessment": {
+      "question": "Why can a larger genre hurt discovery?",
+      "answer": "It can attract mismatched listeners who stop, signaling poor continuation.",
+      "transfer": "Compare metadata promises to the opening and check the Episode 1 ending."
+    },
+    "provenance": "Editorially authored V2 reference samples; not outputs from a live API run."
+  },
+  "how-to-apply-for-a-gold-contract": {
+    "title": "Ready for Gold? Check before you apply",
+    "format": "decision_walkthrough",
+    "outcome": "Check eligibility and prepare the seven required fields in your own words.",
+    "scenes": [
+      {
+        "n": 1,
+        "start_sec": 0,
+        "duration_sec": 26,
+        "voiceover": "Fifty thousand words unlocks the opportunity to apply for Gold, not a guaranteed contract. Before opening the form, check your story. Is it approved and still ongoing on Pocket FM? Does it have at least 50,000 words? Is it free of a contract with another platform? Completed stories cannot apply. Each story has three application attempts.",
+        "refs": [
+          "S5.L2",
+          "S5.L3",
+          "S5.L4",
+          "S5.P5",
+          "S23.P4"
+        ],
+        "bgm": "Clear calm voice, no celebratory bed",
+        "sfx": "Subtle check tones",
+        "visuals": [
+          {
+            "kind": "decision",
+            "heading": "Can you apply?",
+            "labels": [
+              "Approved and ongoing?",
+              "50,000+ words?",
+              "Not signed elsewhere?"
+            ],
+            "motion": "Walk each gate; failure routes to not eligible",
+            "at_sec": 0
+          },
+          {
+            "kind": "reveal",
+            "heading": "Eligibility ≠ approval",
+            "labels": [
+              "Three attempts per story"
+            ],
+            "motion": "Separate application access from editorial decision",
+            "at_sec": 13
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "start_sec": 26,
+        "duration_sec": 28,
+        "voiceover": "Editors look at what you've already published and what you write in the form. Today's standards include a strong premise in a genre listeners enjoy, retention benchmarks, steady publishing, episodes generally running eight to twelve minutes, original work that is yours to sign, and a clean author track record. These standards may change. Prepare before using an attempt.",
+        "refs": [
+          "S6.P1",
+          "S6.L2",
+          "S6.L3",
+          "S6.L4",
+          "S6.L5",
+          "S6.L6",
+          "S6.L7",
+          "S6.L8",
+          "S6.P9"
+        ],
+        "bgm": "Neutral bed",
+        "sfx": "Paper shuffle",
+        "visuals": [
+          {
+            "kind": "checklist",
+            "heading": "Editorial considerations today",
+            "labels": [
+              "Premise",
+              "Retention",
+              "Cadence",
+              "Episode length",
+              "Rights and originality",
+              "Track record"
+            ],
+            "motion": "Group rather than rush six items",
+            "at_sec": 0
+          },
+          {
+            "kind": "reveal",
+            "heading": "Prepare before submitting",
+            "labels": [
+              "Standards may change"
+            ],
+            "motion": "Keep qualifier visible",
+            "at_sec": 14
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "start_sec": 54,
+        "duration_sec": 26,
+        "voiceover": "Open your eligible story in Sherpa and select Apply for contract. The badge at the top shows which attempt this is. The form reminds you to complete it yourself and avoid AI-generated content. Think of the application as a trailer: an editor should quickly understand why listeners would love your story. Use your own words.",
+        "refs": [
+          "S16.P1",
+          "S17.P1",
+          "S7.P8",
+          "S7.P10"
+        ],
+        "bgm": "Dry voice for product demo",
+        "sfx": "Click on actual control",
+        "visuals": [
+          {
+            "kind": "ui",
+            "heading": "Open the contract card",
+            "labels": [
+              "Apply for contract"
+            ],
+            "motion": "Use verified article screenshot S8.F1; zoom on button",
+            "at_sec": 0
+          },
+          {
+            "kind": "ui",
+            "heading": "Check the attempt badge",
+            "labels": [
+              "Gold contract application",
+              "Write it yourself"
+            ],
+            "motion": "Use S8.F2; highlight badge and reminder",
+            "at_sec": 13
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "start_sec": 80,
+        "duration_sec": 33,
+        "voiceover": "All seven fields are required. Start with an email you check. In Story outline, explain who wants what, what stands in the way and what is at stake. In Main character, explain why listeners will follow your lead. In Book's wow factor, explain what makes them tap next episode. Be short and specific. These are your explanations, not generated copy.",
+        "refs": [
+          "S18.P1",
+          "S18.T2",
+          "S18.T3",
+          "S18.T4",
+          "S18.T5",
+          "S18.P9",
+          "S7.P8"
+        ],
+        "bgm": "Clean neutral voice",
+        "sfx": "Focus sound between fields",
+        "visuals": [
+          {
+            "kind": "ui",
+            "heading": "Fields: contact and story",
+            "labels": [
+              "Email",
+              "Story outline",
+              "Main character",
+              "Book's wow factor"
+            ],
+            "motion": "Crop verified form S8.F3 into legible regions",
+            "at_sec": 0
+          },
+          {
+            "kind": "checklist",
+            "heading": "What to communicate",
+            "labels": [
+              "Conflict and stakes",
+              "Lead worth following",
+              "Reason to continue"
+            ],
+            "motion": "Show questions rather than sample application text",
+            "at_sec": 16.5
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "start_sec": 113,
+        "duration_sec": 28,
+        "voiceover": "Choose your Release Frequency honestly: a cadence you can sustain. Select your Estimated length. Answer whether you have posted the story on other platforms. Check that all fields match your published story. If a required field is missing or too short, the form flags it. When you're ready, select Submit and look for Application submitted.",
+        "refs": [
+          "S18.T6",
+          "S18.T7",
+          "S18.T8",
+          "S19.P1",
+          "S20.P1"
+        ],
+        "bgm": "Neutral voice",
+        "sfx": "Click, gentle confirmation",
+        "visuals": [
+          {
+            "kind": "ui",
+            "heading": "Remaining required fields",
+            "labels": [
+              "Release Frequency",
+              "Estimated length",
+              "Have you posted it on other platforms?"
+            ],
+            "motion": "Use S8.F3; highlight sequentially",
+            "at_sec": 0
+          },
+          {
+            "kind": "ui",
+            "heading": "Verify submission",
+            "labels": [
+              "Submit",
+              "Application submitted"
+            ],
+            "motion": "Use S8.F4 confirmation; avoid fabricated UI",
+            "at_sec": 14
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "start_sec": 141,
+        "duration_sec": 32,
+        "voiceover": "Keep publishing while the team reviews your story. Reviews can take up to 15 days. You cannot send another application for the same story while one is in review. Every decision comes with an editor's note. If approved, select Sign contract to review and sign it. If not, open Review feedback and decide what to improve before you reapply.",
+        "refs": [
+          "S21.P1",
+          "S21.L2",
+          "S21.L3",
+          "S21.L4",
+          "S22.P1",
+          "S23.P1",
+          "S23.P2"
+        ],
+        "bgm": "Calm, non-promissory",
+        "sfx": "One soft transition",
+        "visuals": [
+          {
+            "kind": "ui",
+            "heading": "In review",
+            "labels": [
+              "Up to 15 days",
+              "Keep publishing",
+              "One application at a time"
+            ],
+            "motion": "Use S8.F5; hold qualifiers",
+            "at_sec": 0
+          },
+          {
+            "kind": "decision",
+            "heading": "After decision",
+            "labels": [
+              "Approved → review and sign",
+              "Declined → review feedback → revise"
+            ],
+            "motion": "Branch without implying guaranteed approval; use S8.F6 and F7",
+            "at_sec": 16
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "start_sec": 173,
+        "duration_sec": 25,
+        "voiceover": "Remember: three attempts per story. If you still have attempts left, revise and reapply when ready. If you're not eligible yet, keep working on the story and check the requirements before applying. If you are eligible, gather the seven fields and write them yourself. A word-count milestone opens the door; the editorial decision is separate.",
+        "refs": [
+          "S5.P5",
+          "S23.P3",
+          "S23.P4",
+          "S18.P1",
+          "S7.P8"
+        ],
+        "bgm": "Gentle conclusion",
+        "sfx": "None",
+        "visuals": [
+          {
+            "kind": "decision",
+            "heading": "Your next move",
+            "labels": [
+              "Not eligible → work toward requirements",
+              "Eligible → prepare application yourself"
+            ],
+            "motion": "Choose branch based on checklist",
+            "at_sec": 0
+          },
+          {
+            "kind": "reveal",
+            "heading": "Use the attempt well",
+            "labels": [
+              "Review your story and answers"
+            ],
+            "motion": "Hold action with no sales flourish",
+            "at_sec": 12.5
+          }
+        ]
+      }
+    ],
+    "flags": [
+      "Screenshots are source references, not embedded here; obtain/verify current UI before render. Field character limits omitted; article remains the detailed reference. Platinum progression omitted as not the immediate decision. Do not claim approval from eligibility.",
+      "Article has exact character limits for the fields; use the linked article or the verified form for limits. The video does not replace field-by-field documentation."
+    ],
+    "assessment": {
+      "question": "Can a completed 50,000-word story apply?",
+      "answer": "No; it must be approved and still ongoing, plus satisfy the other eligibility conditions.",
+      "transfer": "Check eligibility and draft the seven fields yourself."
+    },
+    "provenance": "Editorially authored V2 reference samples; not outputs from a live API run."
+  },
+  "sherpa-in-five-minutes": {
+    "title": "From an idea to your first draft",
+    "format": "guided_product_tour",
+    "outcome": "Start a series from one sentence, check the Storyboard and open a first draft.",
+    "scenes": [
+      {
+        "n": 1,
+        "start_sec": 0,
+        "duration_sec": 25,
+        "voiceover": "You don't need a finished plot to start in Sherpa. Home opens with a box that says “Explore a story idea with Sherpa”. You can type an idea, speak it through voice chat, or upload notes or chapters you've already written. Use the top-right language selector to choose your writing language before creating a series. Start with one rough idea.",
+        "refs": [
+          "S1.P1",
+          "S1.P2",
+          "S2.L2",
+          "S2.L3",
+          "S2.P6"
+        ],
+        "bgm": "Welcoming dry coach",
+        "sfx": "Gentle click",
+        "visuals": [
+          {
+            "kind": "ui",
+            "heading": "Home · schematic",
+            "labels": [
+              "Language selector",
+              "Explore a story idea with Sherpa"
+            ],
+            "motion": "Label as illustrative until verified capture is available",
+            "at_sec": 0
+          },
+          {
+            "kind": "reveal",
+            "heading": "Start with one line",
+            "labels": [
+              "Type",
+              "Speak",
+              "Upload notes"
+            ],
+            "motion": "Highlight input methods without inventing controls",
+            "at_sec": 12.5
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "start_sec": 25,
+        "duration_sec": 28,
+        "voiceover": "Type that idea and press Let's start, or use New series under the Series tab. When you fill in your series details, choose a title, description, genre and subgenre. The article also says to confirm that the work is yours and that it contains no sexual content unsuitable for readers under 18. The title can be up to 25 characters.",
+        "refs": [
+          "S2.L2",
+          "S5.L2",
+          "S5.L3"
+        ],
+        "bgm": "Neutral guide",
+        "sfx": "Soft selection cues",
+        "visuals": [
+          {
+            "kind": "ui",
+            "heading": "Start your series",
+            "labels": [
+              "Let's start",
+              "New series"
+            ],
+            "motion": "Schematic route only; capture actual UI before production",
+            "at_sec": 0
+          },
+          {
+            "kind": "checklist",
+            "heading": "Series details",
+            "labels": [
+              "Title ≤25 characters",
+              "Description",
+              "Genre/subgenre",
+              "Required confirmations"
+            ],
+            "motion": "Show checklist separately from mock interface",
+            "at_sec": 14
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "start_sec": 53,
+        "duration_sec": 28,
+        "voiceover": "Once the series exists, open its page. This is your overview: total words, total listeners and earnings, with Published, Drafts and Notes tabs. New episode opens a fresh draft. Sherpa supports up to three draft episodes at a time, published in order. It asks for at least 1,000 words per draft to give better suggestions.",
+        "refs": [
+          "S3.P1",
+          "S3.L2",
+          "S3.L6",
+          "S3.P7"
+        ],
+        "bgm": "Calm guide",
+        "sfx": "Click and page turn",
+        "visuals": [
+          {
+            "kind": "ui",
+            "heading": "Series page · schematic",
+            "labels": [
+              "Words / listeners / earnings",
+              "Published / Drafts / Notes",
+              "New episode"
+            ],
+            "motion": "Point to zones; do not fabricate values",
+            "at_sec": 0
+          },
+          {
+            "kind": "sequence",
+            "heading": "Draft order",
+            "labels": [
+              "Up to three drafts",
+              "Publish in order",
+              "1,000 words for better suggestions"
+            ],
+            "motion": "Reveal queue with text",
+            "at_sec": 14
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "start_sec": 81,
+        "duration_sec": 32,
+        "voiceover": "Open a draft. The editor has three areas: Sherpa chat on the left, your episode in the middle, and Storyboard, Notes and Feedback on the right. Before writing, open Storyboard. Check your lead, conflict and setting. If Sherpa has something wrong, correct it. It is the foundation for the rest of its help; clear context makes suggestions more useful.",
+        "refs": [
+          "S4.P1",
+          "S4.T2",
+          "S4.T3",
+          "S4.T4",
+          "S4.P6",
+          "S5.L4"
+        ],
+        "bgm": "Focused guide",
+        "sfx": "Subtle focus cue",
+        "visuals": [
+          {
+            "kind": "ui",
+            "heading": "Editor · three areas",
+            "labels": [
+              "Sherpa chat",
+              "Your episode",
+              "Storyboard / Notes / Feedback"
+            ],
+            "motion": "Animate focus across actual article-described positions",
+            "at_sec": 0
+          },
+          {
+            "kind": "checklist",
+            "heading": "Check Storyboard first",
+            "labels": [
+              "Lead",
+              "Conflict",
+              "Setting"
+            ],
+            "motion": "Mark items to inspect; not an invented UI state",
+            "at_sec": 16
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "start_sec": 113,
+        "duration_sec": 28,
+        "voiceover": "Now write in the middle pane. If you're stuck, use chat to help plan the opening scene. Notes hold details you want nearby, and Feedback can review structure, pacing, prose and spelling. AI can make mistakes, so read suggestions like a co-writer's draft. Version history keeps earlier versions if a revision goes wrong.",
+        "refs": [
+          "S4.T2",
+          "S4.T3",
+          "S4.T4",
+          "S4.P7",
+          "S5.L5",
+          "S7.L4"
+        ],
+        "bgm": "Steady warm bed",
+        "sfx": "Typing only briefly",
+        "visuals": [
+          {
+            "kind": "ui",
+            "heading": "Write and revise",
+            "labels": [
+              "Chat for planning",
+              "Episode for writing",
+              "Feedback for review"
+            ],
+            "motion": "Show a cursor moving between zones; schematic only",
+            "at_sec": 0
+          },
+          {
+            "kind": "reveal",
+            "heading": "You remain the writer",
+            "labels": [
+              "Review AI suggestions",
+              "Version history"
+            ],
+            "motion": "Keep human review prominent",
+            "at_sec": 14
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "start_sec": 141,
+        "duration_sec": 27,
+        "voiceover": "When you have a title, the Publish button can become available. On the series page, Track progress shows milestones toward becoming a top writer, including free coins and contract reminders. You can apply for Gold from 50,000 words if eligible. If you need help, the editor menu includes Show tutorial, How to use Sherpa, and Help & Support.",
+        "refs": [
+          "S4.P5",
+          "S3.P8",
+          "S6.L1",
+          "S6.L2",
+          "S6.L3"
+        ],
+        "bgm": "Calm voice",
+        "sfx": "Single click",
+        "visuals": [
+          {
+            "kind": "ui",
+            "heading": "Next steps and progress",
+            "labels": [
+              "Publish",
+              "Track progress"
+            ],
+            "motion": "Show separate locations, no invented reward values",
+            "at_sec": 0
+          },
+          {
+            "kind": "ui",
+            "heading": "Help in the editor",
+            "labels": [
+              "Show tutorial",
+              "How to use Sherpa",
+              "Help & Support"
+            ],
+            "motion": "Highlight menu labels as article describes",
+            "at_sec": 13.5
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "start_sec": 168,
+        "duration_sec": 25,
+        "voiceover": "Back to Home. Your first task isn't to learn every button. Type your story idea into the box in one sentence and see what Sherpa asks next. Create the series, check the Storyboard and open the first draft. If the suggestions are wrong, fix them. You're building your story, with Sherpa there to help.",
+        "refs": [
+          "S7.P5",
+          "S5.L2",
+          "S5.L4",
+          "S5.L5",
+          "S7.L4"
+        ],
+        "bgm": "Warm close",
+        "sfx": "Light resolution",
+        "visuals": [
+          {
+            "kind": "sequence",
+            "heading": "Your first session",
+            "labels": [
+              "One idea",
+              "Series",
+              "Storyboard",
+              "First draft"
+            ],
+            "motion": "Trace a single path",
+            "at_sec": 0
+          },
+          {
+            "kind": "reveal",
+            "heading": "Try it now",
+            "labels": [
+              "Type your story idea in one sentence"
+            ],
+            "motion": "Hold call to action",
+            "at_sec": 12.5
+          }
+        ]
+      }
+    ],
+    "flags": [
+      "No real UI captured for this sample: every reconstruction is explicitly schematic and needs current product-team approval. Contest, trailer and detailed coin milestones omitted; article provides them. Do not claim UI fidelity.",
+      "The detailed Storyboard arc and episode sequences are not shown; consult the article for the full editor tour."
+    ],
+    "assessment": {
+      "question": "What should you check before relying on Sherpa chat and feedback?",
+      "answer": "The Storyboard, especially lead, conflict and setting.",
+      "transfer": "Start with one sentence and open your first draft after checking Storyboard."
+    },
+    "provenance": "Editorially authored V2 reference samples; not outputs from a live API run."
+  }
+}

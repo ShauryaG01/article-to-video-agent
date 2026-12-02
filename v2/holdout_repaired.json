@@ -1,0 +1,259 @@
+{
+  "title": "Make every episode cause the next",
+  "format": "character_case",
+  "outcome": "Write a four-line outline for each of the first ten episodes; read the change column to test causality.",
+  "source_url": "https://sherpa.pocketfm.com/academy/plan-your-story/outline-your-first-10-episodes",
+  "scenes": [
+    {
+      "n": 1,
+      "start_sec": 0,
+      "duration_sec": 30,
+      "voiceover": "After her sister takes her boyfriend Jacob, Susan Drew tells a cold stranger she wants to marry him. In episode three, he tells her to come to the clerk's office when it opens. Now the story has a destination. Will he be there? Will she go? The next episodes point toward that appointment.",
+      "refs": [
+        "In short",
+        "Intro / wedding appointment"
+      ],
+      "bgm": "Tense pad; resolve into silence",
+      "sfx": "Clock tick, soft door chime",
+      "visuals": [
+        {
+          "kind": "diagram",
+          "heading": "A proposal",
+          "labels": [
+            "A proposal",
+            "An appointment"
+          ],
+          "motion": "Reveal the relationship in sequence; hold for reading",
+          "at_sec": 0
+        },
+        {
+          "kind": "compare",
+          "heading": "Will she arrive?",
+          "labels": [
+            "Will she arrive?",
+            "Will he be there?"
+          ],
+          "motion": "Reveal second state or next step; motivated cut",
+          "at_sec": 15
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "start_sec": 30,
+      "duration_sec": 30,
+      "voiceover": "Episode four gives listeners a secret: Ethan orders preparations to bankrupt Susan's family if she doesn't arrive. In episode five, her parents arrange a Storm family marriage; Susan races to the clerk's office. Listeners know the man she's running from and toward are the same man. Susan doesn't. They marry in episode six.",
+      "refs": [
+        "Two openings, mapped / 1. The big event"
+      ],
+      "bgm": "Suspense bed",
+      "sfx": "Footsteps, soft reveal",
+      "visuals": [
+        {
+          "kind": "diagram",
+          "heading": "Listener knows Ethan's threat",
+          "labels": [
+            "Listener knows Ethan's threat",
+            "Susan does not"
+          ],
+          "motion": "Reveal the relationship in sequence; hold for reading",
+          "at_sec": 0
+        },
+        {
+          "kind": "compare",
+          "heading": "Episode 5: arranged marriage → clerk's office",
+          "labels": [
+            "Listener: the same man",
+            "Susan: doesn't know",
+            "Episode 6: wedding"
+          ],
+          "motion": "Reveal second state or next step; motivated cut",
+          "at_sec": 15
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "start_sec": 60,
+      "duration_sec": 30,
+      "voiceover": "In First Legendary Beast Master, episode one gives Karl an unfamiliar mark; episode two a nature tip; episode three a message; episode four his first beast and its skills. Each episode answers a small question and opens another. A progression fantasy can use that ladder; a romance can use an event.",
+      "refs": [
+        "Two openings, mapped / 2. The ladder of small gains",
+        "Which engine is yours?"
+      ],
+      "bgm": "Light rising instrumental",
+      "sfx": "Four subtle tones",
+      "visuals": [
+        {
+          "kind": "diagram",
+          "heading": "Mark → tip → message → beast",
+          "labels": [
+            "Mark → tip → message → beast",
+            "One gain opens another question"
+          ],
+          "motion": "Reveal the relationship in sequence; hold for reading",
+          "at_sec": 0
+        },
+        {
+          "kind": "compare",
+          "heading": "Event engine",
+          "labels": [
+            "Event engine",
+            "Ladder engine"
+          ],
+          "motion": "Reveal second state or next step; motivated cut",
+          "at_sec": 15
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "start_sec": 90,
+      "duration_sec": 30,
+      "voiceover": "Before writing scenes, make a short emotional map. Write the story promise in one line. Pick the engine that fits it. Your first ten episodes each get four short lines: what your lead wants, what stands in the way, what changes by the end, and the question left open. The change is the essential line.",
+      "refs": [
+        "What a 10-episode outline is",
+        "How to outline, in five steps"
+      ],
+      "bgm": "Neutral steady pulse",
+      "sfx": "Pencil marks",
+      "visuals": [
+        {
+          "kind": "diagram",
+          "heading": "Promise → engine",
+          "labels": [
+            "Promise → engine",
+            "Four short lines"
+          ],
+          "motion": "Reveal the relationship in sequence; hold for reading",
+          "at_sec": 0
+        },
+        {
+          "kind": "compare",
+          "heading": "Goal",
+          "labels": [
+            "Goal",
+            "Obstacle",
+            "Change",
+            "Open question"
+          ],
+          "motion": "Reveal second state or next step; motivated cut",
+          "at_sec": 15
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "start_sec": 120,
+      "duration_sec": 30,
+      "voiceover": "Read only the change lines in order. Does each cause the next? If two episodes can swap without anything breaking, revise the connection. Then read only the questions; vary them if they all ask the same thing. Avoid repeating the premise or saving every answer. Track what your lead and listener know separately.",
+      "refs": [
+        "How to outline, in five steps",
+        "Mistakes to avoid"
+      ],
+      "bgm": "Minimal; leave time to think",
+      "sfx": "Paper slide",
+      "visuals": [
+        {
+          "kind": "diagram",
+          "heading": "Read the change column",
+          "labels": [
+            "Read the change column",
+            "Can two episodes swap?"
+          ],
+          "motion": "Reveal the relationship in sequence; hold for reading",
+          "at_sec": 0
+        },
+        {
+          "kind": "compare",
+          "heading": "Lead knows",
+          "labels": [
+            "Lead knows",
+            "Listener knows"
+          ],
+          "motion": "Reveal second state or next step; motivated cut",
+          "at_sec": 15
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "start_sec": 150,
+      "duration_sec": 30,
+      "voiceover": "Look back at Susan. After the wedding, the writer gives her a new problem: her project goes to Sophia. The next problem is already coming when a big event lands. For Karl, the new skill can create another opportunity. One engine should lead, even if you borrow elements of the other.",
+      "refs": [
+        "Two openings, mapped / 1. The big event",
+        "Two openings, mapped / 2. The ladder of small gains",
+        "Which engine is yours?"
+      ],
+      "bgm": "Warm evolving bed",
+      "sfx": "One soft transition",
+      "visuals": [
+        {
+          "kind": "diagram",
+          "heading": "Wedding → new problem",
+          "labels": [
+            "Wedding → new problem",
+            "A gain → next gain"
+          ],
+          "motion": "Reveal the relationship in sequence; hold for reading",
+          "at_sec": 0
+        },
+        {
+          "kind": "compare",
+          "heading": "One leading engine",
+          "labels": [
+            "One leading engine",
+            "Keep the chain moving"
+          ],
+          "motion": "Reveal second state or next step; motivated cut",
+          "at_sec": 15
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "start_sec": 180,
+      "duration_sec": 30,
+      "voiceover": "Now open your own outline. Fill the change column for episodes one to ten. Read it top to bottom. If you can swap two episodes, revise the link. Keep each episode to four lines so the outline stays easy to change. Then write the next episode with a clear reason for the listener to continue.",
+      "refs": [
+        "Mistakes to avoid",
+        "In short"
+      ],
+      "bgm": "Resolve; silence for exercise",
+      "sfx": "Pencil on paper",
+      "visuals": [
+        {
+          "kind": "diagram",
+          "heading": "Try it: changes 1–10",
+          "labels": [
+            "Try it: changes 1–10",
+            "Test the links"
+          ],
+          "motion": "Reveal the relationship in sequence; hold for reading",
+          "at_sec": 0
+        },
+        {
+          "kind": "compare",
+          "heading": "Read → test → revise",
+          "labels": [
+            "Read → test → revise",
+            "Give a reason to continue"
+          ],
+          "motion": "Reveal second state or next step; motivated cut",
+          "at_sec": 15
+        }
+      ]
+    }
+  ],
+  "flags": [
+    "No show audio or licensed artwork. Illustrative reenactment and diagrams only. Revenue claims deliberately omitted. Detailed episode tables remain in the source.",
+    "The external reviewer conflated optional compression with contradiction in some places; direct source confirmed the bankruptcy threat, repeated-premise warning, and answer-delay warning. Added the same-man reveal and episode-by-episode gain labels for greater precision."
+  ],
+  "assessment": {
+    "question": "If two episodes can swap places without changing the chain, what should you revise?",
+    "answer": "Make each change necessary to the next episode, rather than repeating the premise.",
+    "transfer": "Fill in the change column for Episodes 1 to 10 and read it in order."
+  },
+  "provenance": "Repaired editorial version of external live generation; external review findings adjudicated against the source; final human approval still pending."
+}
