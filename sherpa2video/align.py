@@ -51,3 +51,15 @@ if __name__ == "__main__":
         t, frac = align_scene(model, wav, s["voiceover"])
         json.dump(t, open(wav + ".words.json", "w"))
         print(s["n"], f"matched {frac:.0%}", flush=True)
+
+
+def mismatches(model, wav, text):
+    """Script words with no ASR counterpart (candidates for mispronunciation, number-reading differences or ASR error)."""
+    segs, _ = model.transcribe(wav, word_timestamps=True, language="en", beam_size=5)
+    asr = [norm(w.word) for s in segs for w in s.words if norm(w.word)]
+    raw = rv.raw_tokens(text); script = [norm(w) for w in raw]
+    sm = difflib.SequenceMatcher(None, script, asr, autojunk=False)
+    ok = set()
+    for i, j, n in sm.get_matching_blocks():
+        ok.update(range(i, i + n))
+    return [(raw[i], " ".join(raw[max(0, i - 2):i + 3])) for i in range(len(raw)) if i not in ok]

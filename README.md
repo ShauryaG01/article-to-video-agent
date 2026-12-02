@@ -43,3 +43,7 @@ The sample responses were authored by an LLM in-session (no API key was availabl
 
 ## HyperFrames export
 `python -m sherpa2video.hf_export <deck>` builds build/hf/<deck>/ (HTML composition, assets, mix.wav, provenance.json). Render with `npx hyperframes render build/hf/<deck> out.mp4 -f 24 -q draft`, in chunks with `--start/--end` for long decks.
+
+## Narration check and alignment
+`python -m sherpa2video.align samples/<slug>/screenplay.json narration/<deck>` transcribes each narration clip with faster-whisper, matches it to the script, prints the match % per scene, and writes word times used by the captions and cuts.
+`hf_export --engage --style C` = hook overlay, closing callback, punch-in cuts, calm captions, narration-only audio.
