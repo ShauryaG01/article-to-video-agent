@@ -197,7 +197,7 @@
    "title": "What editors look for",
    "start_sec": 70,
    "duration_sec": 24,
-   "voiceover": "Here are the standards our editorial team uses for Gold today. They may change over time. A strong premise in a genre Pocket FM listeners enjoy. Listeners who keep coming back. A consistent posting cadence. Episodes that generally run 8 to 12 minutes. A story that's yours to sign.",
+   "voiceover": "Here is some of what our editorial team looks for in Gold today. These may change over time. A strong premise in a genre Pocket FM listeners enjoy. Listeners who keep coming back. A consistent posting cadence. Episodes that generally run 8 to 12 minutes. A story that's yours to sign.",
    "bgm": "Slightly more serious, light drums",
    "sfx": [
     "Stamp thud per item"
@@ -219,7 +219,7 @@
    ],
    "claims": [
     {
-     "text": "Here are the standards our editorial team uses for Gold today. They may change over time.",
+     "text": "Here is some of what our editorial team looks for in Gold today. These may change over time.",
      "refs": [
       "S6.P1"
      ],
@@ -514,7 +514,7 @@
   },
   {
    "type": "omitted",
-   "note": "Scene 4 reads six of the article's eight 'what editors look for' items and calls them 'the standards'. It does not read 'A clean author track record' (the article lists it), and the 50,000-word item is covered in scenes 1 and 3. A reviewer should decide whether the omission of the author-track-record item matters for this video.",
+   "note": "RESOLVED (Dec 2): scene 4 was re-recorded and now says 'Here is some of what our editorial team looks for', so leaving out 'a clean author track record' no longer misstates the list. The article lists eight items; the scene reads six, and the 50,000-word item is covered in scenes 1 and 3.",
    "refs": [
     "S3.L1"
    ]

@@ -397,7 +397,7 @@
    "title": "Mistakes to avoid",
    "start_sec": 190,
    "duration_sec": 20,
-   "voiceover": "Most weak villains fail in the same few ways: evil with no reason, too stupid to be a threat, the same trick every time, the disappearing villain, payback with no witnesses, and the backstory dump. Evil is never a reason. Give every villain one the listener can understand.",
+   "voiceover": "Avoid six mistakes: evil with no reason, too stupid to be a threat, the same trick every time, the disappearing villain, payback with no witnesses, and the backstory dump. Evil is never a reason. Give every villain one the listener can understand.",
    "bgm": "Groove quickens",
    "sfx": [
     "Stamp per card"
@@ -567,7 +567,7 @@
   },
   {
    "type": "uncertain",
-   "note": "Scene 8 says 'Most weak villains fail in the same few ways'. The article lists these six as 'Mistakes to avoid' and says nothing about how common they are, so 'most' is the script's wording, not the article's. The recorded narration already says it; a re-record would change 'Most weak villains fail in' to 'Avoid six mistakes'.",
+   "note": "RESOLVED (Dec 2): scene 8 was re-recorded and now says 'Avoid six mistakes: ...'. The earlier wording 'Most weak villains fail in the same few ways' implied a frequency the article does not state.",
    "refs": [
     "S8"
    ]

@@ -27,3 +27,9 @@ Soft issues (nothing false, but the wording says more or less than the article):
 
 ## What this does not prove
 Word-level and sentence-level meaning only. It does not check that the structure and emphasis of a whole script match the article's priorities, and it has no live-model error rate to compare against.
+
+## Fixes applied (Dec 2)
+- Villains scene 8 re-recorded: "Avoid six mistakes: ..." (was "Most weak villains fail in the same few ways").
+- Gold scene 4 re-recorded: "Here is some of what our editorial team looks for in Gold today" (was "the standards").
+- Grow chart label "Ep 10+ (97+)" in the re-rendered Grow video.
+- The two new clips are TTS (Charon), level-matched, and checked against the script with Whisper (Villains 8: 98%, Gold 4: 100%).
