@@ -1,0 +1,45 @@
+{
+  "method": "Cross-checked source IDs against committed article.json; checked contiguous planned runtimes, WPM <=150 and increasing beat times. Not a semantic or rendered-video test.",
+  "checks": [
+    {
+      "slug": "write-an-opening-that-hooks",
+      "planned_runtime_sec": 192,
+      "scenes": 7,
+      "beats": 14,
+      "reference_and_timing_errors": [],
+      "semantic_review": "not independently run; human approval required"
+    },
+    {
+      "slug": "villains-and-rivals-listeners-love-to-hate",
+      "planned_runtime_sec": 196,
+      "scenes": 7,
+      "beats": 14,
+      "reference_and_timing_errors": [],
+      "semantic_review": "not independently run; human approval required"
+    },
+    {
+      "slug": "how-listeners-find-your-story",
+      "planned_runtime_sec": 204,
+      "scenes": 7,
+      "beats": 14,
+      "reference_and_timing_errors": [],
+      "semantic_review": "not independently run; human approval required"
+    },
+    {
+      "slug": "how-to-apply-for-a-gold-contract",
+      "planned_runtime_sec": 198,
+      "scenes": 7,
+      "beats": 14,
+      "reference_and_timing_errors": [],
+      "semantic_review": "not independently run; human approval required"
+    },
+    {
+      "slug": "sherpa-in-five-minutes",
+      "planned_runtime_sec": 193,
+      "scenes": 7,
+      "beats": 14,
+      "reference_and_timing_errors": [],
+      "semantic_review": "not independently run; human approval required"
+    }
+  ]
+}
