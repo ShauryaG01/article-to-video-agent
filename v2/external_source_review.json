@@ -1,0 +1,35 @@
+{
+  "method": "Firecrawl external page-grounded query; model identity unspecified; not a controlled independent-model benchmark. No editorial signoff.",
+  "results": [
+    {
+      "slug": "write-an-opening-that-hooks",
+      "answer": "No errors found.",
+      "error": null,
+      "metadata": 200
+    },
+    {
+      "slug": "villains-and-rivals-listeners-love-to-hate",
+      "answer": "Scene 1:\n- Errors: None.\n\nScene 2:\n- Errors: None.\n\nScene 3:\n- Errors: None.\n\nScene 4:\n- Errors: None.\n\nScene 5:\n- Errors: None.\n\nScene 6:\n- Errors: None.\n\nScene 7:\n- Errors: None.",
+      "error": null,
+      "metadata": 200
+    },
+    {
+      "slug": "how-listeners-find-your-story",
+      "answer": "Scene 1:\n- Errors: None.\n\nScene 2:\n- Errors: None.\n\nScene 3:\n- Errors: Contradiction in visual text. Visual text states \"Your description. Your first cover is built from it\" incorrectly appears as \"Promise matches opening / Promise mismatches opening\", which contradicts the text regarding description definition and cover purpose. Material omission: Omits mention that description builds the first cover.\n\nScene 4:\n- Errors: None.\n\nScene 5:\n- Errors: None.\n\nScene 6:\n- Errors: Material omission. Omits that a feature cannot be requested and nothing guarantees a series is featured.\n\nScene 7:\n- Errors: None.",
+      "error": null,
+      "metadata": 200
+    },
+    {
+      "slug": "how-to-apply-for-a-gold-contract",
+      "answer": "- Scene 1: Omission - The page mentions 50,000 words unlocks the application, but Scene 1 VO states \"not a guaranteed contract\", which is actually stated later in the text (\"reaching 50,000 words means you can apply. It doesn't guarantee a contract\"), so this is technically supported rather than an omission, but the text specifically mentions checking completion status alongside ongoing status.\n- Scene 2: Omission - Voiceover lists episode length as \"generally running eight to twelve minutes\", which matches the text (\"Episodes that generally run 8 to 12 minutes\"). No severe errors.\n- Scene 3: Omission - Mentions badge showing attempt number and reminding to avoid AI-generated content, matching text.\n- Scene 4: Omission - Lists all seven fields requirement context, though page text specifies exact character limits (e.g., Email up to 60 characters; outline, main character, and wow factor at least 100 and up to 3,500 characters) which are omitted in the VO.\n- Scene 5: Contradiction/Omission - VO instructs \"Answer whether you have posted the story on other platforms\", but page specifies the field label is exact: \"Have you posted it on other platforms?\".\n- Scene 6: Omission - Page states reviews can take \"up to 15 days\" and if approved select \"Sign contract\", if declined open review feedback. Matches page text.\n- Scene 7: Omission - States \"A word-count milestone opens the door; the editorial decision is separate\", matching text (\"reaching 50,000 words means you can apply. It doesn't guarantee a contract\").",
+      "error": null,
+      "metadata": 200
+    },
+    {
+      "slug": "sherpa-in-five-minutes",
+      "answer": "### Scene 1\n- **Evidence:** Scene 1 VO states \"Choose the language you want to write in before creating a series.\" Page states \"Choose the language you want to write in before you start a series.\" and \"The language selector sits at the top right.\"\n- **Severity:** Minor omission (omits language selector location).\n\n### Scene 2\n- **Evidence:** Scene 2 VO states \"Type that idea and press Let's start, or use New series under the Series tab.\" Page states \"Type a story idea and press Let's start, or use voice chat.\" and step 2 says \"Type it in the idea box, or open New series under the Series tab.\"\n- **Severity:** Minor omission (omits voice chat alternative on idea box).\n\n### Scene 3\n- **Evidence:** Scene 3 VO states \"Published, Drafts and Notes tabs.\" Page states \"Three tabs: Published, Drafts, and Notes.\"\n- **Severity:** Correct.\n\n### Scene 4\n- **Evidence:** Scene 4 VO states \"Check your lead, conflict and setting.\" Page states \"central conflict, your current arc, and your episodes grouped into sequences\" and step 4 states \"your lead, your conflict, and your setting right.\"\n- **Severity:** Minor omission (omits current arc, sequences, and check/fix instruction).\n\n### Scene 5\n- **Evidence:** Scene 5 VO states \"AI can make mistakes, so read suggestions like a co-writer's draft.\" Page states \"Sherpa chat uses AI and can make mistakes\" and \"Read what it writes the way you'd read a co-writer's draft.\"\n- **Severity:** Correct.\n\n### Scene 6\n- **Evidence:** Scene 6 VO states \"Track progress shows milestones toward becoming a top writer, including free coins and contract reminders. You can apply for Gold from 50,000 words if eligible. If you need help, the editor menu includes Show tutorial, How to use Sherpa, and Help & Support.\" Page states \"Track progress to see your 'Journey to top writer'\", \"30,000 words for 150 free coins, and 300 coins at every 20,000 words after 50,000\", \"reminder about applying for a Gold contract. You can already apply from 50,000 words\", and \"Help & Support, How to use Sherpa, and Show tutorial.\"\n- **Severity:** Correct.\n\n### Scene 7\n- **Evidence:** Scene 7 VO states \"Type your story idea into the box in one sentence and see what Sherpa asks next.\" Page states \"Type a story idea and press Let's start\" and \"Sherpa starts from an idea... Type your story idea into the box on Home in one sentence, and see what Sherpa asks you next.\"\n- **Severity:** Correct.",
+      "error": null,
+      "metadata": 200
+    }
+  ]
+}
