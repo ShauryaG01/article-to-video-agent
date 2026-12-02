@@ -7,8 +7,7 @@ from frame_analysis_v2 import measure
 REFS=[
 ("storytelling","How_to_Tell_a_Story.webm"),
 ("motion_graphics","MotionGraphicsAnimation.webm"),
-("systems_explainer","How_does_Wikipedia_work_–_A_WIKI_MINUTE_16-9.webm"),
-("product_preview","Wikipedia_Preview_–_animated_explainer.webm"),
+
 ]
 out=pathlib.Path("reference-results-open");out.mkdir(exist_ok=True)
 results=[]
@@ -28,14 +27,14 @@ for name,filename in REFS:
             m=measure(f);m.update(name=name,source_page=page,source_url=url)
             # Sample frame every 4 seconds for longer clips, every 2 seconds for short ones.
             step=4 if m["duration_sec"]>95 else 2
+            results.append(m)
             frames=pathlib.Path(td)/"frames";frames.mkdir()
-            subprocess.run(["ffmpeg","-v","error","-i",str(f),"-vf",f"fps=1/{step},scale=300:169:force_original_aspect_ratio=decrease,pad=300:169:(ow-iw)/2:(oh-ih)/2","-q:v","5",str(frames/"%04d.jpg")],check=True,timeout=75)
+            subprocess.run(["ffmpeg","-v","error","-threads","1","-i",str(f),"-vf",f"fps=1/{step},scale=320:180:force_original_aspect_ratio=decrease,pad=320:180:(ow-iw)/2:(oh-ih)/2","-threads","1","-q:v","5",str(frames/"%04d.jpg")],check=True,timeout=75)
             files=sorted(frames.glob("*.jpg"));cols=4;rows=(len(files)+cols-1)//cols
-            sheet=Image.new("RGB",(cols*300,rows*195),"#171820");draw=ImageDraw.Draw(sheet)
+            sheet=Image.new("RGB",(cols*320,rows*206),"#171820");draw=ImageDraw.Draw(sheet)
             for i,img in enumerate(files):
-                x=(i%cols)*300;y=(i//cols)*195;sheet.paste(Image.open(img),(x,y));draw.text((x+7,y+173),f"~{i*step+step/2:.0f}s · {name}",fill="white")
+                x=(i%cols)*320;y=(i//cols)*206;sheet.paste(Image.open(img),(x,y));draw.text((x+7,y+183),f"~{i*step+step/2:.0f}s · {name}",fill="white")
             sheet.save(out/(name+"_contact.jpg"),quality=85)
             m.update(sample_interval_sec=step,frame_count=len(files),frame_sheet=name+"_contact.jpg")
-            results.append(m)
     except Exception as e:results.append({"name":name,"source_page":page,"source_url":url,"status":"unavailable","reason":str(e)})
 (out/"metrics.json").write_text(json.dumps(results,indent=2));print(json.dumps(results,indent=2))
