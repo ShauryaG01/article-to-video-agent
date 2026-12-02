@@ -1,0 +1,324 @@
+{
+  "voice": "Charon",
+  "instructions": "Warm, clear explainer narrator for a short educational video for new writers. Conversational and unhurried, a light smile in the voice, a beat of silence between sentences, a little more energy on the quoted story lines. Natural pace, about 150 words per minute. Say 'Ms. Gray' as 'Miz Gray', and '50K' as 'fifty K'.",
+  "provider": "Gemini TTS (voice Charon; exact original model ID is not recorded in retrieved configuration)",
+  "status": "ready for synthesis; no audio generated",
+  "fallback_policy": "Do not substitute offline synthesis in a production cut. Existing V1 WAVs may be reused only where the exact script matches. Otherwise block until new Charon audio is generated and aligned.",
+  "clips": [
+    {
+      "id": "write-an-opening-that-hooks-01",
+      "sample": "write-an-opening-that-hooks",
+      "scene": 1,
+      "title": "Make them need the next line",
+      "planned_sec": 22,
+      "text": "Sophia has been married to Victor for three years, and he has never touched her. Tomorrow she'll let him go back to the woman he really loves. Tonight, she asks for one thing. Stop there. What do you want to know next?",
+      "delivery": "Intimate sustained pad; cut to silence at stop; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "write-an-opening-that-hooks-02",
+      "sample": "write-an-opening-that-hooks",
+      "scene": 2,
+      "title": "Make them need the next line",
+      "planned_sec": 27,
+      "text": "You already know who Sophia is, what she wants and what is in her way. Her marriage ends tomorrow. Notice how the title, Her Secret Twins, makes that moment a promise rather than just a sad conversation. An audio listener cannot flip ahead. Your opening has to do the work of a cover and blurb.",
+      "delivery": "Coach voice, no music under analysis; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "write-an-opening-that-hooks-03",
+      "sample": "write-an-opening-that-hooks",
+      "scene": 3,
+      "title": "Make them need the next line",
+      "planned_sec": 30,
+      "text": "Your first minute is roughly your first 130 words. That is your opening test. Start where something changes, or just before it. Put your lead in the first lines so the listener has a voice to follow. Make a promise that matches the title. Leave one specific question unresolved. Then read it aloud with a timer.",
+      "delivery": "Quiet rhythmic pulse; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "write-an-opening-that-hooks-04",
+      "sample": "write-an-opening-that-hooks",
+      "scene": 4,
+      "title": "Make them need the next line",
+      "planned_sec": 29,
+      "text": "Listen to another opening: “They said the Dragon King burned his brides alive. I never thought I'd become one of them.” Two sentences put a person in the path of a danger. The first tells us the threat; the second makes it personal. The question is whether she can survive it. Notice the difference between describing danger and placing your lead inside it.",
+      "delivery": "Low dramatic tone for quotation; dry coach after; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "write-an-opening-that-hooks-05",
+      "sample": "write-an-opening-that-hooks",
+      "scene": 5,
+      "title": "Make them need the next line",
+      "planned_sec": 29,
+      "text": "Not every opening needs the same kind of danger. A goodbye can create a deadline. A ceremony can set the rules of a world while the clock runs. A joke can carry the premise. The lead's lowest moment can show the exact wound the story will heal. Choose the opening that makes your particular title and story promise believable.",
+      "delivery": "Light restrained rhythm; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "write-an-opening-that-hooks-06",
+      "sample": "write-an-opening-that-hooks",
+      "scene": 6,
+      "title": "Make them need the next line",
+      "planned_sec": 30,
+      "text": "Now look at your own opening. Does it begin with someone waking up? With weather? With family history before anyone speaks? These are warning signs when they delay the moment the listener should care. Introduce fewer names. Let the listener follow your lead, then add context when it matters. If your title promises a secret billionaire, the first minute should give a taste of that promise.",
+      "delivery": "Dry coaching voice, light bed; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "write-an-opening-that-hooks-07",
+      "sample": "write-an-opening-that-hooks",
+      "scene": 7,
+      "title": "Make them need the next line",
+      "planned_sec": 25,
+      "text": "Your turn. Open your first episode. Read the first 130 words aloud and time them on your phone. When the minute ends, write down the question a listener would want answered. If nothing has happened yet, try starting later in the timeline. Read again. Does your opening now make you want the next line?",
+      "delivery": "Resolve gently; leave room for action; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "villains-and-rivals-listeners-love-to-hate-01",
+      "sample": "villains-and-rivals-listeners-love-to-hate",
+      "scene": 1,
+      "title": "Make the listener wait for payback",
+      "planned_sec": 25,
+      "text": "Kevin walks into his bank, dressed like an ordinary man. Ms. Gray blocks his path to the VIP windows because of his clothes. But there is something she doesn't know. Kevin is secretly the richest man in Chicago. You know it. She doesn't. What are you waiting to see?",
+      "delivery": "Tense minimal drama; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "villains-and-rivals-listeners-love-to-hate-02",
+      "sample": "villains-and-rivals-listeners-love-to-hate",
+      "scene": 2,
+      "title": "Make the listener wait for payback",
+      "planned_sec": 28,
+      "text": "Kevin's black card changes everything. The branch manager recognizes it, and Ms. Gray ends up carrying two million dollars in cash. The insult and the payoff land in the same episode. The bank customers were watching. That is what makes the small villain work: the listener can see what she wants, see through her judgment and anticipate payback.",
+      "delivery": "Release tension on reveal; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "villains-and-rivals-listeners-love-to-hate-03",
+      "sample": "villains-and-rivals-listeners-love-to-hate",
+      "scene": 3,
+      "title": "Make the listener wait for payback",
+      "planned_sec": 29,
+      "text": "A villain stands between your lead and what they want, on purpose. A rival wants the same thing as your lead. Before writing either, ask what they want and why. What does losing look like, and will they stop? When did it start? Why do they keep going when the lead ruins their plan? The answers should connect.",
+      "delivery": "Coach, low neutral bed; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "villains-and-rivals-listeners-love-to-hate-04",
+      "sample": "villains-and-rivals-listeners-love-to-hate",
+      "scene": 4,
+      "title": "Make the listener wait for payback",
+      "planned_sec": 29,
+      "text": "Now listen to Caroline: “Dad, don't say that. There must be some kind of misunderstanding.” She sounds helpful. But the line reminds everyone there is something to misunderstand. Hazel sees through her; the listener sees through her. Others may not. The smiling enemy is interesting because the surface meaning and the actual effect point in opposite directions.",
+      "delivery": "Soft polite delivery then dry explanation; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "villains-and-rivals-listeners-love-to-hate-05",
+      "sample": "villains-and-rivals-listeners-love-to-hate",
+      "scene": 5,
+      "title": "Make the listener wait for payback",
+      "planned_sec": 30,
+      "text": "Kate believes Alessandra is taking what belongs to her. She thinks burying the wedding dress is doing her a favor. Her own explanation is part of what makes her threatening. Try telling your story from your villain's side. In that version, they should see themselves as the hero. Evil is not a motive; give the listener a reason they can understand.",
+      "delivery": "Uneasy reflective tone; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "villains-and-rivals-listeners-love-to-hate-06",
+      "sample": "villains-and-rivals-listeners-love-to-hate",
+      "scene": 6,
+      "title": "Make the listener wait for payback",
+      "planned_sec": 29,
+      "text": "The article describes different patterns, not rules. Female-lead romances often keep one villain close, fighting with reputation and family. Male-lead dramas and fantasies often build a ladder of opponents. Pick the pattern deliberately. Avoid repeating the same trick, making the villain too weak, disappearing for long stretches or hiding the payback from the people who should see it.",
+      "delivery": "Light analytical bed; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "villains-and-rivals-listeners-love-to-hate-07",
+      "sample": "villains-and-rivals-listeners-love-to-hate",
+      "scene": 7,
+      "title": "Make the listener wait for payback",
+      "planned_sec": 26,
+      "text": "Return to the bank. Ms. Gray made a judgment in public, and the story paid it back. Now open your own villain notes. Write one line saying what the villain wants. Then write three lines telling the story from their side. Can you explain why they keep going, even when your lead wins? Keep that answer beside your next scene.",
+      "delivery": "Warm resolution; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-listeners-find-your-story-01",
+      "sample": "how-listeners-find-your-story",
+      "scene": 1,
+      "title": "How your story earns its next audience",
+      "planned_sec": 25,
+      "text": "Imagine you've published a romance. Pocket FM doesn't show it to everyone at once. It first chooses listeners likely to enjoy it and watches what they do. Now imagine that a fantasy fan sees the same contract-marriage story. They may leave because it is not the story they expected. The problem can be the match, not the story.",
+      "delivery": "Curious pulse; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-listeners-find-your-story-02",
+      "sample": "how-listeners-find-your-story",
+      "scene": 2,
+      "title": "How your story earns its next audience",
+      "planned_sec": 32,
+      "text": "Here's the loop. The system reads the information you've provided and the story itself, identifies likely listeners and shows the series to a small group. Once at least 30 to 40 people have started listening, it watches whether they continue. If they keep going, the circle can widen: 100, then 300, then 1,000, and so on. The process repeats.",
+      "delivery": "Steady kinetic pulse; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-listeners-find-your-story-03",
+      "sample": "how-listeners-find-your-story",
+      "scene": 3,
+      "title": "How your story earns its next audience",
+      "planned_sec": 28,
+      "text": "You help decide the match before a listener presses play. Choose a genre your early episodes deliver. Your title should signal genre. Your description says who wants what and what stands in the way; the first cover is built from it. The cover communicates genre at phone size. A larger genre is not necessarily a better fit.",
+      "delivery": "Quiet coach; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-listeners-find-your-story-04",
+      "sample": "how-listeners-find-your-story",
+      "scene": 4,
+      "title": "How your story earns its next audience",
+      "planned_sec": 33,
+      "text": "The next question is whether listeners press play on Episode 2. In the article's examples of shows earning more than a million dollars, about 45 to 80 of every 100 Episode 1 listeners continue to Episode 2. Past Episode 10, most episodes retain at least 97 of every 100 listeners. These are reported examples, not guaranteed targets. Early episodes matter disproportionately.",
+      "delivery": "Bed recedes for numbers; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-listeners-find-your-story-05",
+      "sample": "how-listeners-find-your-story",
+      "scene": 5,
+      "title": "How your story earns its next audience",
+      "planned_sec": 28,
+      "text": "What can you change? End Episode 1 with something a listener needs to resolve: a question, a threat, a choice or a reveal. Deliver the story's promise quickly. If the story is revenge, the betrayal belongs in the opening episodes rather than Episode 15. Keep those first ten episodes tight. Give the people who arrived a reason to continue.",
+      "delivery": "Forward-moving but restrained; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-listeners-find-your-story-06",
+      "sample": "how-listeners-find-your-story",
+      "scene": 6,
+      "title": "How your story earns its next audience",
+      "planned_sec": 33,
+      "text": "Keep publishing: visibility depends on new episodes and listening behavior. Your first chapter goes live. At 25,000 words, the series is reviewed against content guidelines and stays visible only if it passes. At 50,000 words, the system has more story and listener evidence. You can apply for Gold if eligible. Features are not guaranteed or requestable.",
+      "delivery": "Neutral explanatory bed; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-listeners-find-your-story-07",
+      "sample": "how-listeners-find-your-story",
+      "scene": 7,
+      "title": "How your story earns its next audience",
+      "planned_sec": 25,
+      "text": "Before you publish, look at your title, cover and description as a stranger would. Check your genre against the first episodes. Do all of them promise the same story? Then read the ending of Episode 1 and ask whether it makes a listener want Episode 2. Don't keep changing the title to chase a larger audience. Start with a clear promise.",
+      "delivery": "Resolution; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-to-apply-for-a-gold-contract-01",
+      "sample": "how-to-apply-for-a-gold-contract",
+      "scene": 1,
+      "title": "Ready for Gold? Check before you apply",
+      "planned_sec": 26,
+      "text": "Fifty thousand words unlocks the opportunity to apply for Gold, not a guaranteed contract. Before opening the form, check your story. Is it approved and still ongoing on Pocket FM? Does it have at least 50,000 words? Is it free of a contract with another platform? Completed stories cannot apply. Each story has three application attempts.",
+      "delivery": "Clear calm voice, no celebratory bed; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-to-apply-for-a-gold-contract-02",
+      "sample": "how-to-apply-for-a-gold-contract",
+      "scene": 2,
+      "title": "Ready for Gold? Check before you apply",
+      "planned_sec": 28,
+      "text": "Editors look at what you've already published and what you write in the form. Today's standards include a strong premise in a genre listeners enjoy, retention benchmarks, steady publishing, episodes generally running eight to twelve minutes, original work that is yours to sign, and a clean author track record. These standards may change. Prepare before using an attempt.",
+      "delivery": "Neutral bed; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-to-apply-for-a-gold-contract-03",
+      "sample": "how-to-apply-for-a-gold-contract",
+      "scene": 3,
+      "title": "Ready for Gold? Check before you apply",
+      "planned_sec": 26,
+      "text": "Open your eligible story in Sherpa and select Apply for contract. The badge at the top shows which attempt this is. The form reminds you to complete it yourself and avoid AI-generated content. Think of the application as a trailer: an editor should quickly understand why listeners would love your story. Use your own words.",
+      "delivery": "Dry voice for product demo; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-to-apply-for-a-gold-contract-04",
+      "sample": "how-to-apply-for-a-gold-contract",
+      "scene": 4,
+      "title": "Ready for Gold? Check before you apply",
+      "planned_sec": 33,
+      "text": "All seven fields are required. Start with an email you check. In Story outline, explain who wants what, what stands in the way and what is at stake. In Main character, explain why listeners will follow your lead. In Book's wow factor, explain what makes them tap next episode. Be short and specific. These are your explanations, not generated copy.",
+      "delivery": "Clean neutral voice; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-to-apply-for-a-gold-contract-05",
+      "sample": "how-to-apply-for-a-gold-contract",
+      "scene": 5,
+      "title": "Ready for Gold? Check before you apply",
+      "planned_sec": 28,
+      "text": "Choose your Release Frequency honestly: a cadence you can sustain. Select your Estimated length. Answer whether you have posted the story on other platforms. Check that all fields match your published story. If a required field is missing or too short, the form flags it. When you're ready, select Submit and look for Application submitted.",
+      "delivery": "Neutral voice; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-to-apply-for-a-gold-contract-06",
+      "sample": "how-to-apply-for-a-gold-contract",
+      "scene": 6,
+      "title": "Ready for Gold? Check before you apply",
+      "planned_sec": 32,
+      "text": "Keep publishing while the team reviews your story. Reviews can take up to 15 days. You cannot send another application for the same story while one is in review. Every decision comes with an editor's note. If approved, select Sign contract to review and sign it. If not, open Review feedback and decide what to improve before you reapply.",
+      "delivery": "Calm, non-promissory; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "how-to-apply-for-a-gold-contract-07",
+      "sample": "how-to-apply-for-a-gold-contract",
+      "scene": 7,
+      "title": "Ready for Gold? Check before you apply",
+      "planned_sec": 25,
+      "text": "Remember: three attempts per story. If you still have attempts left, revise and reapply when ready. If you're not eligible yet, keep working on the story and check the requirements before applying. If you are eligible, gather the seven fields and write them yourself. A word-count milestone opens the door; the editorial decision is separate.",
+      "delivery": "Gentle conclusion; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "sherpa-in-five-minutes-01",
+      "sample": "sherpa-in-five-minutes",
+      "scene": 1,
+      "title": "From an idea to your first draft",
+      "planned_sec": 25,
+      "text": "You don't need a finished plot to start in Sherpa. Home opens with a box that says “Explore a story idea with Sherpa”. You can type an idea, speak it through voice chat, or upload notes or chapters you've already written. Use the top-right language selector to choose your writing language before creating a series. Start with one rough idea.",
+      "delivery": "Welcoming dry coach; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "sherpa-in-five-minutes-02",
+      "sample": "sherpa-in-five-minutes",
+      "scene": 2,
+      "title": "From an idea to your first draft",
+      "planned_sec": 28,
+      "text": "Type that idea and press Let's start, or use New series under the Series tab. When you fill in your series details, choose a title, description, genre and subgenre. The article also says to confirm that the work is yours and that it contains no sexual content unsuitable for readers under 18. The title can be up to 25 characters.",
+      "delivery": "Neutral guide; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "sherpa-in-five-minutes-03",
+      "sample": "sherpa-in-five-minutes",
+      "scene": 3,
+      "title": "From an idea to your first draft",
+      "planned_sec": 28,
+      "text": "Once the series exists, open its page. This is your overview: total words, total listeners and earnings, with Published, Drafts and Notes tabs. New episode opens a fresh draft. Sherpa supports up to three draft episodes at a time, published in order. It asks for at least 1,000 words per draft to give better suggestions.",
+      "delivery": "Calm guide; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "sherpa-in-five-minutes-04",
+      "sample": "sherpa-in-five-minutes",
+      "scene": 4,
+      "title": "From an idea to your first draft",
+      "planned_sec": 32,
+      "text": "Open a draft. The editor has three areas: Sherpa chat on the left, your episode in the middle, and Storyboard, Notes and Feedback on the right. Before writing, open Storyboard. Check your lead, conflict and setting. If Sherpa has something wrong, correct it. It is the foundation for the rest of its help; clear context makes suggestions more useful.",
+      "delivery": "Focused guide; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "sherpa-in-five-minutes-05",
+      "sample": "sherpa-in-five-minutes",
+      "scene": 5,
+      "title": "From an idea to your first draft",
+      "planned_sec": 28,
+      "text": "Now write in the middle pane. If you're stuck, use chat to help plan the opening scene. Notes hold details you want nearby, and Feedback can review structure, pacing, prose and spelling. AI can make mistakes, so read suggestions like a co-writer's draft. Version history keeps earlier versions if a revision goes wrong.",
+      "delivery": "Steady warm bed; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "sherpa-in-five-minutes-06",
+      "sample": "sherpa-in-five-minutes",
+      "scene": 6,
+      "title": "From an idea to your first draft",
+      "planned_sec": 27,
+      "text": "When you have a title, the Publish button can become available. On the series page, Track progress shows milestones toward becoming a top writer, including free coins and contract reminders. You can apply for Gold from 50,000 words if eligible. If you need help, the editor menu includes Show tutorial, How to use Sherpa, and Help & Support.",
+      "delivery": "Calm voice; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    },
+    {
+      "id": "sherpa-in-five-minutes-07",
+      "sample": "sherpa-in-five-minutes",
+      "scene": 7,
+      "title": "From an idea to your first draft",
+      "planned_sec": 25,
+      "text": "Back to Home. Your first task isn't to learn every button. Type your story idea into the box in one sentence and see what Sherpa asks next. Create the series, check the Storyboard and open the first draft. If the suggestions are wrong, fix them. You're building your story, with Sherpa there to help.",
+      "delivery": "Warm close; keep BGM/SFX separate from speech. Read only the supplied voiceover."
+    }
+  ]
+}
