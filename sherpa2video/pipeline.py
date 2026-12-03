@@ -2,7 +2,7 @@
 from __future__ import annotations
 import argparse, json, pathlib, re, sys
 from dataclasses import asdict
-from . import extract, llm, render, schema, growth, creative, editorial
+from . import extract, llm, render, schema, growth, creative, editorial, contracts
 from .validate import validate_screenplay, validate_storyboard
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -83,11 +83,12 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
             return art, None, None, errors, [], {}
         if editorial_mode:
             content_input = "ARTICLE:\n" + art.to_prompt_text() + "\nGROWTH BRIEF:\n" + json.dumps(gb, ensure_ascii=False)
-            raw_content = llm.complete(provider, model, editorial.CONTENT_PROMPT, content_input, None)
+            content_system = contracts.attach(editorial.CONTENT_PROMPT, contracts.content(art))
+            raw_content = llm.complete(provider, model, content_system, content_input, None)
             content = editorial.canonical_content(raw_content, art)
             ce = editorial.content_errors(content, art)
             if ce and max_repairs:
-                raw_content = llm.complete(provider, model, editorial.CONTENT_PROMPT, content_input + "\nREPAIR:\n" + json.dumps({"errors":ce,"previous":content}), None)
+                raw_content = llm.complete(provider, model, content_system, content_input + "\nREPAIR:\n" + json.dumps({"errors":ce,"previous":content}), None)
                 content = editorial.canonical_content(raw_content, art)
                 ce = editorial.content_errors(content, art)
             creative.write_json(d / "content_plan.json", {"plan":content,"raw_model_response":raw_content,"errors":ce})
@@ -98,14 +99,18 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
         plan_system = creative.plan_prompt()
         if editorial_mode:
             plan_input += "\nCONTENT LEDGER:\n" + json.dumps(content, ensure_ascii=False) + "\nREFERENCE INTELLIGENCE:\n" + (ROOT / "reference" / "REFERENCE_INTELLIGENCE.md").read_text()
-            plan_system += "\n" + editorial.PLAN_EXTENSION
+            plan_system = contracts.attach(plan_system + "\n" + editorial.PLAN_EXTENSION, contracts.plan(art,content))
         try:
             plan = llm.complete(provider, model, plan_system, plan_input, None)
+            if editorial_mode:
+                plan = editorial.canonical_plan(plan)
             perr = creative.plan_errors(plan, art)
             if editorial_mode and not perr:
                 perr += editorial.treatment_errors(plan, content)
             if perr and max_repairs:
                 plan = llm.complete(provider, model, plan_system, plan_input + "\nREPAIR:\n" + json.dumps({"errors": perr, "previous": plan}), None)
+                if editorial_mode:
+                    plan = editorial.canonical_plan(plan)
                 perr = creative.plan_errors(plan, art)
                 if editorial_mode and not perr:
                     perr += editorial.treatment_errors(plan, content)
@@ -120,7 +125,7 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
     sys_sp = read_prompt("screenplay_system.md") + "\n" + schema.SCREENPLAY_SHAPE
     user = "ARTICLE (ids in [brackets] are what you cite):\n\n" + art.to_prompt_text() + style
     if editorial_mode:
-        sys_sp += "\n" + editorial.SP_EXTENSION
+        sys_sp = contracts.attach(sys_sp + "\n" + editorial.SP_EXTENSION, contracts.screenplay(art,content))
         user += "\nCONTENT LEDGER:\n" + json.dumps(content, ensure_ascii=False)
     rp = f"{replay_dir}/{slug}/screenplay.json" if replay_dir else None
     sp = llm.complete(provider, model, sys_sp, user, rp)
@@ -153,7 +158,7 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
             sb_user += "\nCREATIVE DIRECTION:\n" + json.dumps(plan, ensure_ascii=False)
             sys_sb += "\nFollow the selected creative treatment and controls. Prefer straight cuts; distinguish shots from within-shot beats; preserve actual VO excerpts and article facts. The selected shot range is a starting hypothesis, not a hard constraint; hold for legibility."
         if editorial_mode:
-            sys_sb += "\n" + editorial.SB_EXTENSION
+            sys_sb = contracts.attach(sys_sb + "\n" + editorial.SB_EXTENSION, contracts.storyboard(sp))
             sb_user += "\nCONTENT LEDGER:\n" + json.dumps(content, ensure_ascii=False) + "\nARTICLE:\n" + art.to_prompt_text()
         rp2 = f"{replay_dir}/{slug}/storyboard.json" if replay_dir and (pathlib.Path(replay_dir) / slug / "storyboard.json").exists() else None
         if provider == "replay" and not rp2:
