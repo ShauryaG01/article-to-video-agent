@@ -3,13 +3,15 @@ from unittest import mock
 from sherpa2video import editorial, creative, pipeline, llm
 from test_creative_integration import ART, FIXTURE, GOOD, GB, good_plan, good_report
 
-def ledger():
+def raw_ledger():
     return {"learning_objective":"Improve an opening","misconception":"Backstory first","prerequisites":[],"target_runtime_sec":210,"word_budget":469,"scope_conflict":False,"scope_reason":"One skill fits","items":[{"id":f"M{i+1}","refs":[f"IS{i+1}"],"statement":t,"priority":"must","delivery":"both","rationale":"In-short requirement"} for i,t in enumerate(ART.in_short)]}
+def ledger():
+    return editorial.canonical_content(raw_ledger(), ART)
 def plan():
     p=good_plan()
     for i,t in enumerate(p["treatments"]):
         t.update(scores={k:5-i for k in editorial.WEIGHTS},score_rationale={k:"Article-specific test fixture" for k in editorial.WEIGHTS},hard_gate="pass",gate_reason="Test fixture")
-    p["narrative_beats"]=[{"purpose":"Demonstration","content_ids":["M1"],"visual_device":"Quote annotation"}]
+    p["narrative_beats"]=[{"purpose":"Demonstration","content_ids":["IS1"],"visual_device":"Quote annotation"}]
     p["controls"].update({k:"Specific test instruction" for k in ("voice_direction","pause_policy","sound_rationale","visual_continuity","accessibility","cut_trigger")})
     return p
 def screenplay():
@@ -37,6 +39,13 @@ class EditorialTests(unittest.TestCase):
         p=ledger();self.assertEqual(editorial.content_errors(p,ART),[])
         p["items"][0]["delivery"]="omit";self.assertTrue(editorial.content_errors(p,ART))
         p=ledger();p["items"][0]["refs"]=["fake"];self.assertTrue(editorial.content_errors(p,ART))
+    def test_canonical_ids_are_grounded(self):
+        p=raw_ledger();p['items'][0]['id']=1;p['scope_reason']=''
+        c=editorial.canonical_content(p,ART)
+        self.assertEqual(editorial.content_errors(c,ART),[])
+        self.assertEqual(c['items'][0]['statement'],ART.in_short[0])
+        p['scope_conflict']=True
+        self.assertTrue(editorial.content_errors(editorial.canonical_content(p,ART),ART))
     def test_treatment_weights_and_hard_gate(self):
         p=plan();self.assertEqual(editorial.treatment_errors(p,ledger()),[])
         p["selected_index"]=1;self.assertTrue(editorial.treatment_errors(p,ledger()))
@@ -65,7 +74,7 @@ class EditorialTests(unittest.TestCase):
                 ctx=json.loads(user.split("\nREVIEW INPUT:\n",1)[1])
                 self.assertIn("content_ledger",ctx)
                 return quality(ctx["expected_ids"])
-            if "CONTENT EDITOR:" in system:return ledger()
+            if "CONTENT EDITOR:" in system:return raw_ledger()
             if "CREATIVE DIRECTOR:" in system:
                 self.assertIn("REFERENCE INTELLIGENCE",user)
                 return plan()
