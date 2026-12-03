@@ -79,3 +79,5 @@ jobs:
           name: live-gemini-holdout
           path: live-holdout/
           retention-days: 7
+
+# Second live attempt with canonical source-ledger IDs.
