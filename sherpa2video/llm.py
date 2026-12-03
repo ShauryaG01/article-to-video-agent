@@ -42,8 +42,9 @@ def complete(provider: str, model: str | None, system: str, user: str, replay_pa
                    "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]})
         return extract_json(r["choices"][0]["message"]["content"])
     if provider == "gemini":
-        r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={os.environ['GEMINI_API_KEY']}", {},
+        r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", {"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
                   {"systemInstruction": {"parts": [{"text": system}]}, "contents": [{"role": "user", "parts": [{"text": user}]}],
                    "generationConfig": {"responseMimeType": "application/json"}})
-        return extract_json(r["candidates"][0]["content"]["parts"][0]["text"])
+        parts = r["candidates"][0]["content"]["parts"]
+        return extract_json("".join(p.get("text", "") for p in parts if not p.get("thought", False)))
     raise SystemExit(f"unknown provider {provider}")
