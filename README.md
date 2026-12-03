@@ -10,9 +10,9 @@ Flowchart: `docs/flowchart.png`. Decisions and honest limits: `docs/process_note
 ## Run
 ```bash
 pip install -r requirements.txt
-export ANTHROPIC_API_KEY=...        # or OPENAI_API_KEY / GEMINI_API_KEY
+export GEMINI_API_KEY=...         # set locally, never commit the value
 python -m sherpa2video https://sherpa.pocketfm.com/academy/write-your-episodes/write-an-opening-that-hooks \
-       --provider anthropic --model <model-name> --out outputs
+       --provider gemini --model gemini-3-flash-preview --out outputs
 # offline, replays the saved LLM responses in samples/:
 python -m sherpa2video https://sherpa.pocketfm.com/academy/earn/how-to-apply-for-a-gold-contract --provider replay
 python -m sherpa2video.eval_all   # grounding/pacing report per sample, writes outputs/*/eval.json
@@ -72,3 +72,14 @@ Read [the consolidated assignment note](docs/SUBMISSION_NOTE.md), [reference int
 
 ### Seven-article verification batch
 `python -m sherpa2video.editorial_batch` runs two holdouts followed by the original five development articles, without rendering. By default it permits at most 20 model calls; set EDITORIAL_CALL_BUDGET only within your available quota, EDITORIAL_START to skip already attempted articles (zero-based), and EDITORIAL_OUT to a fresh folder. A complete editorial package takes at least seven calls; the free-tier 20-request limit reported by Gemini blocks a full seven-article batch in one quota window. The batch was prepared but not launched after quota exhaustion. It stops on provider failure rather than switching models or repeatedly retrying hard quotas.
+
+### Free cross-family alternative (credential required; live unverified)
+Create an OpenRouter key at https://openrouter.ai/keys and set OPENROUTER_API_KEY securely. The adapter rejects any model ID without :free and random routers. Example (Gemini must have available quota):
+
+```bash
+python -m sherpa2video https://sherpa.pocketfm.com/academy/plan-your-story/outline-your-first-10-episodes \
+  --provider gemini --model gemini-3-flash-preview \
+  --editorial --review-provider openrouter --review-model nvidia/nemotron-3.5-lightning:free \
+  --out independent-editorial
+```
+If Gemini quota is exhausted, use named free OpenRouter writer and reviewer models from different model families instead, explicitly documenting that both use the same gateway. No automatic fallback. Model availability/rate limits are not guaranteed. OpenRouter lists 50 free-variant requests/day without purchased credits (https://openrouter.ai/collections/free-models); failed requests count. Use public Academy data only, verify data policies and account limits. The OpenRouter adapter has stub tests but has not been used with real credentials.
