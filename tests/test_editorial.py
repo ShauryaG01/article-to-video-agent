@@ -1,0 +1,81 @@
+import copy, json, pathlib, tempfile, unittest, io, urllib.error
+from unittest import mock
+from sherpa2video import editorial, creative, pipeline, llm
+from test_creative_integration import ART, FIXTURE, GOOD, GB, good_plan, good_report
+
+def ledger():
+    return {"learning_objective":"Improve an opening","misconception":"Backstory first","prerequisites":[],"target_runtime_sec":210,"word_budget":469,"scope_conflict":False,"scope_reason":"One skill fits","items":[{"id":f"M{i+1}","refs":[f"IS{i+1}"],"statement":t,"priority":"must","delivery":"both","rationale":"In-short requirement"} for i,t in enumerate(ART.in_short)]}
+def plan():
+    p=good_plan()
+    for i,t in enumerate(p["treatments"]):
+        t.update(scores={k:5-i for k in editorial.WEIGHTS},score_rationale={k:"Article-specific test fixture" for k in editorial.WEIGHTS},hard_gate="pass",gate_reason="Test fixture")
+    p["narrative_beats"]=[{"purpose":"Demonstration","content_ids":["M1"],"visual_device":"Quote annotation"}]
+    p["controls"].update({k:"Specific test instruction" for k in ("voice_direction","pause_policy","sound_rationale","visual_continuity","accessibility","cut_trigger")})
+    return p
+def screenplay():
+    sp=copy.deepcopy(GOOD);t=0
+    for s in sp["scenes"]:
+        n=len(s["voiceover"].split());s["start_sec"]=t;s["duration_sec"]=round(n*60/134);t+=s["duration_sec"]
+        s["content_ids"]=[i["id"] for i in ledger()["items"]]
+        s["voice_direction"]="Read calmly; pause after the question."
+        s["visual"].update(intent="Reveal the idea",objects=["source excerpt"],state_change="Excerpt -> annotated excerpt",reason="Signal the source claim")
+    sp["target_runtime_sec"]=t
+    return sp
+def storyboard(sp):
+    frames=[]
+    for s in sp["scenes"]:
+        frames.append(dict(scene=s["n"],shot=str(s["n"])+"a",start_sec=s["start_sec"],end_sec=s["start_sec"]+s["duration_sec"],framing="medium",visual=s["visual"]["description"],motion="highlight relevant line",on_screen_text=s["visual"]["on_screen_text"],voiceover_excerpt=s["voiceover"],transition_in="cut",palette_note="navy",visual_intent="Show source",objects=["source excerpt"],state_before="unmarked",state_after="marked",cut_reason="next idea",asset_type="quote",asset_evidence="Source excerpt",hold_reason="Fixture hold"))
+    return {"title":sp["title"],"frames":frames}
+def quality(expected):
+    r=good_report(expected)
+    r["quality"]={k:{"score":5,"evidence":"Synthetic test scene evidence","improvement":"No material issue in fixture"} for k in editorial.QUALITY}
+    r["coverage"]=[{"id":i["id"],"status":"pass","evidence":"Synthetic test coverage"} for i in ledger()["items"]]
+    return r
+
+class EditorialTests(unittest.TestCase):
+    def test_ledger_rejects_omission_and_unknown_ref(self):
+        p=ledger();self.assertEqual(editorial.content_errors(p,ART),[])
+        p["items"][0]["delivery"]="omit";self.assertTrue(editorial.content_errors(p,ART))
+        p=ledger();p["items"][0]["refs"]=["fake"];self.assertTrue(editorial.content_errors(p,ART))
+    def test_treatment_weights_and_hard_gate(self):
+        p=plan();self.assertEqual(editorial.treatment_errors(p,ledger()),[])
+        p["selected_index"]=1;self.assertTrue(editorial.treatment_errors(p,ledger()))
+        p=plan();p["treatments"][0]["hard_gate"]="fail";self.assertTrue(editorial.treatment_errors(p,ledger()))
+    def test_reject_short_narration(self):
+        sp=screenplay();self.assertEqual(editorial.screenplay_errors(sp,ledger()),[])
+        sp["scenes"][0]["voiceover"]="Only two words";self.assertTrue(editorial.screenplay_errors(sp,ledger()))
+    def test_reject_dropped_or_duplicate_vo(self):
+        sp=screenplay();sb=storyboard(sp)
+        self.assertEqual(editorial.storyboard_errors(sb,sp,plan()),[])
+        sb["frames"][0]["voiceover_excerpt"]="";self.assertTrue(editorial.storyboard_errors(sb,sp,plan()))
+    def test_quality_threshold_and_coverage(self):
+        r=quality(["1"]);self.assertEqual(editorial.quality_errors(r,ledger()),[])
+        r["quality"]["factual_accuracy"]["score"]=1;self.assertTrue(editorial.quality_errors(r,ledger()))
+        r=quality(["1"]);r["coverage"].pop();self.assertTrue(editorial.quality_errors(r,ledger()))
+    def test_retry_503_no_switch(self):
+        e=urllib.error.HTTPError("https://example.invalid",503,"temporary",{},io.BytesIO(b"overload"))
+        response=mock.MagicMock();response.__enter__.return_value.read.return_value=b'{"ok": true}'
+        with mock.patch.object(llm.urllib.request,"urlopen",side_effect=[e,response]) as call,mock.patch.object(llm.time,"sleep"):
+            self.assertEqual(llm._post("https://example.invalid",{},{}),{"ok":True})
+            self.assertEqual(call.call_count,2)
+    def test_editorial_pipeline(self):
+        sp=screenplay();sb=storyboard(sp)
+        def fake(provider,model,system,user,replay_path=None):
+            if "SEMANTIC REVIEWER:" in system:
+                ctx=json.loads(user.split("\nREVIEW INPUT:\n",1)[1])
+                self.assertIn("content_ledger",ctx)
+                return quality(ctx["expected_ids"])
+            if "CONTENT EDITOR:" in system:return ledger()
+            if "CREATIVE DIRECTOR:" in system:
+                self.assertIn("REFERENCE INTELLIGENCE",user)
+                return plan()
+            if "growth strategist" in system:return copy.deepcopy(GB)
+            if "SCREENPLAY JSON:" in user:return copy.deepcopy(sb)
+            return copy.deepcopy(sp)
+        with tempfile.TemporaryDirectory() as d,mock.patch.object(llm,"complete",fake):
+            _,_,out,errors,_,_=pipeline.run(FIXTURE,d,"gemini","stub",creative_mode=True,editorial_mode=True)
+            self.assertEqual(errors,[]);self.assertIsNotNone(out)
+            status=json.loads((pathlib.Path(d)/"write-an-opening-that-hooks"/"package_status.json").read_text())
+            self.assertEqual(status["review_independence"],"self_review")
+            self.assertEqual(status["status"],"pending_human_review")
+            self.assertEqual(status["quality_scores"],{"screenplay":[100],"storyboard":[100]})
