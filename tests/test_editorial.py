@@ -67,6 +67,12 @@ class EditorialTests(unittest.TestCase):
         with mock.patch.object(llm.urllib.request,"urlopen",side_effect=[e,response]) as call,mock.patch.object(llm.time,"sleep"):
             self.assertEqual(llm._post("https://example.invalid",{},{}),{"ok":True})
             self.assertEqual(call.call_count,2)
+    def test_hard_free_tier_quota_not_retried(self):
+        e=urllib.error.HTTPError("https://example.invalid",429,"quota",{},io.BytesIO(b"Quota exceeded: generate_content_free_tier_requests"))
+        with mock.patch.object(llm.urllib.request,"urlopen",side_effect=e) as call,mock.patch.object(llm.time,"sleep") as sleep:
+            with self.assertRaises(RuntimeError):llm._post("https://example.invalid",{}, {})
+            self.assertEqual(call.call_count,1)
+            sleep.assert_not_called()
     def test_editorial_pipeline(self):
         sp=screenplay();sb=storyboard(sp)
         def fake(provider,model,system,user,replay_path=None):
