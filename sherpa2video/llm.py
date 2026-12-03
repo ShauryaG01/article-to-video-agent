@@ -65,9 +65,14 @@ def complete(provider: str, model: str | None, system: str, user: str, replay_pa
                    "messages": [{"role":"system","content":system},{"role":"user","content":user}]})
         return extract_json(r["choices"][0]["message"]["content"])
     if provider == "gemini":
+        from .contracts import split
+        system, response_schema = split(system)
+        config = {"responseMimeType": "application/json"}
+        if response_schema is not None:
+            config["responseJsonSchema"] = response_schema
         r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", {"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
                   {"systemInstruction": {"parts": [{"text": system}]}, "contents": [{"role": "user", "parts": [{"text": user}]}],
-                   "generationConfig": {"responseMimeType": "application/json"}})
+                   "generationConfig": config})
         parts = r["candidates"][0]["content"]["parts"]
         return extract_json("".join(p.get("text", "") for p in parts if not p.get("thought", False)))
     raise SystemExit(f"unknown provider {provider}")
