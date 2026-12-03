@@ -16,16 +16,18 @@ ARTICLES=[
 def main():
     out=pathlib.Path(os.environ.get("EDITORIAL_OUT","editorial-batch"))
     out.mkdir(parents=True,exist_ok=True)
+    writer_provider=os.environ.get("EDITORIAL_WRITER_PROVIDER","gemini")
     writer=os.environ.get("EDITORIAL_WRITER","gemini-3-flash-preview")
     reviewer=os.environ.get("EDITORIAL_REVIEWER","gemini-3-flash-preview")
     review_provider=os.environ.get("EDITORIAL_REVIEW_PROVIDER","gemini")
-    key=os.environ.get("GEMINI_API_KEY","")
-    if not key:raise SystemExit("GEMINI_API_KEY missing")
+    required={"gemini":"GEMINI_API_KEY","openrouter":"OPENROUTER_API_KEY","anthropic":"ANTHROPIC_API_KEY","openai":"OPENAI_API_KEY"}
+    for p in {writer_provider,review_provider}:
+        if p not in required or not os.environ.get(required[p]):raise SystemExit("Missing supported provider or credential: "+p)
     secrets=[v for k,v in os.environ.items() if k.endswith("_API_KEY") and v]
     def redact(s):
         for secret in secrets:s=s.replace(secret,"[REDACTED]")
         return s
-    report={"scope":"screenplay_and_storyboard_only","writer":{"provider":"gemini","model":writer},"reviewer":{"provider":review_provider,"model":reviewer},"review_independence":"cross_provider" if review_provider!="gemini" else ("self_review" if reviewer==writer else "same_provider_different_model"),"calls":[],"articles":[],"model_call_budget":min(60,max(1,int(os.environ.get("EDITORIAL_CALL_BUDGET","20")))),"no_model_fallback":True}
+    report={"scope":"screenplay_and_storyboard_only","writer":{"provider":writer_provider,"model":writer},"reviewer":{"provider":review_provider,"model":reviewer},"review_independence":"cross_provider" if review_provider!=writer_provider else ("self_review" if reviewer==writer else "same_provider_different_model"),"calls":[],"articles":[],"model_call_budget":min(60,max(1,int(os.environ.get("EDITORIAL_CALL_BUDGET","20")))),"no_model_fallback":True}
     real=llm.complete
     def save():
         (out/"batch_status.json").write_text(redact(json.dumps(report,indent=2,ensure_ascii=False)),encoding="utf8")
@@ -51,7 +53,7 @@ def main():
             report["articles"].append(row);save()
             first=len(report["calls"])
             try:
-                _,sp,sb,errs,warns,stats=pipeline.run(url,str(out),"gemini",writer,str(ROOT/"reference"/"style_profile.measured.json"),replay_dir=None,creative_mode=True,editorial_mode=True,review_provider=review_provider,review_model=reviewer,max_repairs=1)
+                _,sp,sb,errs,warns,stats=pipeline.run(url,str(out),writer_provider,writer,str(ROOT/"reference"/"style_profile.measured.json"),replay_dir=None,creative_mode=True,editorial_mode=True,review_provider=review_provider,review_model=reviewer,max_repairs=1)
                 row.update(status="pending_human_review" if not errs and sb is not None else "blocked",errors=errs,warnings=warns,stats=stats)
             except (Exception,SystemExit) as e:
                 row.update(status="failed",error=redact(str(e))[:800])
