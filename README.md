@@ -5,7 +5,7 @@ Turns a Sherpa Academy article URL into a video-ready package: screenplay (VO, B
 ```
 URL -> extract (code) -> growth brief (LLM + checks: who, which action, metric, hook variants) -> screenplay (LLM) -> checks (code) -> [repair x1] -> storyboard (LLM) -> checks (code) -> files
 ```
-Flowchart: `docs/flowchart.png`. Decisions and honest limits: `docs/process_note.md`.
+Current editorial workflow: [docs/flowchart.svg](docs/flowchart.svg). Start with [docs/README.md](docs/README.md) and [submission note](docs/SUBMISSION_NOTE.md). The old V1 PNG is in docs/archive.
 
 ## Run
 ```bash
