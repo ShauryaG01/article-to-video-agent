@@ -1,6 +1,6 @@
 """Provider-agnostic LLM call. Standard library only.
 
-Providers: anthropic | openai | gemini (live API, key from env) and `replay` (reads a saved response from disk,
+Providers: anthropic | openai | gemini | openrouter (live API, key from env) and `replay` (reads a saved response from disk,
 used for the checked-in samples and for tests). Model names are never hard-coded: pass --model or set S2V_MODEL.
 """
 from __future__ import annotations
@@ -54,6 +54,15 @@ def complete(provider: str, model: str | None, system: str, user: str, replay_pa
         r = _post("https://api.openai.com/v1/chat/completions", {"authorization": "Bearer " + os.environ["OPENAI_API_KEY"]},
                   {"model": model, "response_format": {"type": "json_object"},
                    "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]})
+        return extract_json(r["choices"][0]["message"]["content"])
+    if provider == "openrouter":
+        if not model.endswith(":free") or "/" not in model:
+            raise ValueError("OpenRouter requires an explicit named :free model; no paid or random fallback")
+        r = _post("https://openrouter.ai/api/v1/chat/completions",
+                  {"authorization": "Bearer " + os.environ["OPENROUTER_API_KEY"]},
+                  {"model": model, "response_format": {"type": "json_object"},
+                   "provider": {"require_parameters": True},
+                   "messages": [{"role":"system","content":system},{"role":"user","content":user}]})
         return extract_json(r["choices"][0]["message"]["content"])
     if provider == "gemini":
         r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", {"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
