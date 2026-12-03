@@ -146,3 +146,42 @@ def quality_errors(report,content):
 def quality_score(report):
     q=report.get("quality",{}) if isinstance(report,dict) else {}
     return score({k:v.get("score") for k,v in q.items() if isinstance(v,dict)},QUALITY)
+
+
+def handoff_md(content,plan,sp,sb,review):
+    """Human-readable decision package, without claiming the specified video exists."""
+    out=["# Editorial handoff", "", f"Status: {review['status']} | Review: {review['review_independence']} | Human approval: no", "",
+         "This is a written production specification, not a rendered video. Scores are editorial model judgments.", "",
+         "## Content and learning", "", content["learning_objective"], "", "Misconception: "+content["misconception"],
+         "", f"Planned duration: {content['target_runtime_sec']} sec; word budget: {content['word_budget']}", "",
+         "### Content decisions"]
+    for i in content["items"]:
+        out.append(f"- **{i['id']} ({i['priority']}, {i['delivery']})** — {i['statement']} [{', '.join(i['refs'])}]. Rationale: {i['rationale']}")
+    out+=["","## Creative decisions","",plan["rationale"],""]
+    for n,t in enumerate(plan["treatments"]):
+        out.append(f"### Treatment {n+1}: {t['format']} — {'selected' if n==plan['selected_index'] else 'alternative'}")
+        out.append(f"Weighted score: {score(t['scores'],WEIGHTS)}/100; gate: {t['hard_gate']} — {t['gate_reason']}")
+        out.append(f"References: {', '.join(t['reference_ids'])}; teaching moment: {t['teaching_moment']}; visual proof: {t['visual_proof']}; risks: {t['risks']}")
+        for k,v in t["score_rationale"].items():out.append(f"- {k}: {v}")
+    for r in plan["rejected"]:out.append(f"- Rejected treatment {r['index']+1}: {r['why']}")
+    out+=["","### Creative controls"]+[f"- {k}: {v}" for k,v in plan["controls"].items()]
+    out+=["","### Learning assessment",f"- Question: {plan['assessment']['question']}",f"- Answer: {plan['assessment']['answer']}",f"- Transfer: {plan['assessment']['transfer']}"]
+    out+=["","## Screenplay direction"]
+    for s in sp["scenes"]:
+        out += ["",f"### Scene {s['n']} | {s['start_sec']}–{s['start_sec']+s['duration_sec']}s","",
+                "**Voiceover:** "+s["voiceover"],"", "**Delivery:** "+s["voice_direction"],
+                "", "**BGM:** "+str(s["bgm"])+"; **SFX:** "+str(s["sfx"]),
+                "", "**Visual:** "+s["visual"]["description"],"", "**Objects:** "+", ".join(s["visual"]["objects"]),
+                "", "**Change and purpose:** "+s["visual"]["state_change"]+" — "+s["visual"]["reason"],
+                "", "**Content IDs:** "+", ".join(s["content_ids"])]
+    out+=["","## Storyboard specification"]
+    for f in sb["frames"]:
+        out+=["",f"### Shot {f['shot']} | {f['start_sec']}–{f['end_sec']}s","",
+              "**VO:** "+f["voiceover_excerpt"],"","**Visual:** "+f["visual"],"","**Motion:** "+f["motion"],
+              "","**State:** "+f["state_before"]+" → "+f["state_after"],"","**Cut rationale:** "+f["cut_reason"],
+              "","**Asset:** "+f["asset_type"]+" — "+f["asset_evidence"],"","**Hold exception:** "+str(f.get("hold_reason",""))]
+    out+=["","## Editorial review"]
+    for stage in ("screenplay","storyboard"):
+        for i,r in enumerate(review[stage+"_reviews"],1):
+            out.append(f"- {stage}, attempt {i}: score {r['quality_score']}; errors: {r['errors']}")
+    return "\n".join(out)+"\n"
