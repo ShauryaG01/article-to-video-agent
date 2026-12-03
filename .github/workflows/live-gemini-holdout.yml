@@ -42,9 +42,9 @@ jobs:
               if provider!="gemini" or model not in (writer,reviewer):
                   raise RuntimeError("Unexpected provider or model")
               if len(calls)>=13: raise RuntimeError("Call budget exceeded")
-              record={"model":model,"status":"started"}
+              record={"model":model,"stage":system.split(":",1)[0][:80],"status":"started"}
               calls.append(record)
-              print("Live call",len(calls),model,flush=True)
+              print("Live call",len(calls),model,record["stage"],flush=True)
               try:
                   result=original(provider,model,system,user,None)
                   record["status"]="returned_json"
@@ -81,3 +81,5 @@ jobs:
           retention-days: 7
 
 # Second live attempt with canonical source-ledger IDs.
+
+# Structured contracts verification after reported local validation failures.
