@@ -1,0 +1,82 @@
+{
+  "status": "Reference techniques, not templates to copy. Pacing targets are hypotheses; no retention study.",
+  "references": [
+    {
+      "id": "ted_ed_scripts",
+      "url": "https://www.youtube.com/watch?v=l_NYrWqUR40",
+      "borrow": "Concrete question or story, conversational narration, conceptual reveal. Four transcript measurements in style_profile.measured.json: mean 143 WPM, mean 15.9 words per sentence.",
+      "evidence": "Measured transcripts only; actual TED-Ed visual cuts not measured."
+    },
+    {
+      "id": "pixar_character",
+      "url": "https://www.khanacademy.org/humanities/hass-storytelling/storytelling-pixar-in-a-box/ah-piab-character/v/piab-characters",
+      "borrow": "Character demonstration followed by practical exercise.",
+      "evidence": "Official lesson description, not frame measurement."
+    },
+    {
+      "id": "notion_walkthrough",
+      "url": "https://www.notion.com/en-gb/help/guides/creating-a-page",
+      "borrow": "Task-led interface demonstration; actual verified UI only.",
+      "evidence": "Official guide, not frame measurement."
+    },
+    {
+      "id": "sherpa_audio",
+      "url": "https://sherpa.pocketfm.com/academy",
+      "borrow": "Use sourced story examples and expressive narration, not copyrighted show recordings or invented plot details.",
+      "evidence": "Academy article examples; V1 Charon narration is production baseline."
+    }
+  ],
+  "proposed_defaults": {
+    "audio_demonstration": {
+      "shot": [
+        4,
+        8
+      ],
+      "beat": [
+        2,
+        5
+      ]
+    },
+    "character_case": {
+      "shot": [
+        4,
+        8
+      ],
+      "beat": [
+        2,
+        5
+      ]
+    },
+    "system_simulation": {
+      "shot": [
+        6,
+        10
+      ],
+      "beat": [
+        3,
+        5
+      ]
+    },
+    "decision_walkthrough": {
+      "shot": [
+        7,
+        15
+      ],
+      "beat": [
+        3,
+        6
+      ]
+    },
+    "guided_product_tour": {
+      "shot": [
+        7,
+        15
+      ],
+      "beat": [
+        3,
+        6
+      ]
+    }
+  },
+  "exceptions": "Hold longer when a quote, chart, condition or UI needs reading. Do not mandate a cut just to meet interval. No decorative zoom cadence asserted as proven."
+}
