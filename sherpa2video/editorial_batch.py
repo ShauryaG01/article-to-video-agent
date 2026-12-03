@@ -25,7 +25,7 @@ def main():
     def redact(s):
         for secret in secrets:s=s.replace(secret,"[REDACTED]")
         return s
-    report={"scope":"screenplay_and_storyboard_only","writer":{"provider":"gemini","model":writer},"reviewer":{"provider":review_provider,"model":reviewer},"review_independence":"cross_provider" if review_provider!="gemini" else ("self_review" if reviewer==writer else "same_provider_different_model"),"calls":[],"articles":[],"model_call_budget":60,"no_model_fallback":True}
+    report={"scope":"screenplay_and_storyboard_only","writer":{"provider":"gemini","model":writer},"reviewer":{"provider":review_provider,"model":reviewer},"review_independence":"cross_provider" if review_provider!="gemini" else ("self_review" if reviewer==writer else "same_provider_different_model"),"calls":[],"articles":[],"model_call_budget":min(60,max(1,int(os.environ.get("EDITORIAL_CALL_BUDGET","20")))),"no_model_fallback":True}
     real=llm.complete
     def save():
         (out/"batch_status.json").write_text(redact(json.dumps(report,indent=2,ensure_ascii=False)),encoding="utf8")
@@ -44,7 +44,7 @@ def main():
             row["elapsed_sec"]=round(time.monotonic()-t,2);save()
     failed_service=False
     with patch.object(llm,"complete",tracked):
-        for group,path in ARTICLES:
+        for group,path in ARTICLES[max(0,int(os.environ.get("EDITORIAL_START","0"))):]:
             if failed_service or len(report["calls"])>=report["model_call_budget"]:break
             url="https://sherpa.pocketfm.com/academy/"+path
             row={"group":group,"url":url,"status":"started"}
