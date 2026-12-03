@@ -37,9 +37,10 @@ def plan_errors(plan, article):
     if not isinstance(ts,list) or len(ts)!=3 or not all(isinstance(t,dict) for t in ts):
         return e+["need three treatments"]
     if type(idx) is not int or not 0<=idx<3: e.append("invalid selected treatment")
-    for t in ts:
+    for i,t in enumerate(ts):
         if t.get("format") not in FORMATS: e.append("unknown treatment format")
-        if not all(nonempty(t.get(k)) for k in ("hook_strategy","teaching_moment","visual_proof","dependencies","risks","why")): e.append("treatment missing rationale or dependencies")
+        missing=[k for k in ("hook_strategy","teaching_moment","visual_proof","dependencies","risks","why") if not nonempty(t.get(k))]
+        if missing:e.append(f"treatment {i}: missing or empty fields {missing}")
         refs=t.get("reference_ids")
         if not isinstance(refs,list) or not refs or any(not isinstance(r,str) or r not in REFERENCE_IDS for r in refs): e.append("unknown reference")
     if len({(str(t.get("format")),str(t.get("teaching_moment"))) for t in ts})!=3: e.append("treatments must be distinct")
@@ -97,7 +98,8 @@ def review(llm, provider, model, article, gb, plan, candidate, stage, screenplay
     system = REVIEW_PROMPT
     if content is not None:
         from .editorial import REVIEW_EXTENSION
-        system += "\n" + REVIEW_EXTENSION
+        from .contracts import attach, review as review_contract
+        system = attach(system + "\n" + REVIEW_EXTENSION, review_contract(article,content,expected))
         context["content_ledger"] = content
     try:
         report=llm.complete(provider,model,system,"ARTICLE:\n"+article.to_prompt_text()+"\nREVIEW INPUT:\n"+json.dumps(context,ensure_ascii=False),None)
