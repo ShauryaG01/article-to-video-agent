@@ -26,7 +26,9 @@ def canonical_content(raw,art):
     extra=[]
     for i,r in enumerate(rows,1):
         if not isinstance(r,dict):extra.append(r);continue
+        from .reliability import clean_refs
         v=dict(r);v["id"]=f"C{i:02d}"
+        v["refs"]=clean_refs(v.get("refs"),art)
         extra.append(v)
     p["items"]=mandatory+extra
     return p
@@ -71,13 +73,20 @@ def canonical_plan(raw):
     If the model picked a different index, preserve it for a targeted repair rather
     than rewriting treatment-specific controls/rationale to pretend they fit."""
     if not isinstance(raw,dict):return raw
-    p=dict(raw);ts=p.get("treatments")
+    import copy
+    from .reliability import normalize_scores
+    p=copy.deepcopy(raw);ts=p.get("treatments")
     if not isinstance(ts,list) or not all(isinstance(t,dict) for t in ts):return p
     ranks=[]
     for i,t in enumerate(ts):
+        t["scores"]=normalize_scores(t.get("scores"))
         v=score(t.get("scores"),WEIGHTS)
         if v is not None and t.get("hard_gate")=="pass":ranks.append((v,-i))
     p["computed_selected_index"]=-max(ranks)[1] if ranks else None
+    if isinstance(p.get("controls"),dict):
+        p["controls"].update(voice="Charon",audio_policy="narration_only",transition="straight_cut")
+        if not text(p["controls"].get("hold_exceptions")):
+            p["controls"]["hold_exceptions"]="Hold for legibility when the learner must read a quote, condition or UI field; justify each exception."
     return p
 
 def treatment_errors(plan,content):
