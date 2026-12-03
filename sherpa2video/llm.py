@@ -4,16 +4,27 @@ Providers: anthropic | openai | gemini (live API, key from env) and `replay` (re
 used for the checked-in samples and for tests). Model names are never hard-coded: pass --model or set S2V_MODEL.
 """
 from __future__ import annotations
-import json, os, re, urllib.request, urllib.error, pathlib
+import json, os, re, urllib.request, urllib.error, pathlib, time
 
 
 def _post(url, headers, payload):
     req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers={"content-type": "application/json", **headers})
-    try:
-        with urllib.request.urlopen(req, timeout=180) as r:
-            return json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"LLM HTTP {e.code}: {e.read().decode()[:400]}")
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            detail=e.read().decode(errors="replace")[:400]
+            if e.code not in (429, 500, 502, 503, 504) or attempt==2:
+                raise RuntimeError(f"LLM HTTP {e.code}: {detail}") from None
+            # Bound retries; never change model or provider silently.
+            retry=e.headers.get("Retry-After","")
+            try: delay=min(30,max(2,float(retry)))
+            except (ValueError,TypeError): delay=2*(2**attempt)
+            time.sleep(delay)
+        except (TimeoutError, urllib.error.URLError):
+            if attempt==2: raise RuntimeError("LLM network request failed after bounded retries") from None
+            time.sleep(2*(2**attempt))
 
 
 def extract_json(text: str) -> dict:
