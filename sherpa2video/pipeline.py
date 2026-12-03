@@ -203,14 +203,14 @@ def main(argv=None):
     ap = argparse.ArgumentParser(prog="sherpa2video")
     ap.add_argument("url")
     ap.add_argument("--out", default="out")
-    ap.add_argument("--provider", default="anthropic", choices=["anthropic", "openai", "gemini", "replay"])
+    ap.add_argument("--provider", default="anthropic", choices=["anthropic", "openai", "gemini", "openrouter", "replay"])
     ap.add_argument("--model")
     measured = ROOT / "reference" / "style_profile.measured.json"
     ap.add_argument("--style", default=str(measured if measured.exists() else ROOT / "reference" / "style_profile.json"))
     ap.add_argument("--replay-dir", default=str(ROOT / "samples"))
     ap.add_argument("--creative", action="store_true", help="Add creative planning, learning assessment and semantic gates to the V1 pipeline")
     ap.add_argument("--editorial", action="store_true", help="Strict pre-production editorial gates; implies --creative")
-    ap.add_argument("--review-provider", choices=["anthropic", "openai", "gemini"])
+    ap.add_argument("--review-provider", choices=["anthropic", "openai", "gemini", "openrouter"])
     ap.add_argument("--review-model")
     a = ap.parse_args(argv)
     a.creative = a.creative or a.editorial
