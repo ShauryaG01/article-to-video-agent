@@ -14,8 +14,11 @@ def _post(url, headers, payload):
             with urllib.request.urlopen(req, timeout=90) as r:
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
-            detail=e.read().decode(errors="replace")[:400]
-            if e.code not in (429, 500, 502, 503, 504) or attempt==2:
+            raw=e.read().decode(errors="replace")
+            detail=raw[:400]
+            # A hard free-tier quota cannot be solved by immediate retries.
+            quota_exhausted=e.code==429 and ("generate_content_free_tier_requests" in raw or "requests_per_day" in raw.lower() or "per day" in raw.lower())
+            if quota_exhausted or e.code not in (429, 500, 502, 503, 504) or attempt==2:
                 raise RuntimeError(f"LLM HTTP {e.code}: {detail}") from None
             # Bound retries; never change model or provider silently.
             retry=e.headers.get("Retry-After","")
