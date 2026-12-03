@@ -13,7 +13,7 @@ Updated 3 December 2026. Distinguish baseline fixtures, simulated model tests an
 | OpenRouter | Stubbed adapter tests passed | No real key/model response verified |
 | Held-out external experiment | Draft then editorial repair retained under research/holdout/ | Not a native agent run, reviewer identity unspecified |
 
-Seven-article batch: five development samples and two holdouts. At least 7 model calls per complete editorial run (49 across seven, before repair/retry); default batch cap 20 logical calls. Quota is the immediate live blocker. Native semantic and editorial score reliability is not measured.
+Seven-article batch: five development samples and two holdouts. At least 7 model calls per complete editorial run (49 across seven, before repair/retry); default batch cap 20 logical calls. Quota was the earlier GitHub blocker; the user reports a replacement key works, but local validation failures now block the run. Native semantic and editorial score reliability is not measured.
 
 ## Baseline sample measurements (V1, historical)
 
@@ -47,3 +47,6 @@ Quality rubric: factual accuracy 25, instructional effectiveness 20, narrative 1
 Run five development and two held-out articles with explicitly recorded generator/reviewer IDs. Record attempts, completion and blocker rates, word counts, source discrepancies and reviewer disagreements; inspect candidate handoffs manually. Include deliberately corrupted qualifiers, negation, attribution and missing conditions in a future benchmark. Compare against V1 using the same human rubric, blind to generation path where feasible. Report actual sample size and failures; don't turn fixture replay success into a production accuracy percentage.
 
 See [REVIEW](REVIEW.md) for manual checks and [recommendations](RECOMMENDATIONS.md) for priorities.
+
+## Latest status — structured contracts and submission boards (3 Dec 2026)
+The user reports a replacement Gemini key works and three separate local editorial runs failed at different validation stages (source refs, missing treatment rationale, no eligible treatment) before storyboard. This supersedes quota as the user's immediate local blocker; those local logs are not committed. The code now passes article-specific JSON response schemas to Gemini for content, creative plan, screenplay, storyboard and review; source IDs are enumerated, required fields are explicit, eligible ranking is computed in Python, and diagnostics are more specific. Actual semantic, factual, timing and quality gates remain. [CI](https://github.com/ShauryaG01/article-to-video-agent/actions/runs/47063150256): 41 tests and five baseline replays passed. [Native follow-up](https://github.com/ShauryaG01/article-to-video-agent/actions/runs/47063218606) was triggered; no passing native package is claimed pending the actual result. The [submission index](../submission/README.md) now links all five illustrated baseline boards (115 existing panels) and screenplays, clearly labelled V1 and not new native editorial output.

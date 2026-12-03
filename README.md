@@ -83,3 +83,6 @@ python -m sherpa2video https://sherpa.pocketfm.com/academy/plan-your-story/outli
   --out independent-editorial
 ```
 If Gemini quota is exhausted, use named free OpenRouter writer and reviewer models from different model families instead, explicitly documenting that both use the same gateway. No automatic fallback. Model availability/rate limits are not guaranteed. OpenRouter lists 50 free-variant requests/day without purchased credits (https://openrouter.ai/collections/free-models); failed requests count. Use public Academy data only, verify data policies and account limits. The OpenRouter adapter has stub tests but has not been used with real credentials.
+
+## Submission package
+[Open the submission index](submission/README.md) for five screenplays and five illustrated V1 storyboard boards (115 panels), along with the process note. These are repackaged existing samples, not newly generated editorial outputs. See [evaluation status](docs/EVAL.md) for the current structured-contract fixes and live verification.
