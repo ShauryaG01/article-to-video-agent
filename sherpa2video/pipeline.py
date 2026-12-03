@@ -194,8 +194,8 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
                     (d / "storyboard_errors.txt").unlink()
     if creative_mode:
         save_review("blocked" if errors else "pending_human_review", errors)
-        if editorial_mode:
-            creative.write_json(d / "package_status.json", {"status": review_state["status"], "human_approval": False, "review_independence": review_state["review_independence"], "scope": "screenplay_and_storyboard_only", "errors": errors, "quality_scores": {stage: [r["quality_score"] for r in review_state[stage+"_reviews"]] for stage in ("screenplay","storyboard")}})
+        if editorial_mode and not errors and sb is not None:
+            (d / "editorial_handoff.md").write_text(editorial.handoff_md(content,plan,sp,sb,review_state),encoding="utf8")
     return art, sp, sb, errors, warns, stats
 
 
