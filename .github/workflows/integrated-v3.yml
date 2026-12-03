@@ -1,0 +1,28 @@
+name: Integrated agent verification
+on:
+  push:
+    branches: [integrated-v3]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Replay five existing V1 packages
+        run: |
+          set -e
+          for slug in write-an-opening-that-hooks villains-and-rivals-listeners-love-to-hate how-listeners-find-your-story how-to-apply-for-a-gold-contract sherpa-in-five-minutes; do
+            python -m sherpa2video "tests/fixtures/${slug}.html" --provider replay --out verification-output
+          done
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: integrated-v1-replay
+          path: verification-output

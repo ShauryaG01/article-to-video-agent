@@ -1,0 +1,85 @@
+name: Live Gemini holdout verification
+on:
+  push:
+    branches: [integrated-v3]
+    paths: ['.github/workflows/live-gemini-holdout.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: sherpa-live-holdout
+  cancel-in-progress: false
+jobs:
+  live:
+    if: github.ref == 'refs/heads/integrated-v3'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Generate and review one unseen article
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          from sherpa2video import pipeline, extract, llm
+          from unittest.mock import patch
+          out=pathlib.Path("live-holdout")
+          out.mkdir(exist_ok=True)
+          key=os.environ.get("GEMINI_API_KEY","")
+          writer="gemini-3-flash-preview"
+          reviewer="gemini-3-flash-preview"
+          url="https://sherpa.pocketfm.com/academy/plan-your-story/outline-your-first-10-episodes"
+          source=url
+          calls=[]
+          status={"writer":writer,"reviewer":reviewer,"same_provider":True,"review_independence":"self_review","scope":"screenplay_and_storyboard_only","source_url":url,"paid_fallback":False,"status":"not_started","calls":calls}
+          original=llm.complete
+          def tracked(provider,model,system,user,replay_path=None):
+              if provider!="gemini" or model not in (writer,reviewer):
+                  raise RuntimeError("Unexpected provider or model")
+              if len(calls)>=13: raise RuntimeError("Call budget exceeded")
+              record={"model":model,"stage":system.split(":",1)[0][:80],"status":"started"}
+              calls.append(record)
+              print("Live call",len(calls),model,record["stage"],flush=True)
+              try:
+                  result=original(provider,model,system,user,None)
+                  record["status"]="returned_json"
+                  return result
+              except (Exception,SystemExit) as e:
+                  record["status"]="failed"
+                  record["error"]=str(e).replace(key,"[REDACTED]")[:600]
+                  raise
+          try:
+              if not key: raise RuntimeError("GEMINI_API_KEY is missing from GitHub Actions secrets")
+              try:
+                  extract.load(url)
+                  status["source_mode"]="live_url"
+              except Exception as e:
+                  source="tests/fixtures/outline-your-first-10-episodes.html"
+                  status["source_mode"]="saved_public_article_fixture"
+                  status["url_fetch_error"]=str(e).replace(key,"[REDACTED]")[:300]
+              with patch.object(llm,"complete",tracked):
+                  art,sp,sb,errs,warns,stats=pipeline.run(source,str(out),"gemini",writer,str(pathlib.Path("reference/style_profile.measured.json")),replay_dir=None,max_repairs=1,creative_mode=True,review_provider="gemini",review_model=reviewer,editorial_mode=True)
+              status.update(status="blocked" if errs or sb is None else "pending_human_review",errors=errs,warnings=warns,stats=stats,storyboard_generated=sb is not None)
+          except (Exception,SystemExit) as e:
+              status.update(status="failed",error=str(e).replace(key,"[REDACTED]")[:1000] if key else str(e)[:1000])
+          report=json.dumps(status,indent=2,ensure_ascii=False)
+          if key: report=report.replace(key,"[REDACTED]")
+          (out/"run_status.json").write_text(report,encoding="utf8")
+          print(report)
+          if status["status"]!="pending_human_review": raise SystemExit(1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-gemini-holdout
+          path: live-holdout/
+          retention-days: 7
+
+# Second live attempt with canonical source-ledger IDs.
+
+# Structured contracts verification after reported local validation failures.

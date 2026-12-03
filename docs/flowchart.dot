@@ -1,21 +1,23 @@
-digraph G {
-  rankdir=TB; fontname="Helvetica"; node [fontname="Helvetica", shape=box, style="rounded,filled", fillcolor="#f3f0ff", color="#4a2b63"]; edge [color="#4a2b63"];
-  url [label="Sherpa article URL", fillcolor="#fff5dc"];
-  ext [label="1. EXTRACT\n(code, no LLM)\nHTML -> blocks with ids\nIn-short, steps, tables,\nexamples + their source"];
-  style [label="Style profile\n(script pacing from 4 TED-Ed\ntranscripts; visuals not measured)", fillcolor="#e8f7f2"];
-  gb [label="0. GROWTH BRIEF\n(LLM, checked by code)\nsegment, funnel stage, ONE action\nmetric + guardrail, 3 hook variants\nCTA + hooks must be verbatim\nassumptions must be stated", fillcolor="#ffe9c7"];
-  sp [label="2. SCREENPLAY\n(LLM)\nscenes: VO, BGM, SFX, visual,\nsource_refs, claims, flags", fillcolor="#e1d8ff"];
-  val [label="CHECKS (code, no LLM)\nnumbers + quotes must exist in article\nrefs exist, claims typed\ninference must be flagged\n180-240s, VO fits scene at 150 wpm\nevery In-short bullet covered or flagged", shape=box, fillcolor="#ffe3e3"];
-  rep [label="one repair round:\nerrors fed back to LLM", fillcolor="#ffe3e3"];
-  sb [label="3. STORYBOARD\n(LLM)\n1-3 shots per scene,\ntiming, framing, motion,\ntransition, exact VO excerpt", fillcolor="#e1d8ff"];
-  val2 [label="CHECKS\nshot times inside scene\nVO excerpt is a real substring", fillcolor="#ffe3e3"];
-  out [label="Outputs\ngrowth_brief.md\nscreenplay.md/json\nstoryboard.md/html/json\nchecks.json (errors, warnings)\nreviewer flags", fillcolor="#fff5dc"];
-  tts [label="Narration (TTS)\nthen ALIGN: faster-whisper\nword times + script match %\n(checks the audio says the script)", fillcolor="#e8f7f2"];
-  hf [label="4. HYPERFRAMES EXPORT\nper shot: code-drawn art,\narticle screenshot or open-licence stock\ncaptions on real word times\nprovenance.json per asset", fillcolor="#e8f7f2"];
-  vid [label="video .mp4\n(frame-inspected at cuts,\nflicker measured,\ncompressed under 16 MB)", fillcolor="#fff5dc"];
-  rev [label="INDEPENDENT REVIEW\nre-read every sentence vs article:\nnumbers, quotes, quantifiers,\nmeaning flips -> flags or re-record", fillcolor="#ffe3e3"];
-  mode [label="Render mode (a choice)\ncalm: slow zoom, sentence captions\nengage: + hook, punch-in, teasers,\noutro callback", fillcolor="#e8f7f2"];
-  ab [label="MEASURE (in Sherpa)\n3 hook variants vs holdout\naction rate + guardrail\n-> edit one scene, or kill", fillcolor="#ffe9c7"];
-  human [label="Human review\nflags + warnings", fillcolor="#fff5dc"];
-  url -> ext -> gb -> sp; ext -> sp; style -> sp; sp -> val; val -> rep [label="errors"]; rep -> sp [style=dashed]; val -> sb [label="pass"]; sb -> val2 -> out -> human; out -> tts -> hf -> vid; out -> hf; out -> rev -> human; mode -> hf; vid -> ab; ab -> gb [style=dashed, label="learn"];
+digraph Editorial {
+  graph [rankdir=TB, bgcolor="white", pad=0.3, nodesep=0.42, ranksep=0.42, fontname="Helvetica", labelloc=t, label="SHERPA ACADEMY — EDITORIAL AGENT\nArticle to reviewed screenplay and storyboard; no video creation", fontsize=22];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.18,0.12"]; edge [fontname="Helvetica", fontsize=10, color="#56667b"];
+  extract [label="01  Article extraction\nFetch URL; parse article into source blocks\nStable IDs, examples, tables and In-short bullets\narticle.json", fillcolor="#eaf1f7", color="#557d9e"];
+  growth [label="02  Growth brief\nAudience, funnel, action, metric and guardrail\nThree source-grounded hooks; validate\ngrowth_brief.json", fillcolor="#e8f2ee", color="#488267"];
+  ledger [label="03  Content priorities\nCanonical mandatory summary + model-selected claims\nMust / should / optional; delivery, omissions, word budget\ncontent_plan.json", fillcolor="#e8f2ee", color="#488267"];
+  plan [label="04  Creative direction\nThree treatments; weighted choice and rationale\nReference, visual grammar, timing, voice and learning\ncreative_plan.json + learning_assessment.json", fillcolor="#e8f2ee", color="#488267"];
+  screenplay [label="05  Screenplay\n180–240s; VO, BGM/SFX notes, visual purpose\nScene claims, source IDs, ledger IDs and state change\nscreenplay.json / .md", fillcolor="#e8f2ee", color="#488267"];
+  spcheck [label="06  Screenplay gates\nCode: timing, source checks, 125–145 overall WPM\nReviewer: semantics, coverage and quality ≥ 85\nchecks.json + creative_review.json", fillcolor="#f8eddd", color="#a47738"];
+  board [label="07  Storyboard\nShot framing, objects, state changes, visual proof\nTiming, VO excerpts, asset evidence and cut reasons\nstoryboard.json / .md / .html", fillcolor="#e8f2ee", color="#488267"];
+  sbcheck [label="08  Storyboard gates\nCode: timing, continuity and exact ordered VO coverage\nReviewer: semantics, coverage and quality ≥ 85\ncreative_review.json", fillcolor="#f8eddd", color="#a47738"];
+  handoff [label="09  Written package\nStatus: pending human review, never auto-approved\nEditor resolves flags and verifies source/visual feasibility\npackage_status.json + editorial_handoff.md", fillcolor="#e9edf4", color="#677c9a"];
+  reference [label="Reference evidence\nCatalog + research; pacing hypotheses", fillcolor="#f1f6fa", color="#557d9e"];
+  review [label="Configured reviewer\nSelf-review is not independent\nNo silent model fallback", fillcolor="#f1f6fa", color="#557d9e"];
+  blocked [label="BLOCKED\nPersistent error / invalid growth\nProvider failure may interrupt", fillcolor="#fff0e7", color="#a47738"];
+  extract -> growth -> ledger -> plan -> screenplay -> spcheck -> board -> sbcheck -> handoff;
+  reference -> plan; review -> spcheck; review -> sbcheck;
+  growth -> blocked [label="invalid", color="#a47738"];
+  ledger -> ledger [label="one repair", color="#a47738"]; ledger -> blocked [label="still invalid", color="#a47738"];
+  plan -> plan [label="one repair", color="#a47738"]; plan -> blocked [label="still invalid", color="#a47738"];
+  spcheck -> screenplay [label="one repair", color="#a47738"]; spcheck -> blocked [label="still invalid", color="#a47738"];
+  sbcheck -> board [label="one repair", color="#a47738"]; sbcheck -> blocked [label="still invalid", color="#a47738"];
 }

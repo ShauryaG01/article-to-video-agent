@@ -1,0 +1,21 @@
+digraph G {
+  rankdir=TB; fontname="Helvetica"; node [fontname="Helvetica", shape=box, style="rounded,filled", fillcolor="#f3f0ff", color="#4a2b63"]; edge [color="#4a2b63"];
+  url [label="Sherpa article URL", fillcolor="#fff5dc"];
+  ext [label="1. EXTRACT\n(code, no LLM)\nHTML -> blocks with ids\nIn-short, steps, tables,\nexamples + their source"];
+  style [label="Style profile\n(script pacing from 4 TED-Ed\ntranscripts; visuals not measured)", fillcolor="#e8f7f2"];
+  gb [label="0. GROWTH BRIEF\n(LLM, checked by code)\nsegment, funnel stage, ONE action\nmetric + guardrail, 3 hook variants\nCTA + hooks must be verbatim\nassumptions must be stated", fillcolor="#ffe9c7"];
+  sp [label="2. SCREENPLAY\n(LLM)\nscenes: VO, BGM, SFX, visual,\nsource_refs, claims, flags", fillcolor="#e1d8ff"];
+  val [label="CHECKS (code, no LLM)\nnumbers + quotes must exist in article\nrefs exist, claims typed\ninference must be flagged\n180-240s, VO fits scene at 150 wpm\nevery In-short bullet covered or flagged", shape=box, fillcolor="#ffe3e3"];
+  rep [label="one repair round:\nerrors fed back to LLM", fillcolor="#ffe3e3"];
+  sb [label="3. STORYBOARD\n(LLM)\n1-3 shots per scene,\ntiming, framing, motion,\ntransition, exact VO excerpt", fillcolor="#e1d8ff"];
+  val2 [label="CHECKS\nshot times inside scene\nVO excerpt is a real substring", fillcolor="#ffe3e3"];
+  out [label="Outputs\ngrowth_brief.md\nscreenplay.md/json\nstoryboard.md/html/json\nchecks.json (errors, warnings)\nreviewer flags", fillcolor="#fff5dc"];
+  tts [label="Narration (TTS)\nthen ALIGN: faster-whisper\nword times + script match %\n(checks the audio says the script)", fillcolor="#e8f7f2"];
+  hf [label="4. HYPERFRAMES EXPORT\nper shot: code-drawn art,\narticle screenshot or open-licence stock\ncaptions on real word times\nprovenance.json per asset", fillcolor="#e8f7f2"];
+  vid [label="video .mp4\n(frame-inspected at cuts,\nflicker measured,\ncompressed under 16 MB)", fillcolor="#fff5dc"];
+  rev [label="INDEPENDENT REVIEW\nre-read every sentence vs article:\nnumbers, quotes, quantifiers,\nmeaning flips -> flags or re-record", fillcolor="#ffe3e3"];
+  mode [label="Render mode (a choice)\ncalm: slow zoom, sentence captions\nengage: + hook, punch-in, teasers,\noutro callback", fillcolor="#e8f7f2"];
+  ab [label="MEASURE (in Sherpa)\n3 hook variants vs holdout\naction rate + guardrail\n-> edit one scene, or kill", fillcolor="#ffe9c7"];
+  human [label="Human review\nflags + warnings", fillcolor="#fff5dc"];
+  url -> ext -> gb -> sp; ext -> sp; style -> sp; sp -> val; val -> rep [label="errors"]; rep -> sp [style=dashed]; val -> sb [label="pass"]; sb -> val2 -> out -> human; out -> tts -> hf -> vid; out -> hf; out -> rev -> human; mode -> hf; vid -> ab; ab -> gb [style=dashed, label="learn"];
+}

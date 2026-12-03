@@ -1,35 +1,36 @@
-# Independent faithfulness review (Dec 2)
+# Faithfulness and creative review
 
-A fresh, adversarial re-read of every spoken sentence in the five screenplays against the extracted article text (`outputs/<slug>/article.json`), after the checker and grounding score had already passed. It is a second pass by the same assistant that wrote the samples, with a different brief (find what is wrong), not a different model. A human or a second model check is still the stronger test.
+## Status
+This is the review protocol for editorial mode plus an honest record of the earlier review. **The Dec 2 V1 pass was a second reading by the same assistant, not independent review.** The old title was misleading. The complete historical report is preserved in [archive/REVIEW_V1.md](archive/REVIEW_V1.md).
 
-## What was checked
-1. **Numbers.** Every digit and spelled-out number in each voiceover and on-screen text, searched in the article text (mechanical), then read in context.
-2. **Quotes.** Every quoted string in the voiceover, searched verbatim in the article (mechanical), then read in context.
-3. **Claims and meaning flips.** Every sentence read for added or dropped quantifiers (every, most, at least, up to, only), direction (more or less, before or after), negation, conditions, who does what to whom, and anything stated as article fact that the article only implies.
-4. **Visuals.** The one data visual (the Grow retention chart) checked against the article's figures.
+Current code supports a separate reviewer, but no native editorial package with independent model review has passed. The separate user-reported same-model demo is not independent evaluation. See [EVAL.md](EVAL.md).
 
-## Result
-| Deck | Wrong numbers | Fake quotes | Meaning flips | Soft issues |
-|---|---|---|---|---|
-| Sherpa in five minutes | 0 | 0 | 0 | 0 |
-| Write an opening that hooks | 0 | 0 | 0 | 0 |
-| How listeners find your story | 0 | 0 | 0 | 2 (below) |
-| Villains and rivals | 0 | 0 | 0 | 2 (below) |
-| Gold contract | 0 | 0 | 0 | 2 (below) |
+## Review layers
+1. Deterministic checks: source ID existence, known numbers, verbatim quotations, flagged inferences, timing and mandatory ledger assignment. These do not prove that a cited block supports a claim.
+2. Semantic model review: compare every scene and shot to the actual source; check entities, numbers and units, quantifiers, negation, causality, attribution, eligibility, omissions and implied visual facts. Every required item must be present exactly once in the review report. A missing or malformed reviewer response blocks the candidate.
+3. Editorial model review: mandatory ledger coverage, quality evidence by criterion and improvements, minimum 85/100; hard errors override scores. See [EVAL.md](EVAL.md).
+4. Human review: no automated approval. Resolve flags, review content selection and editorial choices; verify UI/asset dependencies, then sign off outside the agent.
 
-Soft issues (nothing false, but the wording says more or less than the article):
-- **Villains, scene 8:** "Most weak villains fail in the same few ways." The article lists six "Mistakes to avoid" and says nothing about how common they are. "Most" is the script's wording. Now flagged in the screenplay; fix on re-record is "Avoid six mistakes".
-- **Villains, scene 9:** "She was there to be paid back where everyone could see it" applies the article's small-villain principle to Ms. Gray. Reasonable, was already flagged as inference.
-- **Gold, scene 4:** reads six of eight "what editors look for" items and calls them "the standards". It drops "A clean author track record" (the 50,000-word item is covered in scenes 1 and 3). Now flagged as omitted.
-- **Gold, scene 6:** "Three of them ask you to write about the story itself." Counts three long-text fields; the article does not say it that way. Was already flagged.
-- **Grow, scene 10:** the callback "those few dozen strangers are who is about to read them" ties the intro to the closing advice. Inference, was already flagged.
-- **Grow, chart:** the Ep 10+ bar was drawn at 97 with the label "Ep 10+", but the article says "at least 97". Label is now "Ep 10+ (97+)" in `samples/how-listeners-find-your-story/art.json`. The approved video has to be re-rendered to show it.
+## Review independence labels
+| Manifest value | Meaning |
+|---|---|
+| self_review | Same configured provider and model, separate prompt/call. Not independent |
+| same_provider_different_model | Different configured model, same provider. Confirm actual model family; not independent by default |
+| cross_provider | Different configured provider. Confirm the actual model family and access; a gateway could route to the same family |
 
-## What this does not prove
-Word-level and sentence-level meaning only. It does not check that the structure and emphasis of a whole script match the article's priorities, and it has no live-model error rate to compare against.
+No silent model substitution. OpenRouter named free models are supported, but live access remains unverified. Record configured and, when available, actual returned model identity in any external evaluation. The current manifest records configured identity, not independent certification.
 
-## Fixes applied (Dec 2)
-- Villains scene 8 re-recorded: "Avoid six mistakes: ..." (was "Most weak villains fail in the same few ways").
-- Gold scene 4 re-recorded: "Here is some of what our editorial team looks for in Gold today" (was "the standards").
-- Grow chart label "Ep 10+ (97+)" in the re-rendered Grow video.
-- The two new clips are TTS (Charon), level-matched, and checked against the script with Whisper (Villains 8: 98%, Gold 4: 100%).
+## Editorial acceptance checklist
+- [ ] Article snapshot and fingerprint match the source; current policy/UI owner verified where applicable.
+- [ ] Every mandatory claim is spoken and source-supported; all qualifications and material conditions survive compression.
+- [ ] Quotes, names and figures preserve their original context; inferences and omissions are explicit.
+- [ ] The selected format serves the learning objective; rejected alternatives and evidence are specific.
+- [ ] Narration fits the 180–240s planned runtime and WPM constraints; actual TTS duration is outside scope.
+- [ ] Every storyboard excerpt covers the screenplay in order; no timing gaps or overlaps.
+- [ ] Visual intent and state changes add meaning; no fake UI, unsupported chart data, or unrelated template copy.
+- [ ] Voice/BGM/SFX are purposeful notes; no implication that audio exists or has been listened to.
+- [ ] Assessment checks recall and application; CTA and guardrails match the growth objective.
+- [ ] Check package status, review history, all flags and score evidence. Resolve remaining human issues before handoff.
+
+## Original sample findings (historical)
+The Dec 2 same-assistant pass reported no wrong numbers, fake quotes or meaning flips in its reviewed candidates; it identified six soft findings across Grow, Villains and Gold, including an unsupported “most”, omission of a clean author track record from a list presented as exhaustive, and the 97+ retention chart qualifier. Two wording corrections and a chart-label correction were reported. These are historical observations, not proof of current native quality or comprehensive independent accuracy. The later audit also identified the 25K visibility condition as important; the current content plan requires it. See the archived report and [article decisions](CONTENT_AND_CREATIVE_DECISIONS.md).
