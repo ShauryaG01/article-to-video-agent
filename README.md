@@ -50,3 +50,21 @@ The sample responses were authored by an LLM in-session (no API key was availabl
 
 ## Recommendations
 What to do next, in order of value: [docs/RECOMMENDATIONS.md](docs/RECOMMENDATIONS.md). Process note: docs/process_note.md. Faithfulness review: docs/REVIEW.md.
+
+## Integrated creative mode (V1 + selected V2 improvements)
+
+Use the existing command with `--creative` to add a structured creative plan after the validated growth brief, then semantic checks of both screenplay and storyboard. The original schemas and production tools remain unchanged. The five saved V1 examples remain the baseline; this mode does not regenerate or overwrite their narration.
+
+```bash
+python -m sherpa2video tests/fixtures/outline-your-first-10-episodes.html \
+  --provider anthropic --model YOUR_WRITER_MODEL \
+  --creative --review-provider gemini --review-model YOUR_REVIEW_MODEL \
+  --out integrated-output
+python -m unittest discover -s tests -v
+```
+
+Configure the two provider API keys in your environment; do not commit keys. Omitting the reviewer options uses the configured writing model for a separate review call (not independent-model evidence). A different reviewer provider needs its own model. The original `--provider replay` remains unchanged; creative mode intentionally does not claim replay as a live model test.
+
+New sidecars: `creative_plan.json` (three treatments, rationale, references, controls and rejected alternatives), `learning_assessment.json` (proposed recall and transfer), `creative_review.json` (source fingerprint, review attempts, provenance and final status). A failed or unavailable reviewer blocks the candidate. A successful review means pending human review, not publication approval. The renderer does not enforce this manifest; the operator must verify it before rendering. Use a fresh output directory per run, not the original sample or production directories. Do not pair revised scripts with the old audio.
+
+Decision rationale: [integration supplement](docs/integration_decisions.md). Original [process note](docs/process_note.md) remains the main narrative. The native live-provider path remains unverified; CI uses stubbed model responses and real fixture replays, not paid API calls. External experiments are retained separately in `research/holdout/` and do not count as successful native runs.
