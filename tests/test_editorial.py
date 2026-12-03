@@ -96,6 +96,30 @@ class EditorialTests(unittest.TestCase):
         p=editorial.canonical_plan(p)
         self.assertIsNone(p["computed_selected_index"])
         self.assertTrue(any("no eligible treatment" in e for e in editorial.treatment_errors(p,ledger())))
+    def test_reliability_mechanics(self):
+        from sherpa2video import reliability
+        p=raw_ledger();p["items"][0]["refs"]=[" [is1] "]
+        self.assertEqual(editorial.canonical_content(p,ART)["items"][len(ART.in_short)]["refs"],["IS1"])
+        p=plan();p["treatments"][0]["scores"]["fidelity"]="5.0"
+        self.assertEqual(editorial.canonical_plan(p)["computed_selected_index"],0)
+        sp=reliability.retime(screenplay())
+        self.assertEqual(editorial.screenplay_errors(sp,ledger()),[])
+        sb=storyboard(sp)
+        for s,f in zip(sp["scenes"],sb["frames"]):
+            f["word_end"]=len(s["voiceover"].split())
+        rebuilt=reliability.board_word_ranges(sb,sp)
+        self.assertEqual(editorial.storyboard_errors(rebuilt,sp,plan()),[])
+        sb["frames"][0]["word_end"]-=1
+        with self.assertRaises(ValueError):reliability.board_word_ranges(sb,sp)
+    def test_checkpoint_exact_key(self):
+        from sherpa2video import reliability
+        with tempfile.TemporaryDirectory() as d:
+            c=reliability.Checkpoints(d)
+            self.assertIsNone(c.begin("content","gemini","m","p","u"))
+            c.accept("content",{"ok":True})
+            c=reliability.Checkpoints(d,True)
+            self.assertEqual(c.begin("content","gemini","m","p","u"),{"ok":True})
+            self.assertIsNone(c.begin("content","gemini","different","p","u"))
     def test_editorial_pipeline(self):
         sp=screenplay();sb=storyboard(sp)
         def fake(provider,model,system,user,replay_path=None):
@@ -108,7 +132,9 @@ class EditorialTests(unittest.TestCase):
                 self.assertIn("REFERENCE INTELLIGENCE",user)
                 return plan()
             if "growth strategist" in system:return copy.deepcopy(GB)
-            if "SCREENPLAY JSON:" in user:return copy.deepcopy(sb)
+            if "SCREENPLAY JSON:" in user:
+                actual=json.JSONDecoder().raw_decode(user.split("SCREENPLAY JSON:\n",1)[1])[0]
+                return storyboard(actual)
             return copy.deepcopy(sp)
         with tempfile.TemporaryDirectory() as d,mock.patch.object(llm,"complete",fake):
             _,_,out,errors,_,_=pipeline.run(FIXTURE,d,"gemini","stub",creative_mode=True,editorial_mode=True)

@@ -2,7 +2,7 @@
 from __future__ import annotations
 import argparse, json, pathlib, re, sys
 from dataclasses import asdict
-from . import extract, llm, render, schema, growth, creative, editorial, contracts
+from . import extract, llm, render, schema, growth, creative, editorial, contracts, reliability
 from .validate import validate_screenplay, validate_storyboard
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -17,7 +17,7 @@ def read_prompt(name):
 
 
 def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs=1,
-        creative_mode=False, review_provider=None, review_model=None, editorial_mode=False):
+        creative_mode=False, review_provider=None, review_model=None, editorial_mode=False, resume=False):
     if editorial_mode and not creative_mode:
         raise ValueError('Editorial mode requires creative mode')
     if creative_mode and provider == 'replay':
@@ -29,6 +29,10 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
     d = pathlib.Path(out) / slug
     d.mkdir(parents=True, exist_ok=True)
     (d / "article.json").write_text(json.dumps(asdict(art), indent=2, ensure_ascii=False))
+    checkpoints = reliability.Checkpoints(d,resume) if editorial_mode else None
+    if editorial_mode:
+        # Never leave a stale successful handoff alongside an interrupted retry.
+        (d / 'editorial_handoff.md').unlink(missing_ok=True)
     plan = None
     content = None
     review_state = None
@@ -53,12 +57,40 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
             if editorial_mode:
                 creative.write_json(d / "package_status.json", {"status":status,"human_approval":False,"review_independence":review_state["review_independence"],"scope":"screenplay_and_storyboard_only","errors":errors,"quality_scores":{stage:[r["quality_score"] for r in review_state[stage+"_reviews"]] for stage in ("screenplay","storyboard")}})
 
+    if editorial_mode:
+        save_review("in_progress_not_approved",[])
+
+    def call(stage, provider_, model_, system, user_, replay_path=None, repair=False):
+        if checkpoints and not repair:
+            cached=checkpoints.begin(stage,provider_,model_,system,user_)
+            if cached is not None:return cached
+        try:
+            result=llm.complete(provider_,model_,system,user_,replay_path)
+        except (Exception,SystemExit) as exc:
+            if checkpoints:
+                status=re.search(r"HTTP \d{3}",str(exc))
+                detail=status.group() if status else type(exc).__name__
+                save_review("blocked",[stage+": provider unavailable: "+detail])
+            raise
+        if checkpoints:
+            creative.write_json(d / (stage+"_last_response.json"),result)
+        return result
+
+    def accept(stage,value):
+        if checkpoints:checkpoints.accept(stage,value)
+
     def semantic(candidate, stage, screenplay=None):
         if not creative_mode:
             return []
-        report, problems = creative.review(llm, rp_provider, rp_model, art, gb, plan, candidate, stage, screenplay, content=content if editorial_mode else None)
+        if checkpoints:
+            from types import SimpleNamespace
+            adapter=SimpleNamespace(complete=lambda p,m,s,u,r=None: call(stage+"_review",p,m,s,u,r))
+        else:
+            adapter=llm
+        report, problems = creative.review(adapter, rp_provider, rp_model, art, gb, plan, candidate, stage, screenplay, content=content if editorial_mode else None)
         if editorial_mode:
             problems += editorial.quality_errors(report, content)
+        if not problems:accept(stage+"_review",report)
         review_state[stage + "_reviews"].append({"report": report, "errors": problems, "quality_score": editorial.quality_score(report) if editorial_mode else None})
         creative.write_json(d / "creative_review.json", review_state)
         return problems
@@ -71,8 +103,15 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
     rg = f"{replay_dir}/{slug}/growth_brief.json" if replay_dir and (pathlib.Path(replay_dir) / slug / "growth_brief.json").exists() else None
     gb, gerr = None, []
     if rg or provider != "replay":
-        gb = llm.complete(provider, model, read_prompt("growth_brief_system.md") + "\n" + growth.GROWTH_SHAPE, "ARTICLE:\n\n" + art.to_prompt_text(), rg)
+        growth_system=read_prompt("growth_brief_system.md") + "\n" + growth.GROWTH_SHAPE
+        if editorial_mode:growth_system=contracts.attach(growth_system,contracts.growth(art))
+        growth_user="ARTICLE:\n\n"+art.to_prompt_text()
+        gb=call("growth",provider,model,growth_system,growth_user,rg)
         gerr, gwarn = growth.check_growth(gb, art)
+        if editorial_mode and gerr and max_repairs:
+            gb=call("growth",provider,model,growth_system,growth_user+"\nREPAIR:\n"+json.dumps({"errors":gerr,"previous":gb}),repair=True)
+            gerr,gwarn=growth.check_growth(gb,art)
+        if not gerr:accept("growth",gb)
         (d / "growth_brief.json").write_text(json.dumps({"brief": gb, "errors": gerr, "warnings": gwarn}, indent=2, ensure_ascii=False))
         if not gerr:
             style += "\n\nGROWTH BRIEF (write the video to drive this action; end on the CTA; open with the default hook):\n" + json.dumps({k: gb[k] for k in ("target_segment", "funnel_stage", "desired_action", "creative_direction")})
@@ -84,31 +123,32 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
         if editorial_mode:
             content_input = "ARTICLE:\n" + art.to_prompt_text() + "\nGROWTH BRIEF:\n" + json.dumps(gb, ensure_ascii=False)
             content_system = contracts.attach(editorial.CONTENT_PROMPT, contracts.content(art))
-            raw_content = llm.complete(provider, model, content_system, content_input, None)
+            raw_content = call("content",provider, model, content_system, content_input, None)
             content = editorial.canonical_content(raw_content, art)
             ce = editorial.content_errors(content, art)
             if ce and max_repairs:
-                raw_content = llm.complete(provider, model, content_system, content_input + "\nREPAIR:\n" + json.dumps({"errors":ce,"previous":content}), None)
+                raw_content = call("content",provider, model, content_system, content_input + "\nREPAIR:\n" + json.dumps({"errors":ce,"previous":content}), None,repair=True)
                 content = editorial.canonical_content(raw_content, art)
                 ce = editorial.content_errors(content, art)
             creative.write_json(d / "content_plan.json", {"plan":content,"raw_model_response":raw_content,"errors":ce})
             if ce:
                 save_review("blocked", ce)
                 return art, None, None, ce, [], {}
+            accept("content",raw_content)
         plan_input = creative.planning_input(art, gb, style)
         plan_system = creative.plan_prompt()
         if editorial_mode:
             plan_input += "\nCONTENT LEDGER:\n" + json.dumps(content, ensure_ascii=False) + "\nREFERENCE INTELLIGENCE:\n" + (ROOT / "reference" / "REFERENCE_INTELLIGENCE.md").read_text()
             plan_system = contracts.attach(plan_system + "\n" + editorial.PLAN_EXTENSION, contracts.plan(art,content))
         try:
-            plan = llm.complete(provider, model, plan_system, plan_input, None)
+            plan = call("plan",provider, model, plan_system, plan_input, None)
             if editorial_mode:
                 plan = editorial.canonical_plan(plan)
             perr = creative.plan_errors(plan, art)
             if editorial_mode and not perr:
                 perr += editorial.treatment_errors(plan, content)
             if perr and max_repairs:
-                plan = llm.complete(provider, model, plan_system, plan_input + "\nREPAIR:\n" + json.dumps({"errors": perr, "previous": plan}), None)
+                plan = call("plan",provider, model, plan_system, plan_input + "\nREPAIR:\n" + json.dumps({"errors": perr, "previous": plan}), None,repair=True)
                 if editorial_mode:
                     plan = editorial.canonical_plan(plan)
                 perr = creative.plan_errors(plan, art)
@@ -120,28 +160,34 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
         if perr:
             save_review("blocked", perr)
             return art, None, None, perr, [], {}
+        accept("plan",plan)
         creative.write_json(d / "learning_assessment.json", {"learning_objective": plan["learning_objective"], **plan["assessment"], "status": "proposed; human review required"})
         style += "\n\nCREATIVE DIRECTION (apply within the V1 schema and validated growth brief):\n" + json.dumps(plan, ensure_ascii=False)
     sys_sp = read_prompt("screenplay_system.md") + "\n" + schema.SCREENPLAY_SHAPE
     user = "ARTICLE (ids in [brackets] are what you cite):\n\n" + art.to_prompt_text() + style
     if editorial_mode:
-        sys_sp = contracts.attach(sys_sp + "\n" + editorial.SP_EXTENSION, contracts.screenplay(art,content))
+        sys_sp = contracts.attach(read_prompt("editorial_screenplay_system.md"), contracts.screenplay(art,content))
         user += "\nCONTENT LEDGER:\n" + json.dumps(content, ensure_ascii=False)
     rp = f"{replay_dir}/{slug}/screenplay.json" if replay_dir else None
-    sp = llm.complete(provider, model, sys_sp, user, rp)
+    sp = call("screenplay",provider, model, sys_sp, user, rp)
+    if editorial_mode:sp=reliability.retime(sp)
     errors, warns, stats = validate_screenplay(sp, art)
     if editorial_mode and not errors:
         errors += editorial.screenplay_errors(sp, content)
+    if not errors:
+        accept("screenplay",sp)
     if not errors and creative_mode:
         errors = semantic(sp, "screenplay")
     attempts = 0
     while errors and attempts < max_repairs and provider != "replay":
         attempts += 1
         fix = read_prompt("repair_user.md") + "\n".join(f"- {e}" for e in errors) + "\n\nPREVIOUS JSON:\n" + json.dumps(sp)
-        sp = llm.complete(provider, model, sys_sp, user + "\n\n" + fix)
+        sp = call("screenplay",provider, model, sys_sp, user + "\n\n" + fix,repair=True)
+        if editorial_mode:sp=reliability.retime(sp)
         errors, warns, stats = validate_screenplay(sp, art)
         if editorial_mode and not errors:
             errors += editorial.screenplay_errors(sp, content)
+        if not errors:accept("screenplay",sp)
         if not errors and creative_mode:
             errors = semantic(sp, "screenplay")
     (d / "screenplay.json").write_text(json.dumps(sp, indent=2, ensure_ascii=False))
@@ -158,7 +204,9 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
             sb_user += "\nCREATIVE DIRECTION:\n" + json.dumps(plan, ensure_ascii=False)
             sys_sb += "\nFollow the selected creative treatment and controls. Prefer straight cuts; distinguish shots from within-shot beats; preserve actual VO excerpts and article facts. The selected shot range is a starting hypothesis, not a hard constraint; hold for legibility."
         if editorial_mode:
-            sys_sb = contracts.attach(sys_sb + "\n" + editorial.SB_EXTENSION, contracts.storyboard(sp))
+            sys_sb = contracts.attach(read_prompt("editorial_storyboard_system.md"), contracts.storyboard(sp))
+            word_map={str(s["n"]):{"word_count":len(s["voiceover"].split()),"words":" ".join(f"{i}:{w}" for i,w in enumerate(s["voiceover"].split(),1))} for s in sp["scenes"]}
+            sb_user += "\nSCENE WORD OFFSETS:\n"+json.dumps(word_map,ensure_ascii=False)
             sb_user += "\nCONTENT LEDGER:\n" + json.dumps(content, ensure_ascii=False) + "\nARTICLE:\n" + art.to_prompt_text()
         rp2 = f"{replay_dir}/{slug}/storyboard.json" if replay_dir and (pathlib.Path(replay_dir) / slug / "storyboard.json").exists() else None
         if provider == "replay" and not rp2:
@@ -168,26 +216,35 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
             (d / "storyboard.md").write_text(render.storyboard_md(sb))
             (d / "storyboard.html").write_text(render.storyboard_html(sb, sp))
         if provider != "replay" or rp2:
-            sb = llm.complete(provider, model, sys_sb, sb_user, rp2)
-            e2, w2 = validate_storyboard(sb, sp)
+            sb = call("storyboard",provider, model, sys_sb, sb_user, rp2)
+            def check_board(candidate):
+                if editorial_mode:
+                    try:candidate=reliability.board_word_ranges(candidate,sp)
+                    except ValueError as exc:return candidate,[str(exc)],[]
+                errs,warnings=validate_storyboard(candidate,sp)
+                return candidate,errs,warnings
+            sb,e2,w2=check_board(sb)
             if creative_mode and not e2:
                 e2 = creative.storyboard_timing_errors(sb)
                 if editorial_mode and not e2:
                     e2 += editorial.storyboard_errors(sb, sp, plan)
                 if not e2:
+                    accept("storyboard",sb)
                     e2 = semantic(sb, "storyboard", sp)
             if e2 and provider != "replay" and (not creative_mode or max_repairs):
-                sb = llm.complete(provider, model, sys_sb, sb_user + "\n\n" + read_prompt("repair_user.md") + "\n".join(e2) + "\n\nPREVIOUS JSON:\n" + json.dumps(sb))
-                e2, w2 = validate_storyboard(sb, sp)
+                sb = call("storyboard",provider, model, sys_sb, sb_user + "\n\n" + read_prompt("repair_user.md") + "\n".join(e2) + "\n\nPREVIOUS JSON:\n" + json.dumps(sb),repair=True)
+                sb,e2,w2=check_board(sb)
                 if creative_mode and not e2:
                     e2 = creative.storyboard_timing_errors(sb)
                     if editorial_mode and not e2:
                         e2 += editorial.storyboard_errors(sb, sp, plan)
                     if not e2:
+                        accept("storyboard",sb)
                         e2 = semantic(sb, "storyboard", sp)
             (d / "storyboard.json").write_text(json.dumps(sb, indent=2, ensure_ascii=False))
-            (d / "storyboard.md").write_text(render.storyboard_md(sb))
-            (d / "storyboard.html").write_text(render.storyboard_html(sb, sp))
+            if not e2 or not editorial_mode:
+                (d / "storyboard.md").write_text(render.storyboard_md(sb))
+                (d / "storyboard.html").write_text(render.storyboard_html(sb, sp))
             if e2:
                 (d / "storyboard_errors.txt").write_text("\n".join(e2))
             if creative_mode:
@@ -217,6 +274,7 @@ def main(argv=None):
     ap.add_argument("--editorial", action="store_true", help="Strict pre-production editorial gates; implies --creative")
     ap.add_argument("--review-provider", choices=["anthropic", "openai", "gemini", "openrouter"])
     ap.add_argument("--review-model")
+    ap.add_argument("--resume",action="store_true",help="Reuse validated editorial checkpoints only when inputs and code match")
     a = ap.parse_args(argv)
     a.creative = a.creative or a.editorial
     if a.creative and a.provider == "replay":
@@ -224,7 +282,7 @@ def main(argv=None):
     if a.creative and a.review_provider and a.review_provider != a.provider and not a.review_model:
         ap.error("--review-model is required with a different review provider")
     art, sp, sb, errors, warns, stats = run(a.url, a.out, a.provider, a.model, a.style, a.replay_dir,
-                                           creative_mode=a.creative, review_provider=a.review_provider, review_model=a.review_model, editorial_mode=a.editorial)
+                                           creative_mode=a.creative, review_provider=a.review_provider, review_model=a.review_model, editorial_mode=a.editorial,resume=a.resume)
     print(json.dumps({"stats": stats, "errors": errors, "warnings": warns}, indent=2))
     return 1 if errors else 0
 
