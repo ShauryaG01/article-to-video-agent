@@ -50,6 +50,8 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
         if review_state is not None:
             review_state.update(status=status, errors=errors)
             creative.write_json(d / "creative_review.json", review_state)
+            if editorial_mode:
+                creative.write_json(d / "package_status.json", {"status":status,"human_approval":False,"review_independence":review_state["review_independence"],"scope":"screenplay_and_storyboard_only","errors":errors,"quality_scores":{stage:[r["quality_score"] for r in review_state[stage+"_reviews"]] for stage in ("screenplay","storyboard")}})
 
     def semantic(candidate, stage, screenplay=None):
         if not creative_mode:
@@ -81,12 +83,14 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
             return art, None, None, errors, [], {}
         if editorial_mode:
             content_input = "ARTICLE:\n" + art.to_prompt_text() + "\nGROWTH BRIEF:\n" + json.dumps(gb, ensure_ascii=False)
-            content = llm.complete(provider, model, editorial.CONTENT_PROMPT, content_input, None)
+            raw_content = llm.complete(provider, model, editorial.CONTENT_PROMPT, content_input, None)
+            content = editorial.canonical_content(raw_content, art)
             ce = editorial.content_errors(content, art)
             if ce and max_repairs:
-                content = llm.complete(provider, model, editorial.CONTENT_PROMPT, content_input + "\nREPAIR:\n" + json.dumps({"errors":ce,"previous":content}), None)
+                raw_content = llm.complete(provider, model, editorial.CONTENT_PROMPT, content_input + "\nREPAIR:\n" + json.dumps({"errors":ce,"previous":content}), None)
+                content = editorial.canonical_content(raw_content, art)
                 ce = editorial.content_errors(content, art)
-            creative.write_json(d / "content_plan.json", {"plan":content,"errors":ce})
+            creative.write_json(d / "content_plan.json", {"plan":content,"raw_model_response":raw_content,"errors":ce})
             if ce:
                 save_review("blocked", ce)
                 return art, None, None, ce, [], {}
