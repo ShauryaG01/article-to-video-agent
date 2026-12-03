@@ -51,20 +51,21 @@ The sample responses were authored by an LLM in-session (no API key was availabl
 ## Recommendations
 What to do next, in order of value: [docs/RECOMMENDATIONS.md](docs/RECOMMENDATIONS.md). Process note: docs/process_note.md. Faithfulness review: docs/REVIEW.md.
 
-## Integrated creative mode (V1 + selected V2 improvements)
-
-Use the existing command with `--creative` to add a structured creative plan after the validated growth brief, then semantic checks of both screenplay and storyboard. The original schemas and production tools remain unchanged. The five saved V1 examples remain the baseline; this mode does not regenerate or overwrite their narration.
+## Editorial mode — assignment scope (screenplay and storyboard)
+Use this command on a fresh directory. It requires the Gemini API key in the environment (GitHub Actions uses the encrypted GEMINI_API_KEY secret).
 
 ```bash
-python -m sherpa2video tests/fixtures/outline-your-first-10-episodes.html \
-  --provider anthropic --model YOUR_WRITER_MODEL \
-  --creative --review-provider gemini --review-model YOUR_REVIEW_MODEL \
-  --out integrated-output
+python -m sherpa2video https://sherpa.pocketfm.com/academy/plan-your-story/outline-your-first-10-episodes \
+  --provider gemini --model gemini-3-flash-preview \
+  --editorial --review-provider gemini --review-model gemini-3-flash-preview \
+  --out editorial-output
 python -m unittest discover -s tests -v
 ```
 
-Configure the two provider API keys in your environment; do not commit keys. Omitting the reviewer options uses the configured writing model for a separate review call (not independent-model evidence). A different reviewer provider needs its own model. The original `--provider replay` remains unchanged; creative mode intentionally does not claim replay as a live model test.
+This is an explicit same-model review, **not independent**. Supply another accessible model and provider for cross-model/cross-provider review; the pipeline never silently switches models. API 429/5xx and network failures receive bounded retries. Eligibility, quotas and billing depend on your API project. Do not commit keys. The earlier Gemini 3.8 Flash attempt returned 503; the user reported that gemini-3-flash-preview worked in a separate run. Check the current live workflow for actual native results.
 
-New sidecars: `creative_plan.json` (three treatments, rationale, references, controls and rejected alternatives), `learning_assessment.json` (proposed recall and transfer), `creative_review.json` (source fingerprint, review attempts, provenance and final status). A failed or unavailable reviewer blocks the candidate. A successful review means pending human review, not publication approval. The renderer does not enforce this manifest; the operator must verify it before rendering. Use a fresh output directory per run, not the original sample or production directories. Do not pair revised scripts with the old audio.
+`--editorial` implies `--creative` and adds: source-grounded content priorities and word budget; full reference research supplied to planning; weighted treatment scoring; specific visual, audio and pacing direction; stricter screenplay duration and VO checks; shot continuity and exact VO coverage; 85/100 editorial scorecard and coverage checks. Review scores are model judgments about written specifications, not evidence of actual comprehension or video quality. The existing `--creative` mode and legacy replay commands remain available. Use separate output folders, not original samples.
 
-Decision rationale: [integration supplement](docs/integration_decisions.md). Original [process note](docs/process_note.md) remains the main narrative. The native live-provider path remains unverified; CI uses stubbed model responses and real fixture replays, not paid API calls. External experiments are retained separately in `research/holdout/` and do not count as successful native runs.
+Outputs: article.json, growth_brief.json/.md, content_plan.json, creative_plan.json, learning_assessment.json, screenplay.json/.md, storyboard.json/.md/.html, checks.json, creative_review.json, package_status.json (when pipeline reaches final gate). A blocked candidate is diagnostic only. Successful checks mean pending human review, not publication approval. Review independence is explicitly labelled cross_provider, same_provider_different_model or self_review.
+
+Read [the consolidated assignment note](docs/SUBMISSION_NOTE.md), [reference intelligence](reference/REFERENCE_INTELLIGENCE.md) and [article-level editorial decisions](docs/CONTENT_AND_CREATIVE_DECISIONS.md). Existing V1 videos are separate optional demos; they are not evidence of editorial-mode generation. No TTS, media creation or rendering in the editorial pipeline. A native run is only verified when the corresponding live workflow artifact and log exist.
