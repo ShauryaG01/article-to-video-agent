@@ -51,3 +51,7 @@ def review(article,ledger,expected):
     issue=obj(severity=enum("block","note"),claim=S,reason=S,fix=S,refs=refs(article))
     must=[i["id"] for i in ledger["items"] if i["priority"]=="must"]
     return obj(checks=obj(**{k:enum("pass","fail") for k in CHECKS}),items=arr(obj(id=enum(*expected),issues=arr(issue)),len(expected),len(expected)),summary=S,quality=obj(**{k:obj(score=SCORE,evidence=S,improvement=S) for k in QUALITY}),coverage=arr(obj(id=enum(*must),status=enum("pass","fail"),evidence=S),len(must),len(must)))
+
+def content_patch(article,repair_ids):
+    item=content(article)["properties"]["items"]["items"]
+    return obj(patches=arr(obj(id=enum(*repair_ids),item=item),len(repair_ids),len(repair_ids)))

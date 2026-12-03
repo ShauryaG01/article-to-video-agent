@@ -111,6 +111,18 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(editorial.storyboard_errors(rebuilt,sp,plan()),[])
         sb["frames"][0]["word_end"]-=1
         with self.assertRaises(ValueError):reliability.board_word_ranges(sb,sp)
+    def test_targeted_content_repair_keeps_other_items(self):
+        from sherpa2video import reliability
+        raw=raw_ledger()
+        raw["items"][0]["refs"]=["UNKNOWN"]
+        ids=reliability.content_repair_ids(["C01: invalid source refs"],raw)
+        self.assertEqual(ids,["C01"])
+        self.assertIsNone(reliability.apply_content_patch(raw,{"patches":[]},ids))
+        fixed=copy.deepcopy(raw["items"][0]);fixed["refs"]=["IS1"]
+        merged=reliability.apply_content_patch(raw,{"patches":[{"id":"C01","item":fixed}]},ids)
+        self.assertEqual(merged["items"][1:],raw["items"][1:])
+        self.assertEqual(editorial.content_errors(editorial.canonical_content(merged,ART),ART),[])
+        self.assertEqual(raw["items"][0]["refs"],["UNKNOWN"])
     def test_checkpoint_exact_key(self):
         from sherpa2video import reliability
         with tempfile.TemporaryDirectory() as d:

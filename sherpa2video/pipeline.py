@@ -60,7 +60,10 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
     if editorial_mode:
         save_review("in_progress_not_approved",[])
 
+    provider_failed=False
+
     def call(stage, provider_, model_, system, user_, replay_path=None, repair=False):
+        nonlocal provider_failed
         if checkpoints and not repair:
             cached=checkpoints.begin(stage,provider_,model_,system,user_)
             if cached is not None:return cached
@@ -70,7 +73,9 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
             if checkpoints:
                 status=re.search(r"HTTP \d{3}",str(exc))
                 detail=status.group() if status else type(exc).__name__
+                provider_failed=True
                 save_review("blocked",[stage+": provider unavailable: "+detail])
+                raise reliability.ProviderFailure(stage,detail) from None
             raise
         if checkpoints:
             creative.write_json(d / (stage+"_last_response.json"),result)
@@ -127,9 +132,24 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
             content = editorial.canonical_content(raw_content, art)
             ce = editorial.content_errors(content, art)
             if ce and max_repairs:
-                raw_content = call("content",provider, model, content_system, content_input + "\nREPAIR:\n" + json.dumps({"errors":ce,"previous":content}), None,repair=True)
-                content = editorial.canonical_content(raw_content, art)
-                ce = editorial.content_errors(content, art)
+                repair_ids=reliability.content_repair_ids(ce,raw_content)
+                if repair_ids:
+                    patch_system=contracts.attach(
+                        "CONTENT EDITOR: Repair ONLY the specified ledger items. Preserve each intended claim if supported, use exact source IDs, never invent evidence, and preserve material qualifications. Return precisely one replacement per requested ID.",
+                        contracts.content_patch(art,repair_ids))
+                    patch_input=content_input+"\nREPAIR ITEMS:\n"+json.dumps({"errors":ce,"items":[r for r in content["items"] if r.get("id") in repair_ids]})
+                    patch=call("content",provider,model,patch_system,patch_input,repair=True)
+                    merged=reliability.apply_content_patch(raw_content,patch,repair_ids)
+                    if merged is None:
+                        ce+=["invalid targeted content patch; original valid items preserved"]
+                    else:
+                        raw_content=merged
+                        content=editorial.canonical_content(raw_content,art)
+                        ce=editorial.content_errors(content,art)
+                else:
+                    raw_content = call("content",provider, model, content_system, content_input + "\nREPAIR:\n" + json.dumps({"errors":ce,"previous":content}), None,repair=True)
+                    content = editorial.canonical_content(raw_content, art)
+                    ce = editorial.content_errors(content, art)
             creative.write_json(d / "content_plan.json", {"plan":content,"raw_model_response":raw_content,"errors":ce})
             if ce:
                 save_review("blocked", ce)
@@ -155,7 +175,7 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
                 if editorial_mode and not perr:
                     perr += editorial.treatment_errors(plan, content)
         except (Exception, SystemExit) as exc:
-            perr = ["creative planning unavailable: " + type(exc).__name__]
+            perr = [str(exc) if isinstance(exc,reliability.ProviderFailure) else "creative planning unavailable: " + type(exc).__name__]
         creative.write_json(d / "creative_plan.json", {"plan": plan, "errors": perr})
         if perr:
             save_review("blocked", perr)
@@ -179,7 +199,7 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
     if not errors and creative_mode:
         errors = semantic(sp, "screenplay")
     attempts = 0
-    while errors and attempts < max_repairs and provider != "replay":
+    while errors and attempts < max_repairs and provider != "replay" and not provider_failed:
         attempts += 1
         fix = read_prompt("repair_user.md") + "\n".join(f"- {e}" for e in errors) + "\n\nPREVIOUS JSON:\n" + json.dumps(sp)
         sp = call("screenplay",provider, model, sys_sp, user + "\n\n" + fix,repair=True)
@@ -231,7 +251,7 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
                 if not e2:
                     accept("storyboard",sb)
                     e2 = semantic(sb, "storyboard", sp)
-            if e2 and provider != "replay" and (not creative_mode or max_repairs):
+            if e2 and provider != "replay" and (not creative_mode or max_repairs) and not provider_failed:
                 sb = call("storyboard",provider, model, sys_sb, sb_user + "\n\n" + read_prompt("repair_user.md") + "\n".join(e2) + "\n\nPREVIOUS JSON:\n" + json.dumps(sb),repair=True)
                 sb,e2,w2=check_board(sb)
                 if creative_mode and not e2:
@@ -281,8 +301,12 @@ def main(argv=None):
         ap.error("--creative cannot be combined with replay")
     if a.creative and a.review_provider and a.review_provider != a.provider and not a.review_model:
         ap.error("--review-model is required with a different review provider")
-    art, sp, sb, errors, warns, stats = run(a.url, a.out, a.provider, a.model, a.style, a.replay_dir,
-                                           creative_mode=a.creative, review_provider=a.review_provider, review_model=a.review_model, editorial_mode=a.editorial,resume=a.resume)
+    try:
+        art, sp, sb, errors, warns, stats = run(a.url, a.out, a.provider, a.model, a.style, a.replay_dir,
+                                               creative_mode=a.creative, review_provider=a.review_provider, review_model=a.review_model, editorial_mode=a.editorial,resume=a.resume)
+    except reliability.ProviderFailure as exc:
+        print(json.dumps({"stats":{},"errors":[str(exc)],"warnings":[],"status":"blocked"},indent=2))
+        return 1
     print(json.dumps({"stats": stats, "errors": errors, "warnings": warns}, indent=2))
     return 1 if errors else 0
 

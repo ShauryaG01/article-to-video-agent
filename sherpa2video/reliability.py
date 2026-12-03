@@ -81,3 +81,32 @@ class Checkpoints:
         tmp.replace(f)
     def discard(self,stage):
         (self.folder/(stage+".json")).unlink(missing_ok=True)
+
+
+class ProviderFailure(RuntimeError):
+    """Sanitized provider failure with the exact pipeline stage."""
+    def __init__(self,stage,detail):
+        self.stage=stage;self.detail=detail
+        super().__init__(stage+": provider unavailable: "+detail)
+
+def content_repair_ids(errors,raw):
+    """Return IDs of individually repairable raw ledger rows, or no patch path."""
+    if not isinstance(raw,dict) or not isinstance(raw.get("items"),list):return []
+    ids=[]
+    for err in errors:
+        m=re.match(r"^(C\d+):",err)
+        if not m:return []
+        i=int(m.group(1)[1:])
+        if not 1<=i<=len(raw["items"]):return []
+        if m.group(1) not in ids:ids.append(m.group(1))
+    return ids
+
+def apply_content_patch(raw,patch,expected):
+    """Never modify unrequested rows or replace a failed row with a fabricated default."""
+    if not isinstance(patch,dict) or not isinstance(patch.get("patches"),list):return None
+    rows=patch["patches"]
+    if any(not isinstance(r,dict) or not isinstance(r.get("id"),str) or not isinstance(r.get("item"),dict) for r in rows):return None
+    if sorted(r["id"] for r in rows)!=sorted(expected):return None
+    p=copy.deepcopy(raw)
+    for r in rows:p["items"][int(r["id"][1:])-1]=r["item"]
+    return p
