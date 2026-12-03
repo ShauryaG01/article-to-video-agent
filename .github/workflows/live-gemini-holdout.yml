@@ -13,7 +13,7 @@ jobs:
   live:
     if: github.ref == 'refs/heads/integrated-v3'
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,17 +31,17 @@ jobs:
           out=pathlib.Path("live-holdout")
           out.mkdir(exist_ok=True)
           key=os.environ.get("GEMINI_API_KEY","")
-          writer="gemini-3.8-flash"
-          reviewer="gemini-3.5-flash-lite"
+          writer="gemini-3-flash-preview"
+          reviewer="gemini-3-flash-preview"
           url="https://sherpa.pocketfm.com/academy/plan-your-story/outline-your-first-10-episodes"
           source=url
           calls=[]
-          status={"writer":writer,"reviewer":reviewer,"same_provider":True,"source_url":url,"paid_fallback":False,"status":"not_started","calls":calls}
+          status={"writer":writer,"reviewer":reviewer,"same_provider":True,"review_independence":"self_review","scope":"screenplay_and_storyboard_only","source_url":url,"paid_fallback":False,"status":"not_started","calls":calls}
           original=llm.complete
           def tracked(provider,model,system,user,replay_path=None):
               if provider!="gemini" or model not in (writer,reviewer):
                   raise RuntimeError("Unexpected provider or model")
-              if len(calls)>=11: raise RuntimeError("Call budget exceeded")
+              if len(calls)>=13: raise RuntimeError("Call budget exceeded")
               record={"model":model,"status":"started"}
               calls.append(record)
               print("Live call",len(calls),model,flush=True)
@@ -63,7 +63,7 @@ jobs:
                   status["source_mode"]="saved_public_article_fixture"
                   status["url_fetch_error"]=str(e).replace(key,"[REDACTED]")[:300]
               with patch.object(llm,"complete",tracked):
-                  art,sp,sb,errs,warns,stats=pipeline.run(source,str(out),"gemini",writer,str(pathlib.Path("reference/style_profile.measured.json")),replay_dir=None,max_repairs=1,creative_mode=True,review_provider="gemini",review_model=reviewer)
+                  art,sp,sb,errs,warns,stats=pipeline.run(source,str(out),"gemini",writer,str(pathlib.Path("reference/style_profile.measured.json")),replay_dir=None,max_repairs=1,creative_mode=True,review_provider="gemini",review_model=reviewer,editorial_mode=True)
               status.update(status="blocked" if errs or sb is None else "pending_human_review",errors=errs,warnings=warns,stats=stats,storyboard_generated=sb is not None)
           except (Exception,SystemExit) as e:
               status.update(status="failed",error=str(e).replace(key,"[REDACTED]")[:1000] if key else str(e)[:1000])
