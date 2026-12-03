@@ -2,7 +2,7 @@
 from __future__ import annotations
 import argparse, json, pathlib, re, sys
 from dataclasses import asdict
-from . import extract, llm, render, schema, growth, creative
+from . import extract, llm, render, schema, growth, creative, editorial
 from .validate import validate_screenplay, validate_storyboard
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -17,7 +17,9 @@ def read_prompt(name):
 
 
 def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs=1,
-        creative_mode=False, review_provider=None, review_model=None):
+        creative_mode=False, review_provider=None, review_model=None, editorial_mode=False):
+    if editorial_mode and not creative_mode:
+        raise ValueError('Editorial mode requires creative mode')
     if creative_mode and provider == 'replay':
         raise ValueError('Creative mode needs a live or stubbed provider; use ordinary replay for existing V1 samples.')
     if creative_mode and review_provider and review_provider != provider and not review_model:
@@ -28,8 +30,10 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
     d.mkdir(parents=True, exist_ok=True)
     (d / "article.json").write_text(json.dumps(asdict(art), indent=2, ensure_ascii=False))
     plan = None
+    content = None
     review_state = None
     rp_provider = review_provider or provider
+    model = model or __import__("os").environ.get("S2V_MODEL")
     rp_model = review_model or model
     if creative_mode:
         review_state = {"status": "in_progress_not_approved", "source_sha256": creative.fingerprint(art),
@@ -37,7 +41,9 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
                         "reviewer": {"provider": rp_provider, "model": rp_model},
                         "independence": "different configured provider/model" if (rp_provider, rp_model) != (provider, model) else "same configured model; separate review call",
                         "screenplay_reviews": [], "storyboard_reviews": [],
-                        "human_approval": False}
+                        "human_approval": False, "editorial_mode": editorial_mode,
+                        "review_independence": "cross_provider" if rp_provider != provider else ("same_provider_different_model" if rp_model != model else "self_review"),
+                        "scope": "screenplay_and_storyboard_only"}
         creative.write_json(d / "creative_review.json", review_state)
 
     def save_review(status, errors):
@@ -48,8 +54,10 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
     def semantic(candidate, stage, screenplay=None):
         if not creative_mode:
             return []
-        report, problems = creative.review(llm, rp_provider, rp_model, art, gb, plan, candidate, stage, screenplay)
-        review_state[stage + "_reviews"].append({"report": report, "errors": problems})
+        report, problems = creative.review(llm, rp_provider, rp_model, art, gb, plan, candidate, stage, screenplay, content=content if editorial_mode else None)
+        if editorial_mode:
+            problems += editorial.quality_errors(report, content)
+        review_state[stage + "_reviews"].append({"report": report, "errors": problems, "quality_score": editorial.quality_score(report) if editorial_mode else None})
         creative.write_json(d / "creative_review.json", review_state)
         return problems
 
@@ -71,13 +79,32 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
             errors = ["creative mode requires a valid growth brief"] + gerr
             save_review("blocked", errors)
             return art, None, None, errors, [], {}
+        if editorial_mode:
+            content_input = "ARTICLE:\n" + art.to_prompt_text() + "\nGROWTH BRIEF:\n" + json.dumps(gb, ensure_ascii=False)
+            content = llm.complete(provider, model, editorial.CONTENT_PROMPT, content_input, None)
+            ce = editorial.content_errors(content, art)
+            if ce and max_repairs:
+                content = llm.complete(provider, model, editorial.CONTENT_PROMPT, content_input + "\nREPAIR:\n" + json.dumps({"errors":ce,"previous":content}), None)
+                ce = editorial.content_errors(content, art)
+            creative.write_json(d / "content_plan.json", {"plan":content,"errors":ce})
+            if ce:
+                save_review("blocked", ce)
+                return art, None, None, ce, [], {}
         plan_input = creative.planning_input(art, gb, style)
+        plan_system = creative.plan_prompt()
+        if editorial_mode:
+            plan_input += "\nCONTENT LEDGER:\n" + json.dumps(content, ensure_ascii=False) + "\nREFERENCE INTELLIGENCE:\n" + (ROOT / "reference" / "REFERENCE_INTELLIGENCE.md").read_text()
+            plan_system += "\n" + editorial.PLAN_EXTENSION
         try:
-            plan = llm.complete(provider, model, creative.plan_prompt(), plan_input, None)
+            plan = llm.complete(provider, model, plan_system, plan_input, None)
             perr = creative.plan_errors(plan, art)
+            if editorial_mode and not perr:
+                perr += editorial.treatment_errors(plan, content)
             if perr and max_repairs:
-                plan = llm.complete(provider, model, creative.plan_prompt(), plan_input + "\nREPAIR:\n" + json.dumps({"errors": perr, "previous": plan}), None)
+                plan = llm.complete(provider, model, plan_system, plan_input + "\nREPAIR:\n" + json.dumps({"errors": perr, "previous": plan}), None)
                 perr = creative.plan_errors(plan, art)
+                if editorial_mode and not perr:
+                    perr += editorial.treatment_errors(plan, content)
         except (Exception, SystemExit) as exc:
             perr = ["creative planning unavailable: " + type(exc).__name__]
         creative.write_json(d / "creative_plan.json", {"plan": plan, "errors": perr})
@@ -88,9 +115,14 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
         style += "\n\nCREATIVE DIRECTION (apply within the V1 schema and validated growth brief):\n" + json.dumps(plan, ensure_ascii=False)
     sys_sp = read_prompt("screenplay_system.md") + "\n" + schema.SCREENPLAY_SHAPE
     user = "ARTICLE (ids in [brackets] are what you cite):\n\n" + art.to_prompt_text() + style
+    if editorial_mode:
+        sys_sp += "\n" + editorial.SP_EXTENSION
+        user += "\nCONTENT LEDGER:\n" + json.dumps(content, ensure_ascii=False)
     rp = f"{replay_dir}/{slug}/screenplay.json" if replay_dir else None
     sp = llm.complete(provider, model, sys_sp, user, rp)
     errors, warns, stats = validate_screenplay(sp, art)
+    if editorial_mode and not errors:
+        errors += editorial.screenplay_errors(sp, content)
     if not errors and creative_mode:
         errors = semantic(sp, "screenplay")
     attempts = 0
@@ -99,6 +131,8 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
         fix = read_prompt("repair_user.md") + "\n".join(f"- {e}" for e in errors) + "\n\nPREVIOUS JSON:\n" + json.dumps(sp)
         sp = llm.complete(provider, model, sys_sp, user + "\n\n" + fix)
         errors, warns, stats = validate_screenplay(sp, art)
+        if editorial_mode and not errors:
+            errors += editorial.screenplay_errors(sp, content)
         if not errors and creative_mode:
             errors = semantic(sp, "screenplay")
     (d / "screenplay.json").write_text(json.dumps(sp, indent=2, ensure_ascii=False))
@@ -114,6 +148,9 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
         if creative_mode:
             sb_user += "\nCREATIVE DIRECTION:\n" + json.dumps(plan, ensure_ascii=False)
             sys_sb += "\nFollow the selected creative treatment and controls. Prefer straight cuts; distinguish shots from within-shot beats; preserve actual VO excerpts and article facts. The selected shot range is a starting hypothesis, not a hard constraint; hold for legibility."
+        if editorial_mode:
+            sys_sb += "\n" + editorial.SB_EXTENSION
+            sb_user += "\nCONTENT LEDGER:\n" + json.dumps(content, ensure_ascii=False) + "\nARTICLE:\n" + art.to_prompt_text()
         rp2 = f"{replay_dir}/{slug}/storyboard.json" if replay_dir and (pathlib.Path(replay_dir) / slug / "storyboard.json").exists() else None
         if provider == "replay" and not rp2:
             sb = render.auto_storyboard(sp)
@@ -125,12 +162,20 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
             sb = llm.complete(provider, model, sys_sb, sb_user, rp2)
             e2, w2 = validate_storyboard(sb, sp)
             if creative_mode and not e2:
-                e2 = creative.storyboard_timing_errors(sb) or semantic(sb, "storyboard", sp)
+                e2 = creative.storyboard_timing_errors(sb)
+                if editorial_mode and not e2:
+                    e2 += editorial.storyboard_errors(sb, sp, plan)
+                if not e2:
+                    e2 = semantic(sb, "storyboard", sp)
             if e2 and provider != "replay" and (not creative_mode or max_repairs):
                 sb = llm.complete(provider, model, sys_sb, sb_user + "\n\n" + read_prompt("repair_user.md") + "\n".join(e2) + "\n\nPREVIOUS JSON:\n" + json.dumps(sb))
                 e2, w2 = validate_storyboard(sb, sp)
                 if creative_mode and not e2:
-                    e2 = creative.storyboard_timing_errors(sb) or semantic(sb, "storyboard", sp)
+                    e2 = creative.storyboard_timing_errors(sb)
+                    if editorial_mode and not e2:
+                        e2 += editorial.storyboard_errors(sb, sp, plan)
+                    if not e2:
+                        e2 = semantic(sb, "storyboard", sp)
             (d / "storyboard.json").write_text(json.dumps(sb, indent=2, ensure_ascii=False))
             (d / "storyboard.md").write_text(render.storyboard_md(sb))
             (d / "storyboard.html").write_text(render.storyboard_html(sb, sp))
@@ -145,6 +190,8 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
                     (d / "storyboard_errors.txt").unlink()
     if creative_mode:
         save_review("blocked" if errors else "pending_human_review", errors)
+        if editorial_mode:
+            creative.write_json(d / "package_status.json", {"status": review_state["status"], "human_approval": False, "review_independence": review_state["review_independence"], "scope": "screenplay_and_storyboard_only", "errors": errors, "quality_scores": {stage: [r["quality_score"] for r in review_state[stage+"_reviews"]] for stage in ("screenplay","storyboard")}})
     return art, sp, sb, errors, warns, stats
 
 
@@ -158,15 +205,17 @@ def main(argv=None):
     ap.add_argument("--style", default=str(measured if measured.exists() else ROOT / "reference" / "style_profile.json"))
     ap.add_argument("--replay-dir", default=str(ROOT / "samples"))
     ap.add_argument("--creative", action="store_true", help="Add creative planning, learning assessment and semantic gates to the V1 pipeline")
+    ap.add_argument("--editorial", action="store_true", help="Strict pre-production editorial gates; implies --creative")
     ap.add_argument("--review-provider", choices=["anthropic", "openai", "gemini"])
     ap.add_argument("--review-model")
     a = ap.parse_args(argv)
+    a.creative = a.creative or a.editorial
     if a.creative and a.provider == "replay":
         ap.error("--creative cannot be combined with replay")
     if a.creative and a.review_provider and a.review_provider != a.provider and not a.review_model:
         ap.error("--review-model is required with a different review provider")
     art, sp, sb, errors, warns, stats = run(a.url, a.out, a.provider, a.model, a.style, a.replay_dir,
-                                           creative_mode=a.creative, review_provider=a.review_provider, review_model=a.review_model)
+                                           creative_mode=a.creative, review_provider=a.review_provider, review_model=a.review_model, editorial_mode=a.editorial)
     print(json.dumps({"stats": stats, "errors": errors, "warnings": warns}, indent=2))
     return 1 if errors else 0
 
