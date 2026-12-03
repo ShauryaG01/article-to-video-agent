@@ -80,6 +80,22 @@ class EditorialTests(unittest.TestCase):
             self.assertEqual(llm.complete("openrouter","nvidia/nemotron-3.5-lightning:free","sys","user"),{"ok":True})
             self.assertEqual(post.call_args.args[2]["model"],"nvidia/nemotron-3.5-lightning:free")
             self.assertNotIn("models",post.call_args.args[2])
+    def test_gemini_schema_is_sent(self):
+        from sherpa2video import contracts
+        system=contracts.attach("CONTENT EDITOR:",contracts.content(ART))
+        with mock.patch.dict("os.environ",{"GEMINI_API_KEY":"test"}),mock.patch.object(llm,"_post",return_value={"candidates":[{"content":{"parts":[{"text":"{\"ok\":true}"}]}}]}) as post:
+            self.assertEqual(llm.complete("gemini","gemini-3-flash-preview",system,"article"),{"ok":True})
+            shape=post.call_args.args[2]["generationConfig"]["responseJsonSchema"]
+            self.assertIn("items",shape["required"])
+            allowed=shape["properties"]["items"]["items"]["properties"]["refs"]["items"]["enum"]
+            self.assertIn("IS1",allowed)
+            self.assertNotIn("fake",allowed)
+    def test_all_failed_treatments_never_promoted(self):
+        p=plan()
+        for t in p["treatments"]:t["hard_gate"]="fail"
+        p=editorial.canonical_plan(p)
+        self.assertIsNone(p["computed_selected_index"])
+        self.assertTrue(any("no eligible treatment" in e for e in editorial.treatment_errors(p,ledger())))
     def test_editorial_pipeline(self):
         sp=screenplay();sb=storyboard(sp)
         def fake(provider,model,system,user,replay_path=None):
