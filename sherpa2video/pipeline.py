@@ -159,16 +159,24 @@ def run(url, out, provider, model, style_path=None, replay_dir=None, max_repairs
         plan_system = creative.plan_prompt()
         if editorial_mode:
             plan_input += "\nCONTENT LEDGER:\n" + json.dumps(content, ensure_ascii=False) + "\nREFERENCE INTELLIGENCE:\n" + (ROOT / "reference" / "REFERENCE_INTELLIGENCE.md").read_text()
-            plan_system = contracts.attach(plan_system + "\n" + editorial.PLAN_EXTENSION, contracts.plan(art,content))
+            plan_system = contracts.attach(read_prompt("editorial_creative_system.md"), contracts.plan(art,content))
         try:
             plan = call("plan",provider, model, plan_system, plan_input, None)
             if editorial_mode:
                 plan = editorial.canonical_plan(plan)
             perr = creative.plan_errors(plan, art)
-            if editorial_mode and not perr:
+            if editorial_mode and isinstance(plan,dict) and isinstance(plan.get("treatments"),list) and len(plan["treatments"])==3 and all(isinstance(t,dict) for t in plan["treatments"]) and isinstance(plan.get("controls"),dict) and type(plan.get("selected_index")) is int:
                 perr += editorial.treatment_errors(plan, content)
             if perr and max_repairs:
-                plan = call("plan",provider, model, plan_system, plan_input + "\nREPAIR:\n" + json.dumps({"errors": perr, "previous": plan}), None,repair=True)
+                if editorial_mode and reliability.selection_repair_possible(plan,perr):
+                    detail_system=contracts.attach(
+                        "CREATIVE DIRECTOR: Develop ONLY the Python-selected treatment. Do not change the shortlist, scores or hard gates. Supply the selection rationale, reasons the other two lose, learning assessment, narrative beats and specific controls. State unknowns. Use exactly the requested fields and do not leave rationale empty.",
+                        contracts.selected_plan_details(art,content))
+                    detail_input=plan_input+"\nFIXED SHORTLIST AND WINNER:\n"+json.dumps({"treatments":plan["treatments"],"selected_index":plan["computed_selected_index"],"errors":perr})
+                    details=call("plan",provider,model,detail_system,detail_input,repair=True)
+                    plan=reliability.merge_selected_details(plan,details)
+                else:
+                    plan = call("plan",provider, model, plan_system, plan_input + "\nREPAIR:\n" + json.dumps({"errors": perr, "previous": plan}), None,repair=True)
                 if editorial_mode:
                     plan = editorial.canonical_plan(plan)
                 perr = creative.plan_errors(plan, art)

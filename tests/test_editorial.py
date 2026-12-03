@@ -123,6 +123,17 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(merged["items"][1:],raw["items"][1:])
         self.assertEqual(editorial.content_errors(editorial.canonical_content(merged,ART),ART),[])
         self.assertEqual(raw["items"][0]["refs"],["UNKNOWN"])
+    def test_selection_repair_preserves_ranked_candidates(self):
+        from sherpa2video import reliability
+        p=plan();p["selected_index"]=1
+        p=editorial.canonical_plan(p)
+        self.assertTrue(reliability.selection_repair_possible(p,["selected treatment not highest eligible weighted score"]))
+        self.assertFalse(reliability.selection_repair_possible(p,["treatment 0: scores invalid"]))
+        details={k:copy.deepcopy(p[k]) for k in ("learning_objective","assessment","rationale","rejected","controls","narrative_beats","unknowns")}
+        merged=reliability.merge_selected_details(p,details)
+        self.assertEqual(merged["selected_index"],0)
+        self.assertEqual(merged["treatments"],p["treatments"])
+        self.assertEqual(editorial.treatment_errors(merged,ledger()),[])
     def test_checkpoint_exact_key(self):
         from sherpa2video import reliability
         with tempfile.TemporaryDirectory() as d:

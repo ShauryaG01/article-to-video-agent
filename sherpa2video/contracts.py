@@ -55,3 +55,9 @@ def review(article,ledger,expected):
 def content_patch(article,repair_ids):
     item=content(article)["properties"]["items"]["items"]
     return obj(patches=arr(obj(id=enum(*repair_ids),item=item),len(repair_ids),len(repair_ids)))
+
+def selected_plan_details(article,ledger):
+    fields=dict(plan(article,ledger)["properties"])
+    del fields["treatments"]
+    del fields["selected_index"]
+    return obj(**fields)

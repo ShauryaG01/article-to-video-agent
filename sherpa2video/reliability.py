@@ -110,3 +110,22 @@ def apply_content_patch(raw,patch,expected):
     p=copy.deepcopy(raw)
     for r in rows:p["items"][int(r["id"][1:])-1]=r["item"]
     return p
+
+
+def selection_repair_possible(plan,errors):
+    """Repair only selected details if the candidate shortlist passed its own checks."""
+    if not isinstance(plan,dict) or type(plan.get("computed_selected_index")) is not int:return False
+    allowed=("invalid selected treatment","missing selection rationale","missing rejected alternatives",
+             "missing creative controls","missing control ","invalid shot_range_sec","invalid beat_range_sec",
+             "selected treatment not highest eligible weighted score","missing narrative beats",
+             "invalid narrative beat","missing learning objective","assessment incomplete","state untested assumptions")
+    return bool(errors) and all(any(e.startswith(a) for a in allowed) for e in errors)
+
+def merge_selected_details(plan,details):
+    if not isinstance(details,dict):return plan
+    keys=("learning_objective","assessment","rationale","rejected","controls","narrative_beats","unknowns")
+    result=copy.deepcopy(plan)
+    for k in keys:
+        if k in details:result[k]=details[k]
+    result["selected_index"]=plan["computed_selected_index"]
+    return result
