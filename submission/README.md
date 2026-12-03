@@ -14,5 +14,3 @@ Five existing V1 sample packages with **115 illustrated storyboard panels**, rep
 
 [Creative decisions](../docs/CONTENT_AND_CREATIVE_DECISIONS.md) · [Reference research](../reference/REFERENCE_INTELLIGENCE.md) · [Review](../docs/REVIEW.md)
 
-## PowerPoint storyboard decks
-[Upload manifest and expected filenames](Storyboards/POWERPOINTS.md). The five renamed binary decks are prepared separately; Git upload is pending. Existing visual boards above remain accessible.

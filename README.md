@@ -2,6 +2,8 @@
 
 Turns a Sherpa Academy article URL into a video-ready package: screenplay (VO, BGM, SFX, visual notes), storyboard (shots, timing, transitions), reviewer flags and automatic faithfulness checks.
 
+**Submission:** [Five screenplays and visual storyboards](submission/README.md) · [Process and creative decisions](docs/SUBMISSION_NOTE.md) · [Workflow](docs/flowchart.svg).
+
 ```
 URL -> extract (code) -> growth brief (LLM + checks: who, which action, metric, hook variants) -> screenplay (LLM) -> checks (code) -> [repair x1] -> storyboard (LLM) -> checks (code) -> files
 ```
