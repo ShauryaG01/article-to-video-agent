@@ -24,6 +24,24 @@
       "url": "https://sherpa.pocketfm.com/academy",
       "borrow": "Use sourced story examples and expressive narration, not copyrighted show recordings or invented plot details.",
       "evidence": "Academy article examples; V1 Charon narration is production baseline."
+    },
+    {
+      "id": "every_frame_painting",
+      "url": "https://www.youtube.com/watch?v=Z1PCtIaM_GQ",
+      "borrow": "Demonstrate a technique before labeling it; contrast, freeze, annotate, replay.",
+      "evidence": "Transcript/description, not verified frame or audio inspection."
+    },
+    {
+      "id": "commons_storytelling",
+      "url": "https://commons.wikimedia.org/wiki/File:How_to_Tell_a_Story.webm",
+      "borrow": "Persistent character or object across environments; wide context then close for meaning.",
+      "evidence": "44 sampled frames, 5.92s median thresholded change, not exact cuts."
+    },
+    {
+      "id": "commons_motion_graphics",
+      "url": "https://commons.wikimedia.org/wiki/File:MotionGraphicsAnimation.webm",
+      "borrow": "Same objects change state; progressive timeline reveal; do not copy decorative icon succession.",
+      "evidence": "24 sampled frames, 2.67s median thresholded change, not exact cuts."
     }
   ],
   "proposed_defaults": {
