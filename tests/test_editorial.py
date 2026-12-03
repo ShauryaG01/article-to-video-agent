@@ -73,6 +73,13 @@ class EditorialTests(unittest.TestCase):
             with self.assertRaises(RuntimeError):llm._post("https://example.invalid",{}, {})
             self.assertEqual(call.call_count,1)
             sleep.assert_not_called()
+    def test_openrouter_paid_and_random_routing_refused(self):
+        for model in ("openrouter/free","openai/gpt-4","nvidia/nemotron-3.5-lightning"):
+            with self.assertRaises(ValueError):llm.complete("openrouter",model,"sys","user")
+        with mock.patch.dict("os.environ",{"OPENROUTER_API_KEY":"test"}),mock.patch.object(llm,"_post",return_value={"choices":[{"message":{"content":"{\"ok\":true}"}}]}) as post:
+            self.assertEqual(llm.complete("openrouter","nvidia/nemotron-3.5-lightning:free","sys","user"),{"ok":True})
+            self.assertEqual(post.call_args.args[2]["model"],"nvidia/nemotron-3.5-lightning:free")
+            self.assertNotIn("models",post.call_args.args[2])
     def test_editorial_pipeline(self):
         sp=screenplay();sb=storyboard(sp)
         def fake(provider,model,system,user,replay_path=None):
@@ -94,3 +101,4 @@ class EditorialTests(unittest.TestCase):
             self.assertEqual(status["review_independence"],"self_review")
             self.assertEqual(status["status"],"pending_human_review")
             self.assertEqual(status["quality_scores"],{"screenplay":[100],"storyboard":[100]})
+            self.assertTrue((pathlib.Path(d)/"write-an-opening-that-hooks"/"editorial_handoff.md").exists())
