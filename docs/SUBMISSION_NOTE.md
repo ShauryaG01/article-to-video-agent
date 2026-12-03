@@ -1,30 +1,14 @@
 # Sherpa Academy: article-to-screenplay and storyboard agent
 
+Updated 3 December 2026 • Current editorial mode • [Documentation index](README.md)
+
 ## Executive summary
 The problem is not to shorten an article. It is to turn one actionable writer lesson into a 3–4 minute audiovisual teaching specification while preserving the source meaning. The primary deliverables are five screenplay packages, a storyboard and the rationale behind decisions. This scope stops at screenplay/storyboard; video rendering is optional and outside the new implementation.
 
 ## Workflow
-```mermaid
-flowchart TD
-    A[Article URL] --> B[Source extraction and IDs]
-    B --> C[Growth brief: audience, stage, action, metrics]
-    C --> D[Content ledger: must / should / optional / omit]
-    D --> E[Creative director: three treatments]
-    R[Reference evidence and format playbook] --> E
-    E --> F{Plan valid and treatment eligible?}
-    F -- No --> G[One repair; block if unresolved]
-    F -- Yes --> H[Screenplay: VO, BGM, SFX, visual purpose]
-    H --> I[Deterministic timing and source checks]
-    I --> J[Semantic and editorial scorecard]
-    J --> K{All gates pass?}
-    K -- No --> H
-    K -- Yes --> L[Storyboard: shots, state changes, exact VO]
-    L --> M[Timing, continuity, semantics, creative review]
-    M --> N{All gates pass?}
-    N -- No --> L
-    N -- Yes --> O[Written handoff: pending human review]
-```
-The screenplay and storyboard loops allow one repair each by default. A failed second attempt blocks the package. Article extraction and validators are Python; the remaining creative stages use the selected LLM. No renderer is invoked.
+![Current editorial workflow](flowchart.svg)
+
+Article extraction and validation are Python; generation and semantic/quality review use the configured models. Growth must pass; content and creative plans, screenplay and storyboard allow one repair each by default. Persistent errors block. Provider failures can interrupt a run. No renderer is invoked.
 
 ## Decisions that matter (and why)
 | Decision | Chosen | Rejected alternative | Evidence and uncertainty |
@@ -32,7 +16,7 @@ The screenplay and storyboard loops allow one repair each by default. A failed s
 | Objective | One writer action and one learning objective per lesson; growth brief includes segment, funnel stage, CTA, primary metric, guardrail and hook variants | Views as the sole metric, encyclopedic summaries | Source-specific CTA and content; actual lift unknown |
 | Content | Mandatory source ledger, including exact In-short bullets and material qualifications; examples chosen for instructional value; omissions explicit | Condense every paragraph evenly | Deterministic IDs and source coverage + semantic checks; materiality still needs an editor |
 | Reference | TED-Ed for explaining mechanisms, Pixar in a Box for demonstration/application, Every Frame a Painting for example-first analysis, Notion for task-led walkthrough, Sherpa for domain examples | Single visual template or copying copyrighted artwork | Official lessons/transcripts plus two supplementary frame samples; primary full video frames were unavailable |
-| Teaching format | Three eligible treatments compared on learning fit (30), fidelity (25), engagement potential (20), feasibility (15), audience fit (10); hard gates override scores | First plausible treatment or one universal format | Scores are explicit editorial judgments; code checks selected highest eligible score |
+| Teaching format | Three treatments compared; only eligible candidates can win on learning fit (30), fidelity (25), engagement potential (20), feasibility (15), audience fit (10); hard gates override scores | First plausible treatment or one universal format | Scores are explicit editorial judgments; code checks selected highest eligible score |
 | Visual language | Continuity of objects, purposeful state changes, selective annotation, meaningful cuts; real verified UI where needed, otherwise labeled schematic | Generic stock imagery, decorative zooms, unverified screenshots | Signaling/coherence principles and supplementary measured frames; no audience test |
 | Cadence | Starting composition ranges: craft/character 4–8s; mechanism 6–10s; policy/product 7–15s; within-shot beats respectively 2–5s, 3–5s, 3–6s; hold for readability | Hard cut on a universal interval | Proposed hypotheses, not empirical TED-Ed cut metrics; actual storyboard checks require hold rationale |
 | Runtime | 180–240s planned; 125–145 effective WPM overall, 100–155 per scene, exact ordered VO coverage across shots | Padding, 220s timeline with ~94s narration, or rushing | Deterministic word/time estimate; not measured TTS duration. No new audio is created |
@@ -55,7 +39,7 @@ Article-specific source references, prioritisation, timelines and alternatives: 
 
 ## What is verified and what is not
 - Five existing V1 screenplays/storyboards are available in samples/ and outputs/. They are not fresh editorial-mode native generations. The original videos are optional demos, not evidence of the current agent's written-specification quality.
-- Integrated CI passed 38 tests plus five original replays on [47058858739](https://github.com/ShauryaG01/article-to-video-agent/actions/runs/47058858739), including the canonical ledger, quota fail-fast and written handoff. The subsequent OpenRouter adapter is a free-only alternative; it has no live credential verification. Check latest CI for subsequent regression tests.
+- Integrated CI passed **39 tests and five original replays** on [47059317143](https://github.com/ShauryaG01/article-to-video-agent/actions/runs/47059317143), including the canonical ledger, quota fail-fast, free-only OpenRouter adapter and written handoff. Tests use simulated LLM responses; OpenRouter has not been verified with live credentials.
 - Two native Gemini editorial attempts: [47058005092](https://github.com/ShauryaG01/article-to-video-agent/actions/runs/47058005092) fetched the real article and returned three JSON responses, then correctly blocked because required ledger fields/summary coverage were missing. Code now inserts exact In-short bullets and canonical IDs before checks. [47058453300](https://github.com/ShauryaG01/article-to-video-agent/actions/runs/47058453300) hit HTTP 429 reporting a free-tier request limit of 20 before any model output. No native editorial screenplay/storyboard package has yet passed.
 - A reported separate same-model demo had ~94s narration for a 220s plan and a 97s video, with template visual mismatch. The user inspected frames and transcript alignment, not complete audio. It is not treated as a verified full render or independent review. The new scope excludes rendering; planned narration and storyboard completeness are checked.
 - The seven-article batch runner uses two holdouts and five development articles. Each full editorial run requires at least seven model calls (49 for all seven, before repairs); current quota is insufficient for the full batch in one quota window. Default cap 20 calls per invocation, no model fallback, stop on failed provider call. No full batch success claimed.
@@ -66,4 +50,4 @@ Article-specific source references, prioritisation, timelines and alternatives: 
 The article/source ledger; growth objective and metrics; learning objective; references; treatment scores and rationale; narrative beats; voice and audio direction; palette and object continuity; shot range, pacing exceptions, cut triggers; screenplay, shot details; reviewer provider/model; quality threshold; human signoff. The final handoff includes these decisions and exact shot-level instructions. Feedback can revise upstream inputs and regenerate the candidate. No claim that downstream renderer implements these instructions automatically.
 
 ## Immediate next step
-Run the native editorial workflow with available quota and inspect the candidate, its review history and handoff. Run five development articles and at least two holdouts; preserve failed outputs and compare with V1. The mandatory assignment can be demonstrated using the existing five packages and this process note, while clearly stating the remaining native-generation validation gap. Do not delay submission to create additional videos.
+Run the native editorial workflow with available quota and inspect the candidate, its review history and handoff. Run five development articles and at least two holdouts; preserve failed outputs and compare with V1. The existing five packages and this process note are available for the assignment; do not represent them as fresh editorial generations. The remaining native-generation validation gap must be explicit. Do not delay submission to create additional videos.

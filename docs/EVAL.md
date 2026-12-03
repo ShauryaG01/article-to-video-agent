@@ -1,6 +1,23 @@
-# Evaluation of the five samples
+# Evaluation — evidence and limits
 
-Produced by `python -m sherpa2video.eval_all`. Word-overlap scoring against the cited article blocks. It is a triage tool for a human reviewer, not a proof of faithfulness.
+Updated 3 December 2026. Distinguish baseline fixtures, simulated model tests and native calls. No editorial-mode package has yet passed a full native run.
+
+## Verified results
+
+| Evidence | Result | Interpretation |
+|---|---|---|
+| [Integrated CI, 9746032f](https://github.com/ShauryaG01/article-to-video-agent/actions/runs/47059317143) | 39/39 Python tests; 5/5 V1 replays, zero errors/warnings | Structural, regression and stubbed editorial tests; no live LLM quality score |
+| [Earlier native creative run](https://github.com/ShauryaG01/article-to-video-agent/actions/runs/47054014516) | Live URL parsed; two attempts hit Gemini 503 | Credential available; generation blocked |
+| [Native editorial attempt 1](https://github.com/ShauryaG01/article-to-video-agent/actions/runs/47058005092) | Live URL; three JSON responses; content-plan gate blocked | Required fields/IDs and five In-short bullets missing; canonical source IDs and summary insertion added afterward |
+| [Native editorial attempt 2](https://github.com/ShauryaG01/article-to-video-agent/actions/runs/47058453300) | Live URL; HTTP 429; free-tier request limit reported as 20 | No generated screenplay/storyboard; hard quota fail-fast added afterward |
+| OpenRouter | Stubbed adapter tests passed | No real key/model response verified |
+| Held-out external experiment | Draft then editorial repair retained under research/holdout/ | Not a native agent run, reviewer identity unspecified |
+
+Seven-article batch: five development samples and two holdouts. At least 7 model calls per complete editorial run (49 across seven, before repair/retry); default batch cap 20 logical calls. Quota is the immediate live blocker. Native semantic and editorial score reliability is not measured.
+
+## Baseline sample measurements (V1, historical)
+
+The following original lexical-overlap report is preserved as a diagnostic, not the editorial scorecard or proof of fidelity. Source: original EVAL.md and sherpa2video.eval_all.
 
 | Sample | Validator errors | Grounding mean | Sentences <0.6 | Claim support mean | VO wpm | Avg sentence words | Sentences <=12 words |
 |---|---|---|---|---|---|---|---|
@@ -9,12 +26,24 @@ Produced by `python -m sherpa2video.eval_all`. Word-overlap scoring against the 
 | sherpa-in-five-minutes | 0 | 0.973 | 1 | 1.0 | 131 | 10.2 | 67% |
 | villains-and-rivals-listeners-love-to-hate | 0 | 0.918 | 1 | 1.0 | 132 | 10.8 | 67% |
 | write-an-opening-that-hooks | 0 | 0.99 | 0 | 0.99 | 122 | 9.8 | 71% |
-
 Reference videos (TED-Ed, measured): 143 wpm, 15.9-word sentences, 34% of sentences <=12 words.
 
-## Sentences the checker wants a human to look at
-- how-listeners-find-your-story, scene 1 (0.0): So who are they, and how did they end up there?
-- how-listeners-find-your-story, scene 10 (0.33): That's exactly who is about to read them.
-- how-to-apply-for-a-gold-contract, scene 6 (0.5): Three of them ask you to write about the story itself.
-- sherpa-in-five-minutes, scene 9 (0.2): So we're back at the box where we started.
-- villains-and-rivals-listeners-love-to-hate, scene 5 (0.25): But villains aren't built the same everywhere.
+Low-overlap sentences can be accurate paraphrases or connective narration; high overlap can conceal reversed negation, changed attribution or qualifiers. The 119/122 WPM baseline samples would not satisfy the new 125–145 overall target without editorial revision. Replays do not apply the new editorial gates.
+
+## Current editorial evaluation
+
+| Layer | What is checked | Consequence |
+|---|---|---|
+| Content plan | Valid ledger IDs/refs, exact mandatory summary bullets, delivery, scope and runtime/word budget | Block after bounded repair |
+| Creative plan | Required decisions, 3 treatments, scores 1–5, highest eligible weighted score, references, rationale | Block after bounded repair |
+| Screenplay deterministic | V1 citations/numbers/quotes/flags and runtime; 125–145 overall WPM; 100–155 scene WPM; ledger assignments and visual direction | Errors prevent semantic review until repaired |
+| Storyboard deterministic | Timing, gaps, overlaps, duplicate shot IDs, complete chronological VO excerpts (normalized), shot-range exception reasons, state/asset fields | Errors prevent semantic review until repaired |
+| Semantic | Accuracy, qualifiers, omissions, visual claims, learning, narrative, feasibility; review every scene/shot; mandatory ledger coverage | Material error, missing report or failed criterion blocks |
+| Editorial quality | Seven scored criteria with evidence and improvements | Below 85/100 blocks; one repair default |
+
+Quality rubric: factual accuracy 25, instructional effectiveness 20, narrative 15, visual storytelling 15, audio direction 10, consistency 10, actionability 5. Scores from 1–5 weighted to 100. Threshold 85 is a chosen editorial gate, not a statistically calibrated threshold; a high total cannot override source/coverage failures. The score assesses the written specification, not actual engagement, comprehension, audio or rendering.
+
+## Acceptance and next experiment
+Run five development and two held-out articles with explicitly recorded generator/reviewer IDs. Record attempts, completion and blocker rates, word counts, source discrepancies and reviewer disagreements; inspect candidate handoffs manually. Include deliberately corrupted qualifiers, negation, attribution and missing conditions in a future benchmark. Compare against V1 using the same human rubric, blind to generation path where feasible. Report actual sample size and failures; don't turn fixture replay success into a production accuracy percentage.
+
+See [REVIEW](REVIEW.md) for manual checks and [recommendations](RECOMMENDATIONS.md) for priorities.
